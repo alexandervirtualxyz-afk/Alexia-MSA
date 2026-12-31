@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "recursos": [
+    {
+      "archivo": "galeria/eventos/ingreso/01-saludo.png",
+      "ancho": 432,
+      "alto": 467,
+      "transparencia": true,
+      "descripcion": "Alexia pixelart: saludo. Sprite con transparencia."
+    },
+    {
+      "archivo": "galeria/eventos/ingreso/02-abrazo.png",
+      "ancho": 508,
+      "alto": 472,
+      "transparencia": true,
+      "descripcion": "Alexia pixelart: abrazo. Sprite con transparencia."
+    },
+    {
+      "archivo": "galeria/eventos/ingreso/03-guiño.png",
+      "ancho": 423,
+      "alto": 465,
+      "transparencia": true,
+      "descripcion": "Alexia pixelart: guiño. Sprite con transparencia."
+    },
+    {
+      "archivo": "galeria/eventos/ingreso/04-regalo.png",
+      "ancho": 388,
+      "alto": 471,
+      "transparencia": true,
+      "descripcion": "Alexia pixelart: regalo. Sprite con transparencia."
+    },
+    {
+      "archivo": "galeria/eventos/ingreso/05-corazon.png",
+      "ancho": 403,
+      "alto": 479,
+      "transparencia": true,
+      "descripcion": "Alexia pixelart: corazon. Sprite con transparencia."
+    },
+    {
+      "archivo": "galeria/eventos/ingreso/06-celebracion.png",
+      "ancho": 467,
+      "alto": 477,
+      "transparencia": true,
+      "descripcion": "Alexia pixelart: celebracion. Sprite con transparencia."
+    },
+    {
+      "archivo": "galeria/eventos/alexia/01-recibiendo.png",
+      "ancho": 287,
+      "alto": 188,
+      "transparencia": false,
+      "descripcion": "Alexia extiende la mano, flores de sakura; ilustración rectangular con fondo, resolución original de lámina."
+    },
+    {
+      "archivo": "galeria/eventos/alexia/02-charlando.png",
+      "ancho": 275,
+      "alto": 188,
+      "transparencia": false,
+      "descripcion": "Alexia sonríe con las manos en el rostro; ilustración rectangular con fondo, resolución original de lámina."
+    },
+    {
+      "archivo": "galeria/eventos/alexia/03-cafeteria.png",
+      "ancho": 232,
+      "alto": 188,
+      "transparencia": false,
+      "descripcion": "Alexia con bebida y audífonos; ilustración rectangular con fondo, resolución original de lámina."
+    },
+    {
+      "archivo": "galeria/eventos/despedida/01-cielo-nocturno.png",
+      "ancho": 215,
+      "alto": 188,
+      "transparencia": false,
+      "descripcion": "Alexia de perfil mirando al cielo nocturno; ilustración rectangular con fondo, resolución original de lámina."
+    },
+    {
+      "archivo": "galeria/eventos/alexia/04-gatito.png",
+      "ancho": 190,
+      "alto": 188,
+      "transparencia": false,
+      "descripcion": "Alexia abrazando un gato; ilustración rectangular con fondo, resolución original de lámina."
+    },
+    {
+      "archivo": "galeria/eventos/alexia/05-gamer.png",
+      "ancho": 266,
+      "alto": 185,
+      "transparencia": false,
+      "descripcion": "Alexia con mando; ilustración rectangular con fondo, resolución original de lámina."
+    },
+    {
+      "archivo": "galeria/eventos/alexia/06-patita.png",
+      "ancho": 242,
+      "alto": 185,
+      "transparencia": false,
+      "descripcion": "Alexia con capucha y patita; ilustración rectangular con fondo, resolución original de lámina."
+    },
+    {
+      "archivo": "galeria/eventos/despedida/02-descanso.png",
+      "ancho": 240,
+      "alto": 185,
+      "transparencia": false,
+      "descripcion": "Alexia de ojos cerrados abrazando un compañero; ilustración rectangular con fondo, resolución original de lámina."
+    },
+    {
+      "archivo": "galeria/eventos/despedida/03-mirada-atras.png",
+      "ancho": 232,
+      "alto": 185,
+      "transparencia": false,
+      "descripcion": "Alexia mirando hacia atrás entre sakuras; ilustración rectangular con fondo, resolución original de lámina."
+    },
+    {
+      "archivo": "galeria/eventos/alexia/07-viaje.png",
+      "ancho": 212,
+      "alto": 185,
+      "transparencia": false,
+      "descripcion": "Alexia con gorra y mochila; ilustración rectangular con fondo, resolución original de lámina."
+    },
+    {
+      "archivo": "galeria/eventos/despedida/04-camino-al-atardecer.png",
+      "ancho": 96,
+      "alto": 100,
+      "transparencia": false,
+      "descripcion": "Silueta caminando hacia el atardecer; miniatura para acentos, no ampliar como fondo."
+    },
+    {
+      "archivo": "galeria/eventos/despedida/05-paseo-sakura.png",
+      "ancho": 98,
+      "alto": 83,
+      "transparencia": false,
+      "descripcion": "Alexia de espaldas en un paseo de sakuras; miniatura para acentos, no ampliar como fondo."
+    },
+    {
+      "archivo": "galeria/eventos/despedida/06-ciudad-nocturna.png",
+      "ancho": 103,
+      "alto": 88,
+      "transparencia": false,
+      "descripcion": "Alexia mirando hacia la ciudad nocturna; miniatura para acentos, no ampliar como fondo."
+    },
+    {
+      "archivo": "galeria/eventos/fondos/01-aurora.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": false,
+      "descripcion": "Fondo sin texto, composición stars."
+    },
+    {
+      "archivo": "galeria/eventos/fondos/02-sakura.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": false,
+      "descripcion": "Fondo sin texto, composición sakura."
+    },
+    {
+      "archivo": "galeria/eventos/fondos/03-cristal.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": false,
+      "descripcion": "Fondo sin texto, composición bokeh."
+    },
+    {
+      "archivo": "galeria/eventos/fondos/04-neon.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": false,
+      "descripcion": "Fondo sin texto, composición grid."
+    },
+    {
+      "archivo": "galeria/eventos/fondos/05-atardecer.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": false,
+      "descripcion": "Fondo sin texto, composición waves."
+    },
+    {
+      "archivo": "galeria/eventos/fondos/06-noche.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": false,
+      "descripcion": "Fondo sin texto, composición night."
+    },
+    {
+      "archivo": "galeria/eventos/fondos/07-pixel.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": false,
+      "descripcion": "Fondo sin texto, composición pixel."
+    },
+    {
+      "archivo": "galeria/eventos/fondos/08-editorial.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": false,
+      "descripcion": "Fondo sin texto, composición diagonal."
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/01-estrella-lila.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: estrella-lila"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/02-estrella-dorada.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: estrella-dorada"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/03-corazon-rosa.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: corazon-rosa"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/04-corazon-azul.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: corazon-azul"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/05-sakura.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: sakura"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/06-luna.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: luna"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/07-destellos.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: destellos"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/08-confeti.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: confeti"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/09-petalos.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: petalos"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/10-ondas.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: ondas"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/11-cinta-lila.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: cinta-lila"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/12-cinta-rosa.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: cinta-rosa"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/13-flecha-salida.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: flecha-salida"
+    },
+    {
+      "archivo": "galeria/eventos/decoraciones/14-burbuja.png",
+      "ancho": 256,
+      "alto": 256,
+      "transparencia": true,
+      "descripcion": "Adorno PNG transparente: burbuja"
+    },
+    {
+      "archivo": "galeria/eventos/marcos/01-cristal.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": true,
+      "descripcion": "Marco transparente a tamaño de tarjeta, sin texto."
+    },
+    {
+      "archivo": "galeria/eventos/marcos/02-neon.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": true,
+      "descripcion": "Marco transparente a tamaño de tarjeta, sin texto."
+    },
+    {
+      "archivo": "galeria/eventos/marcos/03-manga.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": true,
+      "descripcion": "Marco transparente a tamaño de tarjeta, sin texto."
+    },
+    {
+      "archivo": "galeria/eventos/marcos/04-pixel.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": true,
+      "descripcion": "Marco transparente a tamaño de tarjeta, sin texto."
+    },
+    {
+      "archivo": "galeria/eventos/marcos/05-cinema.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": true,
+      "descripcion": "Marco transparente a tamaño de tarjeta, sin texto."
+    },
+    {
+      "archivo": "galeria/eventos/marcos/06-sakura.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": true,
+      "descripcion": "Marco transparente a tamaño de tarjeta, sin texto."
+    },
+    {
+      "archivo": "galeria/eventos/marcos/07-postal.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": true,
+      "descripcion": "Marco transparente a tamaño de tarjeta, sin texto."
+    },
+    {
+      "archivo": "galeria/eventos/marcos/08-noche.png",
+      "ancho": 1200,
+      "alto": 680,
+      "transparencia": true,
+      "descripcion": "Marco transparente a tamaño de tarjeta, sin texto."
+    }
+  ]
+}

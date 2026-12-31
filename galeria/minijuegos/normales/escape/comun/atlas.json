@@ -1,0 +1,464 @@
+{
+  "archivo": "sprites-web.png",
+  "width": 512,
+  "height": 424,
+  "sprites": {
+    "impulso_0": {
+      "x": 2,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "impulso_1": {
+      "x": 54,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "impulso_2": {
+      "x": 106,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "impulso_3": {
+      "x": 158,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "caida_0": {
+      "x": 210,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "caida_1": {
+      "x": 262,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "caida_2": {
+      "x": 314,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "celebra_0": {
+      "x": 366,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "celebra_1": {
+      "x": 418,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "idle_original": {
+      "x": 2,
+      "y": 54,
+      "w": 64,
+      "h": 64,
+      "ax": 32,
+      "ay": 32,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "camina_0": {
+      "x": 70,
+      "y": 54,
+      "w": 64,
+      "h": 64,
+      "ax": 32,
+      "ay": 32,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "camina_1": {
+      "x": 138,
+      "y": 54,
+      "w": 64,
+      "h": 64,
+      "ax": 32,
+      "ay": 32,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "camina_2": {
+      "x": 206,
+      "y": 54,
+      "w": 64,
+      "h": 64,
+      "ax": 32,
+      "ay": 32,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "libera_0": {
+      "x": 274,
+      "y": 54,
+      "w": 64,
+      "h": 64,
+      "ax": 32,
+      "ay": 32,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "libera_1": {
+      "x": 342,
+      "y": 54,
+      "w": 64,
+      "h": 64,
+      "ax": 32,
+      "ay": 32,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "victoria_original": {
+      "x": 410,
+      "y": 54,
+      "w": 64,
+      "h": 64,
+      "ax": 32,
+      "ay": 32,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "dano_0": {
+      "x": 2,
+      "y": 122,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "dano_1": {
+      "x": 54,
+      "y": 122,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "dano_2": {
+      "x": 106,
+      "y": 122,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "dano_3": {
+      "x": 158,
+      "y": 122,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "jaula_0": {
+      "x": 210,
+      "y": 122,
+      "w": 64,
+      "h": 64,
+      "ax": 32,
+      "ay": 32,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "jaula_1": {
+      "x": 278,
+      "y": 122,
+      "w": 64,
+      "h": 64,
+      "ax": 32,
+      "ay": 32,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "jaula_2": {
+      "x": 346,
+      "y": 122,
+      "w": 64,
+      "h": 64,
+      "ax": 32,
+      "ay": 32,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "jaula_fondo": {
+      "x": 414,
+      "y": 122,
+      "w": 64,
+      "h": 64,
+      "ax": 32,
+      "ay": 32,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "brillo_0": {
+      "x": 2,
+      "y": 190,
+      "w": 32,
+      "h": 32,
+      "ax": 16,
+      "ay": 16,
+      "anchorX": 16,
+      "anchorY": 16
+    },
+    "brillo_1": {
+      "x": 38,
+      "y": 190,
+      "w": 32,
+      "h": 32,
+      "ax": 16,
+      "ay": 16,
+      "anchorX": 16,
+      "anchorY": 16
+    },
+    "brillo_2": {
+      "x": 74,
+      "y": 190,
+      "w": 32,
+      "h": 32,
+      "ax": 16,
+      "ay": 16,
+      "anchorX": 16,
+      "anchorY": 16
+    },
+    "brillo_3": {
+      "x": 110,
+      "y": 190,
+      "w": 32,
+      "h": 32,
+      "ax": 16,
+      "ay": 16,
+      "anchorX": 16,
+      "anchorY": 16
+    },
+    "escudo": {
+      "x": 146,
+      "y": 190,
+      "w": 32,
+      "h": 32,
+      "ax": 16,
+      "ay": 16,
+      "anchorX": 16,
+      "anchorY": 16
+    },
+    "cristal": {
+      "x": 182,
+      "y": 190,
+      "w": 32,
+      "h": 32,
+      "ax": 16,
+      "ay": 16,
+      "anchorX": 16,
+      "anchorY": 16
+    },
+    "corazon": {
+      "x": 218,
+      "y": 190,
+      "w": 32,
+      "h": 32,
+      "ax": 16,
+      "ay": 16,
+      "anchorX": 16,
+      "anchorY": 16
+    },
+    "orbe": {
+      "x": 254,
+      "y": 190,
+      "w": 32,
+      "h": 32,
+      "ax": 16,
+      "ay": 16,
+      "anchorX": 16,
+      "anchorY": 16
+    },
+    "portal_0": {
+      "x": 290,
+      "y": 190,
+      "w": 72,
+      "h": 96,
+      "ax": 36,
+      "ay": 48,
+      "anchorX": 36,
+      "anchorY": 48
+    },
+    "portal_1": {
+      "x": 366,
+      "y": 190,
+      "w": 72,
+      "h": 96,
+      "ax": 36,
+      "ay": 48,
+      "anchorX": 36,
+      "anchorY": 48
+    },
+    "portal_2": {
+      "x": 2,
+      "y": 290,
+      "w": 72,
+      "h": 96,
+      "ax": 36,
+      "ay": 48,
+      "anchorX": 36,
+      "anchorY": 48
+    },
+    "portal_3": {
+      "x": 78,
+      "y": 290,
+      "w": 72,
+      "h": 96,
+      "ax": 36,
+      "ay": 48,
+      "anchorX": 36,
+      "anchorY": 48
+    },
+    "estrella": {
+      "x": 2,
+      "y": 390,
+      "w": 24,
+      "h": 24,
+      "ax": 12,
+      "ay": 12,
+      "anchorX": 12,
+      "anchorY": 12
+    }
+  },
+  "animaciones": {
+    "impulso": {
+      "frames": [
+        "impulso_0",
+        "impulso_1",
+        "impulso_2",
+        "impulso_3"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "caida": {
+      "frames": [
+        "caida_0",
+        "caida_1",
+        "caida_2"
+      ],
+      "fps": 9,
+      "loop": true
+    },
+    "caminar": {
+      "frames": [
+        "camina_0",
+        "camina_1",
+        "camina_2"
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "liberar": {
+      "frames": [
+        "libera_0",
+        "libera_1",
+        "libera_0"
+      ],
+      "fps": 5,
+      "loop": false
+    },
+    "celebrar": {
+      "frames": [
+        "celebra_0",
+        "celebra_1",
+        "victoria_original"
+      ],
+      "fps": 5,
+      "loop": true
+    },
+    "jaula": {
+      "frames": [
+        "jaula_0",
+        "jaula_1",
+        "jaula_2"
+      ],
+      "fps": 4,
+      "loop": false
+    },
+    "portal": {
+      "frames": [
+        "portal_0",
+        "portal_1",
+        "portal_2",
+        "portal_3"
+      ],
+      "fps": 7,
+      "loop": true
+    },
+    "brillo": {
+      "frames": [
+        "brillo_0",
+        "brillo_1",
+        "brillo_2",
+        "brillo_3"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "dano": {
+      "frames": [
+        "dano_0",
+        "dano_1",
+        "dano_2",
+        "dano_3"
+      ],
+      "fps": 9,
+      "loop": false
+    }
+  }
+}

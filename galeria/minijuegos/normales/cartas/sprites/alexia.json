@@ -1,0 +1,135 @@
+{
+  "archivo": "alexia.png",
+  "ancho": 320,
+  "alto": 320,
+  "sprites": {
+    "idle": {
+      "x": 0,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "perfil": {
+      "x": 80,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "paso1": {
+      "x": 160,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "paso2": {
+      "x": 240,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "agua1": {
+      "x": 0,
+      "y": 80,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "agua2": {
+      "x": 80,
+      "y": 80,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "herramienta1": {
+      "x": 160,
+      "y": 80,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "herramienta2": {
+      "x": 240,
+      "y": 80,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "agachar": {
+      "x": 0,
+      "y": 160,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "agachar2": {
+      "x": 80,
+      "y": 160,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "cesta1": {
+      "x": 160,
+      "y": 160,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "cesta2": {
+      "x": 240,
+      "y": 160,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "celebra": {
+      "x": 0,
+      "y": 240,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "triste": {
+      "x": 80,
+      "y": 240,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "abrazo": {
+      "x": 160,
+      "y": 240,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    },
+    "premio": {
+      "x": 240,
+      "y": 240,
+      "w": 80,
+      "h": 80,
+      "anchorX": 40,
+      "anchorY": 40
+    }
+  }
+}

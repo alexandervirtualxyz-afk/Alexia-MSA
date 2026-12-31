@@ -1,0 +1,1 @@
+import{ejecutarVoces as e}from"../../lib/voz/comandos.js";export default{name:"voces",aliases:[],category:"ia",description:"Seleccionar y escuchar voces",usage:"voces",permissions:[],userData:"basic",presence:false,cooldown:0,execute:e};

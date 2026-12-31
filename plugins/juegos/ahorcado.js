@@ -1,0 +1,1 @@
+import{crearJuegoClasico as a}from"../../lib/minijuegos/clasicos.js";import{generarAhorcado as o}from"../../lib/minijuegos/ahorcado.js";export default a("ahorcado","Adivina la palabra y salva al emo.",o);

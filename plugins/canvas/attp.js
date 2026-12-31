@@ -1,0 +1,1 @@
+import{enviarStickerTexto as t}from"../../lib/canvas/sticker-texto.js";export default{name:"attp",aliases:[],category:"canvas",description:"Convierte texto en sticker animado",userData:false,async execute(e){return t(e,true)}};

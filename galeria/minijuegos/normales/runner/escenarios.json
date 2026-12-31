@@ -1,0 +1,297 @@
+{
+  "ruta": [
+    "kokiri",
+    "bosque",
+    "cristal",
+    "fuego",
+    "trueno"
+  ],
+  "tramos": 3,
+  "longitudTramo": 13800,
+  "tiempo": 90,
+  "vidas": 3,
+  "maxVidas": 3,
+  "escenarios": {
+    "kokiri": {
+      "nombre": "Pradera Kokiri",
+      "suelo": [
+        "#83a94b",
+        "#789a44"
+      ],
+      "camino": [
+        "#bd854b",
+        "#ba8148",
+        "#e7bb7b"
+      ],
+      "borde": "#98704a",
+      "decoracion": [
+        "arbol_verde",
+        "flores",
+        "arbusto"
+      ],
+      "obstaculos": [
+        "tronco",
+        "roca",
+        "foso",
+        "pinchos",
+        "espinas",
+        "slime"
+      ],
+      "items": [
+        "moneda",
+        "corazon",
+        "pluma"
+      ],
+      "bpm": 134,
+      "tono": 60,
+      "cielo": [
+        "#3996d2",
+        "#c6e7c8",
+        "#749755",
+        "#a0be67"
+      ],
+      "itemsExtra": [
+        "estrella",
+        "brote"
+      ]
+    },
+    "bosque": {
+      "nombre": "Bosque Encantado",
+      "suelo": [
+        "#657d3c",
+        "#5d7337"
+      ],
+      "camino": [
+        "#b38a54",
+        "#af8651",
+        "#d7b67b"
+      ],
+      "borde": "#80603f",
+      "decoracion": [
+        "arbol_verde",
+        "arbol_oro",
+        "flores",
+        "seta_grande"
+      ],
+      "obstaculos": [
+        "tronco",
+        "hongo",
+        "slime",
+        "foso",
+        "espinas",
+        "murcielago"
+      ],
+      "items": [
+        "estrella",
+        "brote",
+        "baya"
+      ],
+      "bpm": 142,
+      "tono": 57,
+      "cielo": [
+        "#d49a75",
+        "#f0d9a1",
+        "#647c46",
+        "#91a35c"
+      ],
+      "itemsExtra": [
+        "pluma",
+        "moneda"
+      ]
+    },
+    "cristal": {
+      "nombre": "Cueva Cristal",
+      "suelo": [
+        "#4f536d",
+        "#454b64"
+      ],
+      "camino": [
+        "#88849b",
+        "#807e96",
+        "#bab5ce"
+      ],
+      "borde": "#5e617e",
+      "decoracion": [
+        "cristal_roca",
+        "columna_cristal",
+        "roca_real"
+      ],
+      "obstaculos": [
+        "pinchos",
+        "cristal_roca",
+        "murcielago",
+        "foso",
+        "roca",
+        "totem"
+      ],
+      "items": [
+        "cristal",
+        "reloj",
+        "llave"
+      ],
+      "bpm": 126,
+      "tono": 62,
+      "cielo": [
+        "#282743",
+        "#6e789c",
+        "#3c4263",
+        "#555d7d"
+      ],
+      "itemsExtra": [
+        "estrella",
+        "bateria"
+      ]
+    },
+    "fuego": {
+      "nombre": "Ruinas de Fuego",
+      "suelo": [
+        "#925b42",
+        "#82503c"
+      ],
+      "camino": [
+        "#bd865b",
+        "#b58155",
+        "#e2b07d"
+      ],
+      "borde": "#795044",
+      "decoracion": [
+        "columna_fuego",
+        "roca_fuego",
+        "lava"
+      ],
+      "obstaculos": [
+        "lava",
+        "roca",
+        "pinchos",
+        "foso",
+        "totem",
+        "murcielago"
+      ],
+      "items": [
+        "gema",
+        "escudo",
+        "antorcha"
+      ],
+      "bpm": 152,
+      "tono": 55,
+      "cielo": [
+        "#a95b4f",
+        "#f5bd84",
+        "#83544b",
+        "#ae7154"
+      ],
+      "itemsExtra": [
+        "rayo",
+        "reloj"
+      ]
+    },
+    "trueno": {
+      "nombre": "Ruta de Trueno",
+      "suelo": [
+        "#647763",
+        "#5d705d"
+      ],
+      "camino": [
+        "#98937a",
+        "#918d74",
+        "#c8bc99"
+      ],
+      "borde": "#696e69",
+      "decoracion": [
+        "columna_trueno",
+        "cristal_roca",
+        "arbusto"
+      ],
+      "obstaculos": [
+        "totem",
+        "murcielago",
+        "pinchos",
+        "foso",
+        "roca",
+        "espinas"
+      ],
+      "items": [
+        "orbe",
+        "bateria",
+        "rayo"
+      ],
+      "bpm": 156,
+      "tono": 59,
+      "cielo": [
+        "#405775",
+        "#a1b3be",
+        "#52666a",
+        "#75877a"
+      ],
+      "itemsExtra": [
+        "cristal",
+        "corazon"
+      ]
+    }
+  },
+  "items": {
+    "moneda": {
+      "nombre": "Alexacoin",
+      "puntos": 1
+    },
+    "corazon": {
+      "nombre": "Vida extra",
+      "vidas": 1
+    },
+    "pluma": {
+      "nombre": "Impulso",
+      "velocidad": 3
+    },
+    "estrella": {
+      "nombre": "Invencibilidad",
+      "invencible": 4
+    },
+    "brote": {
+      "nombre": "Brote de energía",
+      "puntos": 3
+    },
+    "baya": {
+      "nombre": "Baya vital",
+      "vidas": 1
+    },
+    "cristal": {
+      "nombre": "Cristal",
+      "puntos": 5
+    },
+    "reloj": {
+      "nombre": "Tiempo extra",
+      "tiempo": 6
+    },
+    "llave": {
+      "nombre": "Llave protectora",
+      "escudo": 1
+    },
+    "gema": {
+      "nombre": "Gema roja",
+      "puntos": 8
+    },
+    "escudo": {
+      "nombre": "Escudo térmico",
+      "escudo": 1
+    },
+    "antorcha": {
+      "nombre": "Antorcha",
+      "invencible": 3
+    },
+    "orbe": {
+      "nombre": "Orbe eléctrico",
+      "puntos": 5
+    },
+    "bateria": {
+      "nombre": "Batería",
+      "escudo": 1
+    },
+    "rayo": {
+      "nombre": "Relámpago",
+      "velocidad": 4
+    }
+  },
+  "velocidadInicial": 460,
+  "velocidadTramo": 66,
+  "aceleracion": 100
+}

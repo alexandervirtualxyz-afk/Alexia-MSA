@@ -1,0 +1,248 @@
+{
+  "version": 3,
+  "juego": "escape",
+  "nivel": "normal",
+  "lienzoSugerido": [
+    280,
+    370
+  ],
+  "control": "un toque sobre el escenario = impulso; avance automático",
+  "rarezaPermitida": [
+    "poco_comun",
+    "raro"
+  ],
+  "eleccion": "Sortear premio normal primero usando premiosNivel(\"normal\"); elegir una caverna compatible después. No alterar el premio ya reservado.",
+  "comun": "comun/atlas.json",
+  "slimes": {
+    "magico": {
+      "atlas": "slimes/magico/atlas.json",
+      "clave": "wslime_magico",
+      "rareza": "raro"
+    },
+    "electrico": {
+      "atlas": "slimes/electrico/atlas.json",
+      "clave": "wslime_electrico",
+      "rareza": "raro"
+    },
+    "fuego": {
+      "atlas": "slimes/fuego/atlas.json",
+      "clave": "wslime_fuego",
+      "rareza": "raro"
+    },
+    "hielo": {
+      "atlas": "slimes/hielo/atlas.json",
+      "clave": "wslime_hielo",
+      "rareza": "raro"
+    },
+    "miel": {
+      "atlas": "slimes/miel/atlas.json",
+      "clave": "wslime_miel",
+      "rareza": "poco_comun"
+    },
+    "atigrado": {
+      "atlas": "slimes/atigrado/atlas.json",
+      "clave": "wslime_atigrado",
+      "rareza": "poco_comun"
+    },
+    "conejo": {
+      "atlas": "slimes/conejo/atlas.json",
+      "clave": "wslime_conejo",
+      "rareza": "poco_comun"
+    },
+    "mariposa": {
+      "atlas": "slimes/mariposa/atlas.json",
+      "clave": "wslime_mariposa",
+      "rareza": "raro"
+    },
+    "roca": {
+      "atlas": "slimes/roca/atlas.json",
+      "clave": "wslime_roca",
+      "rareza": "poco_comun"
+    }
+  },
+  "niveles": [
+    {
+      "id": "pulpo",
+      "nombre": "Cueva del Pulpo",
+      "atlas": "pulpo/atlas.json",
+      "fondos": [
+        {
+          "archivo": "pulpo/fondo.png",
+          "factor": 0.34
+        },
+        {
+          "archivo": "pulpo/lejos.png",
+          "factor": 0.55
+        },
+        {
+          "archivo": "pulpo/bordes.png",
+          "factor": 0.85
+        }
+      ],
+      "premios": [
+        "hielo",
+        "magico"
+      ],
+      "evento": "corriente",
+      "obstaculos": [
+        "tentaculo",
+        "ruina"
+      ],
+      "peligro": "medusa",
+      "metaPropuesta": 24
+    },
+    {
+      "id": "fuego",
+      "nombre": "Gruta Ígnea",
+      "atlas": "fuego/atlas.json",
+      "fondos": [
+        {
+          "archivo": "fuego/fondo.png",
+          "factor": 0.34
+        },
+        {
+          "archivo": "fuego/lejos.png",
+          "factor": 0.55
+        },
+        {
+          "archivo": "fuego/bordes.png",
+          "factor": 0.85
+        }
+      ],
+      "premios": [
+        "fuego",
+        "roca"
+      ],
+      "evento": "erupcion",
+      "obstaculos": [
+        "lava",
+        "roca"
+      ],
+      "peligro": "brasa",
+      "metaPropuesta": 24
+    },
+    {
+      "id": "cristal",
+      "nombre": "Mina de Cristales",
+      "atlas": "cristal/atlas.json",
+      "fondos": [
+        {
+          "archivo": "cristal/fondo.png",
+          "factor": 0.34
+        },
+        {
+          "archivo": "cristal/lejos.png",
+          "factor": 0.55
+        },
+        {
+          "archivo": "cristal/bordes.png",
+          "factor": 0.85
+        }
+      ],
+      "premios": [
+        "roca",
+        "hielo"
+      ],
+      "evento": "temblor",
+      "obstaculos": [
+        "cristal",
+        "vagoneta"
+      ],
+      "peligro": "escombro",
+      "metaPropuesta": 24
+    },
+    {
+      "id": "bosque",
+      "nombre": "Bosque Espinoso",
+      "atlas": "bosque/atlas.json",
+      "fondos": [
+        {
+          "archivo": "bosque/fondo.png",
+          "factor": 0.34
+        },
+        {
+          "archivo": "bosque/lejos.png",
+          "factor": 0.55
+        },
+        {
+          "archivo": "bosque/bordes.png",
+          "factor": 0.85
+        }
+      ],
+      "premios": [
+        "conejo",
+        "atigrado",
+        "mariposa",
+        "miel"
+      ],
+      "evento": "esporas",
+      "obstaculos": [
+        "raiz",
+        "espinas",
+        "flor"
+      ],
+      "peligro": "espora",
+      "metaPropuesta": 24
+    },
+    {
+      "id": "trueno",
+      "nombre": "Ruinas del Trueno",
+      "atlas": "trueno/atlas.json",
+      "fondos": [
+        {
+          "archivo": "trueno/fondo.png",
+          "factor": 0.34
+        },
+        {
+          "archivo": "trueno/lejos.png",
+          "factor": 0.55
+        },
+        {
+          "archivo": "trueno/bordes.png",
+          "factor": 0.85
+        }
+      ],
+      "premios": [
+        "electrico",
+        "magico"
+      ],
+      "evento": "sobrecarga",
+      "obstaculos": [
+        "bobina",
+        "barrera"
+      ],
+      "peligro": "rayo",
+      "metaPropuesta": 24
+    }
+  ],
+  "rescate": {
+    "secuencia": [
+      {
+        "estado": "salida_y_portal",
+        "ms": 3500
+      },
+      {
+        "estado": "entrada_santuario",
+        "ms": 1100
+      },
+      {
+        "estado": "liberar",
+        "ms": 1000
+      },
+      {
+        "estado": "celebrar",
+        "ms": 1400
+      },
+      {
+        "estado": "mostrar_codigo",
+        "ms": 0
+      }
+    ],
+    "capasJaula": [
+      "jaula_fondo",
+      "slime_original",
+      "jaula_0"
+    ],
+    "codigo": "El motor existente muestra exclusivamente el código reservado tras terminar el rescate; ningún código dentro de los PNG."
+  }
+}

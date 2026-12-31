@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "imagen": "sprites.png",
+  "ancho": 768,
+  "alto": 173,
+  "sprites": {
+    "slime/azul/0": {
+      "x": 2,
+      "y": 2,
+      "w": 82,
+      "h": 79,
+      "ax": 41,
+      "ay": 78
+    },
+    "slime/azul/1": {
+      "x": 88,
+      "y": 2,
+      "w": 89,
+      "h": 70,
+      "ax": 44,
+      "ay": 69
+    },
+    "slime/azul/2": {
+      "x": 181,
+      "y": 2,
+      "w": 75,
+      "h": 84,
+      "ax": 37,
+      "ay": 83
+    },
+    "slime/azul/3": {
+      "x": 260,
+      "y": 2,
+      "w": 84,
+      "h": 77,
+      "ax": 42,
+      "ay": 76
+    },
+    "slime/rosa/0": {
+      "x": 348,
+      "y": 2,
+      "w": 82,
+      "h": 72,
+      "ax": 41,
+      "ay": 71
+    },
+    "slime/rosa/1": {
+      "x": 434,
+      "y": 2,
+      "w": 89,
+      "h": 63,
+      "ax": 44,
+      "ay": 62
+    },
+    "slime/rosa/2": {
+      "x": 527,
+      "y": 2,
+      "w": 75,
+      "h": 76,
+      "ax": 37,
+      "ay": 75
+    },
+    "slime/rosa/3": {
+      "x": 606,
+      "y": 2,
+      "w": 84,
+      "h": 70,
+      "ax": 42,
+      "ay": 69
+    },
+    "slime/verde/0": {
+      "x": 2,
+      "y": 90,
+      "w": 82,
+      "h": 76,
+      "ax": 41,
+      "ay": 75
+    },
+    "slime/verde/1": {
+      "x": 88,
+      "y": 90,
+      "w": 89,
+      "h": 67,
+      "ax": 44,
+      "ay": 66
+    },
+    "slime/verde/2": {
+      "x": 181,
+      "y": 90,
+      "w": 75,
+      "h": 81,
+      "ax": 37,
+      "ay": 80
+    },
+    "slime/verde/3": {
+      "x": 260,
+      "y": 90,
+      "w": 84,
+      "h": 74,
+      "ax": 42,
+      "ay": 73
+    },
+    "ui/corazon": {
+      "x": 348,
+      "y": 90,
+      "w": 44,
+      "h": 38,
+      "ax": 22,
+      "ay": 37
+    },
+    "ui/reloj": {
+      "x": 396,
+      "y": 90,
+      "w": 47,
+      "h": 52,
+      "ax": 23,
+      "ay": 51
+    },
+    "ui/estrella": {
+      "x": 447,
+      "y": 90,
+      "w": 50,
+      "h": 49,
+      "ax": 25,
+      "ay": 48
+    },
+    "ui/frasco": {
+      "x": 501,
+      "y": 90,
+      "w": 69,
+      "h": 66,
+      "ax": 34,
+      "ay": 65
+    }
+  },
+  "animaciones": {
+    "slime/azul": {
+      "frames": [
+        "slime/azul/0",
+        "slime/azul/1",
+        "slime/azul/2",
+        "slime/azul/3"
+      ],
+      "fps": 7,
+      "loop": true
+    },
+    "slime/rosa": {
+      "frames": [
+        "slime/rosa/0",
+        "slime/rosa/1",
+        "slime/rosa/2",
+        "slime/rosa/3"
+      ],
+      "fps": 7,
+      "loop": true
+    },
+    "slime/verde": {
+      "frames": [
+        "slime/verde/0",
+        "slime/verde/1",
+        "slime/verde/2",
+        "slime/verde/3"
+      ],
+      "fps": 7,
+      "loop": true
+    }
+  }
+}

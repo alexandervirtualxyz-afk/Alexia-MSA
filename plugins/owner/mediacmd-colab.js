@@ -1,0 +1,1 @@
+import d from"./mediacmd.js";export default{...d,name:"setcmd",aliases:["addcmd","delcmd"],permissions:["catalogo","group"],usage:"setcmd <comando o texto>",async execute(e){if(!["setcmd","addcmd","delcmd"].includes(e.command))return;return d.execute(e)}};

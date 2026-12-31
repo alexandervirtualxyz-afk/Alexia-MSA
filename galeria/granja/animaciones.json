@@ -1,0 +1,61 @@
+{
+  "talar": {
+    "fotogramas": [
+      {
+        "pose": "talar_levantar",
+        "arbol": "maduro",
+        "ms": 350
+      },
+      {
+        "pose": "talar_golpe",
+        "arbol": "maduro",
+        "ms": 220
+      },
+      {
+        "pose": "talar_levantar",
+        "arbol": "maduro",
+        "ms": 300
+      },
+      {
+        "pose": "talar_golpe",
+        "arbol": "inclinado",
+        "ms": 250
+      },
+      {
+        "pose": "celebrar",
+        "arbol": "tocon",
+        "ms": 550
+      }
+    ]
+  },
+  "regar": {
+    "poses": [
+      "regar_1",
+      "regar_2"
+    ],
+    "ms": 350
+  },
+  "plantar": {
+    "poses": [
+      "plantar_1",
+      "plantar_2"
+    ],
+    "ms": 350
+  },
+  "cosechar": {
+    "poses": [
+      "cosechar_1",
+      "cosechar_2"
+    ],
+    "ms": 350
+  },
+  "slimes": {
+    "frames": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ms": 220
+  }
+}

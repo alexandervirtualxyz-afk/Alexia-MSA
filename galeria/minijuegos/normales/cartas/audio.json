@@ -1,0 +1,293 @@
+{
+  "motor": "Web Audio API",
+  "masterGain": 0.36,
+  "sinMp3": true,
+  "reloj": "AudioContext.currentTime",
+  "musica": {
+    "kokiri": {
+      "bpm": 112,
+      "compas": "4/4",
+      "modo": "G mayor",
+      "acordes": [
+        "G",
+        "D",
+        "Em",
+        "C",
+        "Am",
+        "D",
+        "G",
+        "D"
+      ],
+      "melodiaMIDI": [
+        [
+          67,
+          71,
+          74,
+          76,
+          74,
+          71,
+          69,
+          67
+        ],
+        [
+          69,
+          74,
+          78,
+          76,
+          74,
+          69,
+          71,
+          74
+        ],
+        [
+          64,
+          67,
+          71,
+          74,
+          71,
+          67,
+          64,
+          67
+        ],
+        [
+          65,
+          69,
+          72,
+          76,
+          72,
+          69,
+          67,
+          65
+        ]
+      ],
+      "instrumentos": [
+        "triangular con filtro",
+        "pulso 25%",
+        "bajo triangular",
+        "ruido filtrado suave"
+      ]
+    },
+    "rancho": {
+      "bpm": 100,
+      "compas": "6/8",
+      "modo": "C mayor",
+      "acordes": [
+        "C",
+        "F",
+        "Am",
+        "G",
+        "C",
+        "Dm",
+        "G",
+        "C"
+      ],
+      "melodiaMIDI": [
+        [
+          60,
+          64,
+          67,
+          69,
+          67,
+          64
+        ],
+        [
+          65,
+          69,
+          72,
+          74,
+          72,
+          69
+        ],
+        [
+          69,
+          72,
+          76,
+          74,
+          72,
+          69
+        ],
+        [
+          67,
+          71,
+          74,
+          72,
+          71,
+          67
+        ]
+      ],
+      "instrumentos": [
+        "pulso 25%",
+        "triangular",
+        "bajo pulsado",
+        "percusion madera"
+      ]
+    },
+    "cueva": {
+      "bpm": 88,
+      "compas": "4/4",
+      "modo": "D menor",
+      "acordes": [
+        "Dm",
+        "Bb",
+        "Gm",
+        "A",
+        "Dm",
+        "F",
+        "Gm",
+        "A"
+      ],
+      "melodiaMIDI": [
+        [
+          62,
+          65,
+          69,
+          72,
+          69,
+          65,
+          64,
+          62
+        ],
+        [
+          58,
+          62,
+          65,
+          69,
+          65,
+          62,
+          60,
+          58
+        ],
+        [
+          55,
+          58,
+          62,
+          65,
+          62,
+          58,
+          57,
+          55
+        ],
+        [
+          57,
+          61,
+          64,
+          67,
+          64,
+          61,
+          60,
+          57
+        ]
+      ],
+      "instrumentos": [
+        "triangular suave",
+        "pulso 12.5%",
+        "bajo seno",
+        "campana FM"
+      ]
+    }
+  },
+  "arreglo": {
+    "compases": 32,
+    "secciones": [
+      "intro 4",
+      "A 8",
+      "B 8",
+      "A variada 8",
+      "cierre 4"
+    ],
+    "notas": "motivos originales propuestos; variar ritmo y octava, acompañamiento arpegiado, sin voces habladas",
+    "noche": "reducir tempo 8%, filtro 1400 Hz, percusión suave",
+    "tarde": "filtro 2500 Hz"
+  },
+  "sfx": {
+    "voltear": {
+      "tipo": "ruido filtrado",
+      "ms": 90,
+      "filtroHz": [
+        1800,
+        650
+      ]
+    },
+    "pareja": {
+      "tipo": "triangular",
+      "midi": [
+        72,
+        76,
+        79,
+        84
+      ],
+      "ms": 340
+    },
+    "rayo": {
+      "tipo": "sierra filtrada+ruido",
+      "hz": [
+        300,
+        1200,
+        200
+      ],
+      "ms": 160
+    },
+    "trampa": {
+      "tipo": "pulso",
+      "midi": [
+        55,
+        54,
+        48
+      ],
+      "ms": 420
+    },
+    "impacto": {
+      "tipo": "ruido+triangular",
+      "hz": [
+        150,
+        55
+      ],
+      "ms": 130
+    },
+    "vozAlexia": {
+      "tipo": "formantes sintetizados no verbales",
+      "fundamentalHz": [
+        390,
+        520,
+        310
+      ],
+      "formantesHz": [
+        750,
+        1500,
+        2700
+      ],
+      "ms": 180,
+      "variantes": [
+        "esfuerzo",
+        "sorpresa",
+        "alegria",
+        "fallo"
+      ]
+    },
+    "vozSlime": {
+      "tipo": "seno FM con envolvente gorgoteo",
+      "fundamentalHz": [
+        170,
+        230,
+        145,
+        260
+      ],
+      "moduladorHz": 35,
+      "ms": 210,
+      "timbres": {
+        "fuego": {
+          "ratio": 2.1
+        },
+        "hielo": {
+          "ratio": 1.3
+        },
+        "roca": {
+          "ratio": 0.6
+        },
+        "magico": {
+          "ratio": 2.8
+        }
+      }
+    }
+  }
+}

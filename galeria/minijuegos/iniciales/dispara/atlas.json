@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "imagen": "sprites.png",
+  "ancho": 768,
+  "alto": 367,
+  "sprites": {
+    "alexia/apuntar/0": {
+      "x": 2,
+      "y": 2,
+      "w": 68,
+      "h": 93,
+      "ax": 34,
+      "ay": 92
+    },
+    "alexia/apuntar/1": {
+      "x": 74,
+      "y": 2,
+      "w": 84,
+      "h": 92,
+      "ax": 42,
+      "ay": 91
+    },
+    "alexia/apuntar/2": {
+      "x": 162,
+      "y": 2,
+      "w": 128,
+      "h": 93,
+      "ax": 64,
+      "ay": 92
+    },
+    "alexia/cargar/0": {
+      "x": 294,
+      "y": 2,
+      "w": 87,
+      "h": 93,
+      "ax": 43,
+      "ay": 92
+    },
+    "alexia/cargar/1": {
+      "x": 385,
+      "y": 2,
+      "w": 88,
+      "h": 93,
+      "ax": 44,
+      "ay": 92
+    },
+    "alexia/cargar/2": {
+      "x": 477,
+      "y": 2,
+      "w": 114,
+      "h": 94,
+      "ax": 57,
+      "ay": 93
+    },
+    "alexia/disparar/0": {
+      "x": 595,
+      "y": 2,
+      "w": 91,
+      "h": 94,
+      "ax": 45,
+      "ay": 93
+    },
+    "alexia/disparar/1": {
+      "x": 2,
+      "y": 100,
+      "w": 94,
+      "h": 97,
+      "ax": 47,
+      "ay": 96
+    },
+    "alexia/combo/0": {
+      "x": 100,
+      "y": 100,
+      "w": 107,
+      "h": 105,
+      "ax": 53,
+      "ay": 104
+    },
+    "alexia/combo/1": {
+      "x": 211,
+      "y": 100,
+      "w": 101,
+      "h": 107,
+      "ax": 50,
+      "ay": 106
+    },
+    "alexia/victoria/0": {
+      "x": 316,
+      "y": 100,
+      "w": 163,
+      "h": 107,
+      "ax": 81,
+      "ay": 106
+    },
+    "proyectil": {
+      "x": 483,
+      "y": 100,
+      "w": 75,
+      "h": 64,
+      "ax": 37,
+      "ay": 63
+    },
+    "efecto_explosion": {
+      "x": 562,
+      "y": 100,
+      "w": 110,
+      "h": 48,
+      "ax": 55,
+      "ay": 47
+    },
+    "efecto_explosion_2": {
+      "x": 676,
+      "y": 100,
+      "w": 75,
+      "h": 40,
+      "ax": 37,
+      "ay": 39
+    },
+    "efecto_puntos": {
+      "x": 2,
+      "y": 211,
+      "w": 119,
+      "h": 64,
+      "ax": 59,
+      "ay": 63
+    },
+    "efecto_estrella": {
+      "x": 125,
+      "y": 211,
+      "w": 48,
+      "h": 45,
+      "ax": 24,
+      "ay": 44
+    },
+    "trayectoria": {
+      "x": 177,
+      "y": 211,
+      "w": 107,
+      "h": 40,
+      "ax": 53,
+      "ay": 39
+    },
+    "combo": {
+      "x": 288,
+      "y": 211,
+      "w": 139,
+      "h": 66,
+      "ax": 69,
+      "ay": 65
+    },
+    "slime/miel/0": {
+      "x": 3,
+      "y": 282,
+      "w": 66,
+      "h": 64,
+      "ax": 33,
+      "ay": 63
+    },
+    "slime/miel/1": {
+      "x": 78,
+      "y": 282,
+      "w": 66,
+      "h": 52,
+      "ax": 33,
+      "ay": 51
+    },
+    "slime/miel/2": {
+      "x": 153,
+      "y": 282,
+      "w": 59,
+      "h": 66,
+      "ax": 29,
+      "ay": 65
+    },
+    "slime/miel/3": {
+      "x": 228,
+      "y": 282,
+      "w": 66,
+      "h": 61,
+      "ax": 33,
+      "ay": 60
+    },
+    "timon": {
+      "x": 307,
+      "y": 282,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24
+    }
+  },
+  "animaciones": {
+    "alexia/apuntar": {
+      "frames": [
+        "alexia/apuntar/0",
+        "alexia/apuntar/1",
+        "alexia/apuntar/2"
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "alexia/cargar": {
+      "frames": [
+        "alexia/cargar/0",
+        "alexia/cargar/1",
+        "alexia/cargar/2"
+      ],
+      "fps": 8,
+      "loop": false
+    },
+    "alexia/disparar": {
+      "frames": [
+        "alexia/disparar/0",
+        "alexia/disparar/1"
+      ],
+      "fps": 8,
+      "loop": false
+    },
+    "alexia/combo": {
+      "frames": [
+        "alexia/combo/0",
+        "alexia/combo/1"
+      ],
+      "fps": 8,
+      "loop": false
+    },
+    "alexia/victoria": {
+      "frames": [
+        "alexia/victoria/0"
+      ],
+      "fps": 8,
+      "loop": false
+    },
+    "slime/miel": {
+      "frames": [
+        "slime/miel/0",
+        "slime/miel/1",
+        "slime/miel/2",
+        "slime/miel/3"
+      ],
+      "fps": 6,
+      "loop": true
+    }
+  }
+}

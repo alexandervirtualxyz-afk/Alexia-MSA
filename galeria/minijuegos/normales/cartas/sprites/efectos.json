@@ -1,0 +1,967 @@
+{
+  "archivo": "efectos.png",
+  "ancho": 480,
+  "alto": 576,
+  "sprites": {
+    "revelar_0": {
+      "x": 0,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "revelar_1": {
+      "x": 48,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "revelar_2": {
+      "x": 96,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "revelar_3": {
+      "x": 144,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "revelar_4": {
+      "x": 192,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "revelar_5": {
+      "x": 240,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "rayo_0": {
+      "x": 288,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "rayo_1": {
+      "x": 336,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "rayo_2": {
+      "x": 384,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "rayo_3": {
+      "x": 432,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "rayo_4": {
+      "x": 0,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "rayo_5": {
+      "x": 48,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "luz_0": {
+      "x": 96,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "luz_1": {
+      "x": 144,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "luz_2": {
+      "x": 192,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "luz_3": {
+      "x": 240,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "luz_4": {
+      "x": 288,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "luz_5": {
+      "x": 336,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "brasas_0": {
+      "x": 384,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "brasas_1": {
+      "x": 432,
+      "y": 48,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "brasas_2": {
+      "x": 0,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "brasas_3": {
+      "x": 48,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "brasas_4": {
+      "x": 96,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "brasas_5": {
+      "x": 144,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hielo_0": {
+      "x": 192,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hielo_1": {
+      "x": 240,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hielo_2": {
+      "x": 288,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hielo_3": {
+      "x": 336,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hielo_4": {
+      "x": 384,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hielo_5": {
+      "x": 432,
+      "y": 96,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "miel_0": {
+      "x": 0,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "miel_1": {
+      "x": 48,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "miel_2": {
+      "x": 96,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "miel_3": {
+      "x": 144,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "miel_4": {
+      "x": 192,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "miel_5": {
+      "x": 240,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "huellas_0": {
+      "x": 288,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "huellas_1": {
+      "x": 336,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "huellas_2": {
+      "x": 384,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "huellas_3": {
+      "x": 432,
+      "y": 144,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "huellas_4": {
+      "x": 0,
+      "y": 192,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "huellas_5": {
+      "x": 48,
+      "y": 192,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "salto_0": {
+      "x": 96,
+      "y": 192,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "salto_1": {
+      "x": 144,
+      "y": 192,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "salto_2": {
+      "x": 192,
+      "y": 192,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "salto_3": {
+      "x": 240,
+      "y": 192,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "salto_4": {
+      "x": 288,
+      "y": 192,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "salto_5": {
+      "x": 336,
+      "y": 192,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "viento_0": {
+      "x": 384,
+      "y": 192,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "viento_1": {
+      "x": 432,
+      "y": 192,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "viento_2": {
+      "x": 0,
+      "y": 240,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "viento_3": {
+      "x": 48,
+      "y": 240,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "viento_4": {
+      "x": 96,
+      "y": 240,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "viento_5": {
+      "x": 144,
+      "y": 240,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "impacto_0": {
+      "x": 192,
+      "y": 240,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "impacto_1": {
+      "x": 240,
+      "y": 240,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "impacto_2": {
+      "x": 288,
+      "y": 240,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "impacto_3": {
+      "x": 336,
+      "y": 240,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "impacto_4": {
+      "x": 384,
+      "y": 240,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "impacto_5": {
+      "x": 432,
+      "y": 240,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "burbujas_0": {
+      "x": 0,
+      "y": 288,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "burbujas_1": {
+      "x": 48,
+      "y": 288,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "burbujas_2": {
+      "x": 96,
+      "y": 288,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "burbujas_3": {
+      "x": 144,
+      "y": 288,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "burbujas_4": {
+      "x": 192,
+      "y": 288,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "burbujas_5": {
+      "x": 240,
+      "y": 288,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "corazones_0": {
+      "x": 288,
+      "y": 288,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "corazones_1": {
+      "x": 336,
+      "y": 288,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "corazones_2": {
+      "x": 384,
+      "y": 288,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "corazones_3": {
+      "x": 432,
+      "y": 288,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "corazones_4": {
+      "x": 0,
+      "y": 336,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "corazones_5": {
+      "x": 48,
+      "y": 336,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hojas_0": {
+      "x": 96,
+      "y": 336,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hojas_1": {
+      "x": 144,
+      "y": 336,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hojas_2": {
+      "x": 192,
+      "y": 336,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hojas_3": {
+      "x": 240,
+      "y": 336,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hojas_4": {
+      "x": 288,
+      "y": 336,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "hojas_5": {
+      "x": 336,
+      "y": 336,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "espejo_0": {
+      "x": 384,
+      "y": 336,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "espejo_1": {
+      "x": 432,
+      "y": 336,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "espejo_2": {
+      "x": 0,
+      "y": 384,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "espejo_3": {
+      "x": 48,
+      "y": 384,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "espejo_4": {
+      "x": 96,
+      "y": 384,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "espejo_5": {
+      "x": 144,
+      "y": 384,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "mezcla_0": {
+      "x": 192,
+      "y": 384,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "mezcla_1": {
+      "x": 240,
+      "y": 384,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "mezcla_2": {
+      "x": 288,
+      "y": 384,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "mezcla_3": {
+      "x": 336,
+      "y": 384,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "mezcla_4": {
+      "x": 384,
+      "y": 384,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "mezcla_5": {
+      "x": 432,
+      "y": 384,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "monedas_0": {
+      "x": 0,
+      "y": 432,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "monedas_1": {
+      "x": 48,
+      "y": 432,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "monedas_2": {
+      "x": 96,
+      "y": 432,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "monedas_3": {
+      "x": 144,
+      "y": 432,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "monedas_4": {
+      "x": 192,
+      "y": 432,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "monedas_5": {
+      "x": 240,
+      "y": 432,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "recurso_0": {
+      "x": 288,
+      "y": 432,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "recurso_1": {
+      "x": 336,
+      "y": 432,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "recurso_2": {
+      "x": 384,
+      "y": 432,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "recurso_3": {
+      "x": 432,
+      "y": 432,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "recurso_4": {
+      "x": 0,
+      "y": 480,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "recurso_5": {
+      "x": 48,
+      "y": 480,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "pareja_0": {
+      "x": 96,
+      "y": 480,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "pareja_1": {
+      "x": 144,
+      "y": 480,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "pareja_2": {
+      "x": 192,
+      "y": 480,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "pareja_3": {
+      "x": 240,
+      "y": 480,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "pareja_4": {
+      "x": 288,
+      "y": 480,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "pareja_5": {
+      "x": 336,
+      "y": 480,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "humo_0": {
+      "x": 384,
+      "y": 480,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "humo_1": {
+      "x": 432,
+      "y": 480,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "humo_2": {
+      "x": 0,
+      "y": 528,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "humo_3": {
+      "x": 48,
+      "y": 528,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "humo_4": {
+      "x": 96,
+      "y": 528,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "humo_5": {
+      "x": 144,
+      "y": 528,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "victoria_0": {
+      "x": 192,
+      "y": 528,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "victoria_1": {
+      "x": 240,
+      "y": 528,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "victoria_2": {
+      "x": 288,
+      "y": 528,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "victoria_3": {
+      "x": 336,
+      "y": 528,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "victoria_4": {
+      "x": 384,
+      "y": 528,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "victoria_5": {
+      "x": 432,
+      "y": 528,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    }
+  }
+}

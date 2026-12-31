@@ -1,0 +1,1 @@
+import{ejecutarSimon as e}from"../../lib/minijuegos/simon.js";export default{name:"simon",category:"juegos",description:"Memoriza secuencias solo o con un rival.",usage:"simon",permissions:["group"],userData:false,cooldown:0,presence:false,execute:e};

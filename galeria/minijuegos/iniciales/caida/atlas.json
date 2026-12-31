@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "imagen": "sprites.png",
+  "ancho": 768,
+  "alto": 402,
+  "sprites": {
+    "alexia/idle/0": {
+      "x": 2,
+      "y": 2,
+      "w": 52,
+      "h": 85,
+      "ax": 26,
+      "ay": 84
+    },
+    "alexia/idle/1": {
+      "x": 58,
+      "y": 2,
+      "w": 51,
+      "h": 84,
+      "ax": 25,
+      "ay": 83
+    },
+    "alexia/idle/2": {
+      "x": 113,
+      "y": 2,
+      "w": 51,
+      "h": 85,
+      "ax": 25,
+      "ay": 84
+    },
+    "alexia/correr/0": {
+      "x": 168,
+      "y": 2,
+      "w": 61,
+      "h": 86,
+      "ax": 30,
+      "ay": 85
+    },
+    "alexia/correr/1": {
+      "x": 233,
+      "y": 2,
+      "w": 61,
+      "h": 86,
+      "ax": 30,
+      "ay": 85
+    },
+    "alexia/correr/2": {
+      "x": 298,
+      "y": 2,
+      "w": 65,
+      "h": 86,
+      "ax": 32,
+      "ay": 85
+    },
+    "alexia/correr/3": {
+      "x": 367,
+      "y": 2,
+      "w": 60,
+      "h": 86,
+      "ax": 30,
+      "ay": 85
+    },
+    "alexia/saltar/0": {
+      "x": 431,
+      "y": 2,
+      "w": 55,
+      "h": 85,
+      "ax": 27,
+      "ay": 84
+    },
+    "alexia/saltar/1": {
+      "x": 490,
+      "y": 2,
+      "w": 55,
+      "h": 93,
+      "ax": 27,
+      "ay": 92
+    },
+    "alexia/saltar/2": {
+      "x": 549,
+      "y": 2,
+      "w": 49,
+      "h": 100,
+      "ax": 24,
+      "ay": 99
+    },
+    "alexia/caer/0": {
+      "x": 602,
+      "y": 2,
+      "w": 63,
+      "h": 87,
+      "ax": 31,
+      "ay": 86
+    },
+    "alexia/caer/1": {
+      "x": 669,
+      "y": 2,
+      "w": 58,
+      "h": 90,
+      "ax": 29,
+      "ay": 89
+    },
+    "alexia/caer/2": {
+      "x": 2,
+      "y": 106,
+      "w": 57,
+      "h": 95,
+      "ax": 28,
+      "ay": 94
+    },
+    "alexia/aterrizar/0": {
+      "x": 63,
+      "y": 106,
+      "w": 73,
+      "h": 77,
+      "ax": 36,
+      "ay": 76
+    },
+    "alexia/aterrizar/1": {
+      "x": 140,
+      "y": 106,
+      "w": 70,
+      "h": 74,
+      "ax": 35,
+      "ay": 73
+    },
+    "alexia/aterrizar/2": {
+      "x": 214,
+      "y": 106,
+      "w": 55,
+      "h": 85,
+      "ax": 27,
+      "ay": 84
+    },
+    "alexia/victoria/0": {
+      "x": 273,
+      "y": 106,
+      "w": 71,
+      "h": 84,
+      "ax": 35,
+      "ay": 83
+    },
+    "alexia/victoria/1": {
+      "x": 348,
+      "y": 106,
+      "w": 64,
+      "h": 88,
+      "ax": 32,
+      "ay": 87
+    },
+    "alexia/victoria/2": {
+      "x": 416,
+      "y": 106,
+      "w": 67,
+      "h": 102,
+      "ax": 33,
+      "ay": 101
+    },
+    "plataforma_grande": {
+      "x": 487,
+      "y": 106,
+      "w": 225,
+      "h": 70,
+      "ax": 112,
+      "ay": 69
+    },
+    "plataforma_mediana": {
+      "x": 2,
+      "y": 212,
+      "w": 75,
+      "h": 51,
+      "ax": 37,
+      "ay": 50
+    },
+    "plataforma_pequena": {
+      "x": 81,
+      "y": 212,
+      "w": 55,
+      "h": 51,
+      "ax": 27,
+      "ay": 50
+    },
+    "acantilado": {
+      "x": 140,
+      "y": 212,
+      "w": 85,
+      "h": 127,
+      "ax": 42,
+      "ay": 126
+    },
+    "plataforma_flor": {
+      "x": 229,
+      "y": 212,
+      "w": 91,
+      "h": 49,
+      "ax": 45,
+      "ay": 48
+    },
+    "puas": {
+      "x": 324,
+      "y": 212,
+      "w": 92,
+      "h": 48,
+      "ax": 46,
+      "ay": 47
+    },
+    "caja": {
+      "x": 420,
+      "y": 212,
+      "w": 60,
+      "h": 54,
+      "ax": 30,
+      "ay": 53
+    },
+    "tronco": {
+      "x": 484,
+      "y": 212,
+      "w": 113,
+      "h": 71,
+      "ax": 56,
+      "ay": 70
+    },
+    "cartel": {
+      "x": 601,
+      "y": 212,
+      "w": 68,
+      "h": 64,
+      "ax": 34,
+      "ay": 63
+    },
+    "cerca": {
+      "x": 673,
+      "y": 212,
+      "w": 78,
+      "h": 49,
+      "ax": 39,
+      "ay": 48
+    },
+    "arbusto": {
+      "x": 2,
+      "y": 343,
+      "w": 93,
+      "h": 57,
+      "ax": 46,
+      "ay": 56
+    },
+    "arbol_rosa": {
+      "x": 99,
+      "y": 343,
+      "w": 71,
+      "h": 57,
+      "ax": 35,
+      "ay": 56
+    },
+    "roca": {
+      "x": 174,
+      "y": 343,
+      "w": 50,
+      "h": 29,
+      "ax": 25,
+      "ay": 28
+    },
+    "nube": {
+      "x": 228,
+      "y": 343,
+      "w": 78,
+      "h": 40,
+      "ax": 39,
+      "ay": 39
+    },
+    "pajaro": {
+      "x": 310,
+      "y": 343,
+      "w": 99,
+      "h": 57,
+      "ax": 49,
+      "ay": 56
+    }
+  },
+  "animaciones": {
+    "alexia/idle": {
+      "frames": [
+        "alexia/idle/0",
+        "alexia/idle/1",
+        "alexia/idle/2"
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "alexia/correr": {
+      "frames": [
+        "alexia/correr/0",
+        "alexia/correr/1",
+        "alexia/correr/2",
+        "alexia/correr/3"
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "alexia/saltar": {
+      "frames": [
+        "alexia/saltar/0",
+        "alexia/saltar/1",
+        "alexia/saltar/2"
+      ],
+      "fps": 8,
+      "loop": false
+    },
+    "alexia/caer": {
+      "frames": [
+        "alexia/caer/0",
+        "alexia/caer/1",
+        "alexia/caer/2"
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "alexia/aterrizar": {
+      "frames": [
+        "alexia/aterrizar/0",
+        "alexia/aterrizar/1",
+        "alexia/aterrizar/2"
+      ],
+      "fps": 8,
+      "loop": false
+    },
+    "alexia/victoria": {
+      "frames": [
+        "alexia/victoria/0",
+        "alexia/victoria/1",
+        "alexia/victoria/2"
+      ],
+      "fps": 8,
+      "loop": false
+    }
+  }
+}

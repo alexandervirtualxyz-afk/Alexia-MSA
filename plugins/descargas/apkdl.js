@@ -1,0 +1,1 @@
+import{ejecutarDescargaAPK as a}from"../../lib/search/comando-apk.js";export default{name:"apkdl",aliases:["dlapk","descargarapk"],category:"download",description:"Descargar APK de una tienda",usage:"apkdl [enlace]",permissions:[],userData:false,cooldown:0,execute:a};

@@ -1,0 +1,7829 @@
+{
+  "version": 2,
+  "coordenadas": "x,y,w,h en pixeles; anchor relativo a celda",
+  "atlas": {
+    "casas": {
+      "archivo": "atlas/casas.png",
+      "ancho": 640,
+      "alto": 384,
+      "celda": [
+        160,
+        128
+      ],
+      "sprites": {
+        "casa_1_primavera": {
+          "x": 0,
+          "y": 0,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            19,
+            3,
+            121,
+            124
+          ]
+        },
+        "casa_1_verano": {
+          "x": 160,
+          "y": 0,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            19,
+            3,
+            122,
+            124
+          ]
+        },
+        "casa_1_otono": {
+          "x": 320,
+          "y": 0,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            17,
+            3,
+            125,
+            124
+          ]
+        },
+        "casa_1_invierno": {
+          "x": 480,
+          "y": 0,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            18,
+            3,
+            124,
+            124
+          ]
+        },
+        "casa_2_primavera": {
+          "x": 0,
+          "y": 128,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            15,
+            3,
+            129,
+            124
+          ]
+        },
+        "casa_2_verano": {
+          "x": 160,
+          "y": 128,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            15,
+            3,
+            129,
+            124
+          ]
+        },
+        "casa_2_otono": {
+          "x": 320,
+          "y": 128,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            16,
+            3,
+            128,
+            124
+          ]
+        },
+        "casa_2_invierno": {
+          "x": 480,
+          "y": 128,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            15,
+            3,
+            129,
+            124
+          ]
+        },
+        "casa_3_primavera": {
+          "x": 0,
+          "y": 256,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            15,
+            3,
+            129,
+            124
+          ]
+        },
+        "casa_3_verano": {
+          "x": 160,
+          "y": 256,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            15,
+            3,
+            129,
+            124
+          ]
+        },
+        "casa_3_otono": {
+          "x": 320,
+          "y": 256,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            15,
+            3,
+            130,
+            124
+          ]
+        },
+        "casa_3_invierno": {
+          "x": 480,
+          "y": 256,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            14,
+            3,
+            131,
+            124
+          ]
+        }
+      }
+    },
+    "ventanas": {
+      "archivo": "atlas/ventanas.png",
+      "ancho": 640,
+      "alto": 384,
+      "celda": [
+        160,
+        128
+      ],
+      "sprites": {
+        "casa_1_primavera": {
+          "x": 0,
+          "y": 0,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            19,
+            3,
+            121,
+            124
+          ]
+        },
+        "casa_1_verano": {
+          "x": 160,
+          "y": 0,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            19,
+            3,
+            122,
+            124
+          ]
+        },
+        "casa_1_otono": {
+          "x": 320,
+          "y": 0,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            17,
+            3,
+            125,
+            124
+          ]
+        },
+        "casa_1_invierno": {
+          "x": 480,
+          "y": 0,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            18,
+            3,
+            124,
+            124
+          ]
+        },
+        "casa_2_primavera": {
+          "x": 0,
+          "y": 128,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            15,
+            3,
+            129,
+            124
+          ]
+        },
+        "casa_2_verano": {
+          "x": 160,
+          "y": 128,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            15,
+            3,
+            129,
+            124
+          ]
+        },
+        "casa_2_otono": {
+          "x": 320,
+          "y": 128,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            16,
+            3,
+            128,
+            124
+          ]
+        },
+        "casa_2_invierno": {
+          "x": 480,
+          "y": 128,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            15,
+            3,
+            129,
+            124
+          ]
+        },
+        "casa_3_primavera": {
+          "x": 0,
+          "y": 256,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            15,
+            3,
+            129,
+            124
+          ]
+        },
+        "casa_3_verano": {
+          "x": 160,
+          "y": 256,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            15,
+            3,
+            129,
+            124
+          ]
+        },
+        "casa_3_otono": {
+          "x": 320,
+          "y": 256,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            15,
+            3,
+            130,
+            124
+          ]
+        },
+        "casa_3_invierno": {
+          "x": 480,
+          "y": 256,
+          "w": 160,
+          "h": 128,
+          "anchorX": 80,
+          "anchorY": 127,
+          "contenido": [
+            14,
+            3,
+            131,
+            124
+          ]
+        }
+      }
+    },
+    "roble": {
+      "archivo": "atlas/roble.png",
+      "ancho": 400,
+      "alto": 352,
+      "celda": [
+        80,
+        88
+      ],
+      "sprites": {
+        "roble_primavera_0": {
+          "x": 0,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            24,
+            69,
+            32,
+            18
+          ]
+        },
+        "roble_primavera_1": {
+          "x": 80,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            19,
+            56,
+            41,
+            31
+          ]
+        },
+        "roble_primavera_2": {
+          "x": 160,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            13,
+            30,
+            53,
+            57
+          ]
+        },
+        "roble_primavera_3": {
+          "x": 240,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            8,
+            19,
+            64,
+            68
+          ]
+        },
+        "roble_primavera_4": {
+          "x": 320,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            14,
+            76,
+            73
+          ]
+        },
+        "roble_verano_0": {
+          "x": 0,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            24,
+            69,
+            32,
+            18
+          ]
+        },
+        "roble_verano_1": {
+          "x": 80,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            19,
+            56,
+            41,
+            31
+          ]
+        },
+        "roble_verano_2": {
+          "x": 160,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            13,
+            30,
+            53,
+            57
+          ]
+        },
+        "roble_verano_3": {
+          "x": 240,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            8,
+            19,
+            64,
+            68
+          ]
+        },
+        "roble_verano_4": {
+          "x": 320,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            14,
+            76,
+            73
+          ]
+        },
+        "roble_otono_0": {
+          "x": 0,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            24,
+            69,
+            32,
+            18
+          ]
+        },
+        "roble_otono_1": {
+          "x": 80,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            19,
+            56,
+            41,
+            31
+          ]
+        },
+        "roble_otono_2": {
+          "x": 160,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            13,
+            30,
+            53,
+            57
+          ]
+        },
+        "roble_otono_3": {
+          "x": 240,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            8,
+            19,
+            64,
+            68
+          ]
+        },
+        "roble_otono_4": {
+          "x": 320,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            14,
+            76,
+            73
+          ]
+        },
+        "roble_invierno_0": {
+          "x": 0,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            24,
+            69,
+            32,
+            18
+          ]
+        },
+        "roble_invierno_1": {
+          "x": 80,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            19,
+            56,
+            41,
+            31
+          ]
+        },
+        "roble_invierno_2": {
+          "x": 160,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            13,
+            30,
+            53,
+            57
+          ]
+        },
+        "roble_invierno_3": {
+          "x": 240,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            8,
+            19,
+            64,
+            68
+          ]
+        },
+        "roble_invierno_4": {
+          "x": 320,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            14,
+            76,
+            73
+          ]
+        }
+      }
+    },
+    "taiga": {
+      "archivo": "atlas/taiga.png",
+      "ancho": 400,
+      "alto": 352,
+      "celda": [
+        80,
+        88
+      ],
+      "sprites": {
+        "taiga_primavera_0": {
+          "x": 0,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            24,
+            69,
+            32,
+            18
+          ]
+        },
+        "taiga_primavera_1": {
+          "x": 80,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            19,
+            52,
+            41,
+            35
+          ]
+        },
+        "taiga_primavera_2": {
+          "x": 160,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            13,
+            31,
+            53,
+            56
+          ]
+        },
+        "taiga_primavera_3": {
+          "x": 240,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            10,
+            17,
+            60,
+            70
+          ]
+        },
+        "taiga_primavera_4": {
+          "x": 320,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            5,
+            4,
+            69,
+            83
+          ]
+        },
+        "taiga_verano_0": {
+          "x": 0,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            24,
+            69,
+            32,
+            18
+          ]
+        },
+        "taiga_verano_1": {
+          "x": 80,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            19,
+            52,
+            41,
+            35
+          ]
+        },
+        "taiga_verano_2": {
+          "x": 160,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            13,
+            31,
+            53,
+            56
+          ]
+        },
+        "taiga_verano_3": {
+          "x": 240,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            10,
+            17,
+            60,
+            70
+          ]
+        },
+        "taiga_verano_4": {
+          "x": 320,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            5,
+            4,
+            69,
+            83
+          ]
+        },
+        "taiga_otono_0": {
+          "x": 0,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            24,
+            69,
+            32,
+            18
+          ]
+        },
+        "taiga_otono_1": {
+          "x": 80,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            19,
+            52,
+            41,
+            35
+          ]
+        },
+        "taiga_otono_2": {
+          "x": 160,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            13,
+            31,
+            53,
+            56
+          ]
+        },
+        "taiga_otono_3": {
+          "x": 240,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            10,
+            17,
+            60,
+            70
+          ]
+        },
+        "taiga_otono_4": {
+          "x": 320,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            5,
+            4,
+            69,
+            83
+          ]
+        },
+        "taiga_invierno_0": {
+          "x": 0,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            24,
+            69,
+            32,
+            18
+          ]
+        },
+        "taiga_invierno_1": {
+          "x": 80,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            19,
+            52,
+            41,
+            35
+          ]
+        },
+        "taiga_invierno_2": {
+          "x": 160,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            13,
+            31,
+            53,
+            56
+          ]
+        },
+        "taiga_invierno_3": {
+          "x": 240,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            10,
+            17,
+            60,
+            70
+          ]
+        },
+        "taiga_invierno_4": {
+          "x": 320,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            5,
+            4,
+            69,
+            83
+          ]
+        }
+      }
+    },
+    "acacia": {
+      "archivo": "atlas/acacia.png",
+      "ancho": 400,
+      "alto": 352,
+      "celda": [
+        80,
+        88
+      ],
+      "sprites": {
+        "acacia_primavera_0": {
+          "x": 0,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            24,
+            70,
+            32,
+            17
+          ]
+        },
+        "acacia_primavera_1": {
+          "x": 80,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            19,
+            56,
+            41,
+            31
+          ]
+        },
+        "acacia_primavera_2": {
+          "x": 160,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            13,
+            43,
+            53,
+            44
+          ]
+        },
+        "acacia_primavera_3": {
+          "x": 240,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            8,
+            34,
+            64,
+            53
+          ]
+        },
+        "acacia_primavera_4": {
+          "x": 320,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            24,
+            76,
+            63
+          ]
+        },
+        "acacia_verano_0": {
+          "x": 0,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            24,
+            70,
+            32,
+            17
+          ]
+        },
+        "acacia_verano_1": {
+          "x": 80,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            19,
+            56,
+            41,
+            31
+          ]
+        },
+        "acacia_verano_2": {
+          "x": 160,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            13,
+            43,
+            53,
+            44
+          ]
+        },
+        "acacia_verano_3": {
+          "x": 240,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            8,
+            34,
+            64,
+            53
+          ]
+        },
+        "acacia_verano_4": {
+          "x": 320,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            24,
+            76,
+            63
+          ]
+        },
+        "acacia_otono_0": {
+          "x": 0,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            24,
+            70,
+            32,
+            17
+          ]
+        },
+        "acacia_otono_1": {
+          "x": 80,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            19,
+            56,
+            41,
+            31
+          ]
+        },
+        "acacia_otono_2": {
+          "x": 160,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            13,
+            43,
+            53,
+            44
+          ]
+        },
+        "acacia_otono_3": {
+          "x": 240,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            8,
+            34,
+            64,
+            53
+          ]
+        },
+        "acacia_otono_4": {
+          "x": 320,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            24,
+            76,
+            63
+          ]
+        },
+        "acacia_invierno_0": {
+          "x": 0,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            24,
+            70,
+            32,
+            17
+          ]
+        },
+        "acacia_invierno_1": {
+          "x": 80,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            19,
+            56,
+            41,
+            31
+          ]
+        },
+        "acacia_invierno_2": {
+          "x": 160,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            13,
+            43,
+            53,
+            44
+          ]
+        },
+        "acacia_invierno_3": {
+          "x": 240,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            8,
+            34,
+            64,
+            53
+          ]
+        },
+        "acacia_invierno_4": {
+          "x": 320,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            24,
+            76,
+            63
+          ]
+        }
+      }
+    },
+    "tocones": {
+      "archivo": "atlas/tocones.png",
+      "ancho": 256,
+      "alto": 48,
+      "celda": [
+        64,
+        48
+      ],
+      "sprites": {
+        "tocon_primavera": {
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 48,
+          "anchorX": 32,
+          "anchorY": 47,
+          "contenido": [
+            4,
+            15,
+            56,
+            32
+          ]
+        },
+        "tocon_verano": {
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 48,
+          "anchorX": 32,
+          "anchorY": 47,
+          "contenido": [
+            4,
+            15,
+            56,
+            32
+          ]
+        },
+        "tocon_otono": {
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 48,
+          "anchorX": 32,
+          "anchorY": 47,
+          "contenido": [
+            4,
+            15,
+            56,
+            32
+          ]
+        },
+        "tocon_invierno": {
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 48,
+          "anchorX": 32,
+          "anchorY": 47,
+          "contenido": [
+            4,
+            15,
+            56,
+            32
+          ]
+        }
+      }
+    },
+    "cesped": {
+      "archivo": "atlas/cesped.png",
+      "ancho": 256,
+      "alto": 128,
+      "celda": [
+        32,
+        32
+      ],
+      "sprites": {
+        "cesped_primavera_0": {
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_primavera_1": {
+          "x": 32,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_primavera_2": {
+          "x": 64,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_primavera_3": {
+          "x": 96,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_primavera_4": {
+          "x": 128,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_primavera_5": {
+          "x": 160,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_primavera_6": {
+          "x": 192,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_primavera_7": {
+          "x": 224,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_verano_0": {
+          "x": 0,
+          "y": 32,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_verano_1": {
+          "x": 32,
+          "y": 32,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_verano_2": {
+          "x": 64,
+          "y": 32,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_verano_3": {
+          "x": 96,
+          "y": 32,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_verano_4": {
+          "x": 128,
+          "y": 32,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_verano_5": {
+          "x": 160,
+          "y": 32,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_verano_6": {
+          "x": 192,
+          "y": 32,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_verano_7": {
+          "x": 224,
+          "y": 32,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_otono_0": {
+          "x": 0,
+          "y": 64,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_otono_1": {
+          "x": 32,
+          "y": 64,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_otono_2": {
+          "x": 64,
+          "y": 64,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_otono_3": {
+          "x": 96,
+          "y": 64,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_otono_4": {
+          "x": 128,
+          "y": 64,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_otono_5": {
+          "x": 160,
+          "y": 64,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_otono_6": {
+          "x": 192,
+          "y": 64,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_otono_7": {
+          "x": 224,
+          "y": 64,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_invierno_0": {
+          "x": 0,
+          "y": 96,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_invierno_1": {
+          "x": 32,
+          "y": 96,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_invierno_2": {
+          "x": 64,
+          "y": 96,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_invierno_3": {
+          "x": 96,
+          "y": 96,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_invierno_4": {
+          "x": 128,
+          "y": 96,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_invierno_5": {
+          "x": 160,
+          "y": 96,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_invierno_6": {
+          "x": 192,
+          "y": 96,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "cesped_invierno_7": {
+          "x": 224,
+          "y": 96,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        }
+      }
+    },
+    "cielo": {
+      "archivo": "atlas/cielo.png",
+      "ancho": 320,
+      "alto": 360,
+      "celda": [
+        320,
+        72
+      ],
+      "sprites": {
+        "madrugada": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 72,
+          "anchorX": 160,
+          "anchorY": 72
+        },
+        "manana": {
+          "x": 0,
+          "y": 72,
+          "w": 320,
+          "h": 72,
+          "anchorX": 160,
+          "anchorY": 72
+        },
+        "mediodia": {
+          "x": 0,
+          "y": 144,
+          "w": 320,
+          "h": 72,
+          "anchorX": 160,
+          "anchorY": 72
+        },
+        "atardecer": {
+          "x": 0,
+          "y": 216,
+          "w": 320,
+          "h": 72,
+          "anchorX": 160,
+          "anchorY": 72
+        },
+        "noche": {
+          "x": 0,
+          "y": 288,
+          "w": 320,
+          "h": 72,
+          "anchorX": 160,
+          "anchorY": 72
+        }
+      }
+    },
+    "horizonte": {
+      "archivo": "atlas/horizonte.png",
+      "ancho": 320,
+      "alto": 220,
+      "celda": [
+        320,
+        55
+      ],
+      "sprites": {
+        "primavera": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 55,
+          "anchorX": 160,
+          "anchorY": 55
+        },
+        "verano": {
+          "x": 0,
+          "y": 55,
+          "w": 320,
+          "h": 55,
+          "anchorX": 160,
+          "anchorY": 55
+        },
+        "otono": {
+          "x": 0,
+          "y": 110,
+          "w": 320,
+          "h": 55,
+          "anchorX": 160,
+          "anchorY": 55
+        },
+        "invierno": {
+          "x": 0,
+          "y": 165,
+          "w": 320,
+          "h": 55,
+          "anchorX": 160,
+          "anchorY": 55
+        }
+      }
+    },
+    "parcelas": {
+      "archivo": "atlas/parcelas.png",
+      "ancho": 480,
+      "alto": 320,
+      "celda": [
+        96,
+        80
+      ],
+      "sprites": {
+        "arbol_primavera": {
+          "x": 0,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "cultivo_primavera": {
+          "x": 96,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "slimes_primavera": {
+          "x": 192,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "aves_primavera": {
+          "x": 288,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "vacas_primavera": {
+          "x": 384,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "arbol_verano": {
+          "x": 0,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "cultivo_verano": {
+          "x": 96,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "slimes_verano": {
+          "x": 192,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "aves_verano": {
+          "x": 288,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "vacas_verano": {
+          "x": 384,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "arbol_otono": {
+          "x": 0,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "cultivo_otono": {
+          "x": 96,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "slimes_otono": {
+          "x": 192,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "aves_otono": {
+          "x": 288,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "vacas_otono": {
+          "x": 384,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "arbol_invierno": {
+          "x": 0,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "cultivo_invierno": {
+          "x": 96,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "slimes_invierno": {
+          "x": 192,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "aves_invierno": {
+          "x": 288,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "vacas_invierno": {
+          "x": 384,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        }
+      }
+    },
+    "cercos_traseros": {
+      "archivo": "atlas/cercos_traseros.png",
+      "ancho": 480,
+      "alto": 320,
+      "celda": [
+        96,
+        80
+      ],
+      "sprites": {
+        "arbol_primavera": {
+          "x": 0,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "cultivo_primavera": {
+          "x": 96,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "slimes_primavera": {
+          "x": 192,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "aves_primavera": {
+          "x": 288,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "vacas_primavera": {
+          "x": 384,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "arbol_verano": {
+          "x": 0,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "cultivo_verano": {
+          "x": 96,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "slimes_verano": {
+          "x": 192,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "aves_verano": {
+          "x": 288,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "vacas_verano": {
+          "x": 384,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "arbol_otono": {
+          "x": 0,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "cultivo_otono": {
+          "x": 96,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "slimes_otono": {
+          "x": 192,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "aves_otono": {
+          "x": 288,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "vacas_otono": {
+          "x": 384,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "arbol_invierno": {
+          "x": 0,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "cultivo_invierno": {
+          "x": 96,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "slimes_invierno": {
+          "x": 192,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "aves_invierno": {
+          "x": 288,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "vacas_invierno": {
+          "x": 384,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        }
+      }
+    },
+    "cercos_delanteros": {
+      "archivo": "atlas/cercos_delanteros.png",
+      "ancho": 480,
+      "alto": 320,
+      "celda": [
+        96,
+        80
+      ],
+      "sprites": {
+        "arbol_primavera": {
+          "x": 0,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "cultivo_primavera": {
+          "x": 96,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "slimes_primavera": {
+          "x": 192,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "aves_primavera": {
+          "x": 288,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "vacas_primavera": {
+          "x": 384,
+          "y": 0,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "arbol_verano": {
+          "x": 0,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "cultivo_verano": {
+          "x": 96,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "slimes_verano": {
+          "x": 192,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "aves_verano": {
+          "x": 288,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "vacas_verano": {
+          "x": 384,
+          "y": 80,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "arbol_otono": {
+          "x": 0,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "cultivo_otono": {
+          "x": 96,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "slimes_otono": {
+          "x": 192,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "aves_otono": {
+          "x": 288,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "vacas_otono": {
+          "x": 384,
+          "y": 160,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "arbol_invierno": {
+          "x": 0,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "cultivo_invierno": {
+          "x": 96,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "slimes_invierno": {
+          "x": 192,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "aves_invierno": {
+          "x": 288,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        },
+        "vacas_invierno": {
+          "x": 384,
+          "y": 240,
+          "w": 96,
+          "h": 80,
+          "anchorX": 48,
+          "anchorY": 79
+        }
+      }
+    },
+    "cultivos_ilustrados": {
+      "archivo": "atlas/cultivos_ilustrados.png",
+      "ancho": 384,
+      "alto": 384,
+      "celda": [
+        96,
+        96
+      ],
+      "sprites": {
+        "wumpa_0": {
+          "x": 0,
+          "y": 0,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            20,
+            92,
+            75
+          ]
+        },
+        "wumpa_1": {
+          "x": 96,
+          "y": 0,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            20,
+            92,
+            75
+          ]
+        },
+        "wumpa_2": {
+          "x": 192,
+          "y": 0,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            11,
+            92,
+            84
+          ]
+        },
+        "wumpa_3": {
+          "x": 288,
+          "y": 0,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            3,
+            91,
+            92
+          ]
+        },
+        "trigo_0": {
+          "x": 0,
+          "y": 96,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            21,
+            92,
+            74
+          ]
+        },
+        "trigo_1": {
+          "x": 96,
+          "y": 96,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            21,
+            92,
+            74
+          ]
+        },
+        "trigo_2": {
+          "x": 192,
+          "y": 96,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            21,
+            92,
+            74
+          ]
+        },
+        "trigo_3": {
+          "x": 288,
+          "y": 96,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            7,
+            92,
+            88
+          ]
+        },
+        "maiz_0": {
+          "x": 0,
+          "y": 192,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            21,
+            92,
+            74
+          ]
+        },
+        "maiz_1": {
+          "x": 96,
+          "y": 192,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            21,
+            92,
+            74
+          ]
+        },
+        "maiz_2": {
+          "x": 192,
+          "y": 192,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            7,
+            92,
+            88
+          ]
+        },
+        "maiz_3": {
+          "x": 288,
+          "y": 192,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            3,
+            3,
+            89,
+            92
+          ]
+        },
+        "papa_0": {
+          "x": 0,
+          "y": 288,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            20,
+            92,
+            75
+          ]
+        },
+        "papa_1": {
+          "x": 96,
+          "y": 288,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            20,
+            92,
+            75
+          ]
+        },
+        "papa_2": {
+          "x": 192,
+          "y": 288,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            18,
+            92,
+            77
+          ]
+        },
+        "papa_3": {
+          "x": 288,
+          "y": 288,
+          "w": 96,
+          "h": 96,
+          "anchorX": 48,
+          "anchorY": 95,
+          "contenido": [
+            2,
+            8,
+            92,
+            87
+          ]
+        }
+      }
+    },
+    "cultivos": {
+      "archivo": "atlas/cultivos.png",
+      "sprites": {
+        "wumpa_primavera_0": {
+          "x": 0,
+          "y": 0,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_primavera_1": {
+          "x": 34,
+          "y": 0,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_primavera_2": {
+          "x": 68,
+          "y": 0,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_primavera_3": {
+          "x": 102,
+          "y": 0,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_primavera_seco": {
+          "x": 136,
+          "y": 0,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_primavera_muerto": {
+          "x": 170,
+          "y": 0,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_primavera_0": {
+          "x": 0,
+          "y": 34,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_primavera_1": {
+          "x": 34,
+          "y": 34,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_primavera_2": {
+          "x": 68,
+          "y": 34,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_primavera_3": {
+          "x": 102,
+          "y": 34,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_primavera_seco": {
+          "x": 136,
+          "y": 34,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_primavera_muerto": {
+          "x": 170,
+          "y": 34,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_primavera_0": {
+          "x": 0,
+          "y": 68,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_primavera_1": {
+          "x": 34,
+          "y": 68,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_primavera_2": {
+          "x": 68,
+          "y": 68,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_primavera_3": {
+          "x": 102,
+          "y": 68,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_primavera_seco": {
+          "x": 136,
+          "y": 68,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_primavera_muerto": {
+          "x": 170,
+          "y": 68,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_primavera_0": {
+          "x": 0,
+          "y": 102,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_primavera_1": {
+          "x": 34,
+          "y": 102,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_primavera_2": {
+          "x": 68,
+          "y": 102,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_primavera_3": {
+          "x": 102,
+          "y": 102,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_primavera_seco": {
+          "x": 136,
+          "y": 102,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_primavera_muerto": {
+          "x": 170,
+          "y": 102,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_primavera_0": {
+          "x": 0,
+          "y": 136,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_primavera_1": {
+          "x": 34,
+          "y": 136,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_primavera_2": {
+          "x": 68,
+          "y": 136,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_primavera_3": {
+          "x": 102,
+          "y": 136,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_primavera_seco": {
+          "x": 136,
+          "y": 136,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_primavera_muerto": {
+          "x": 170,
+          "y": 136,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_primavera_0": {
+          "x": 0,
+          "y": 170,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_primavera_1": {
+          "x": 34,
+          "y": 170,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_primavera_2": {
+          "x": 68,
+          "y": 170,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_primavera_3": {
+          "x": 102,
+          "y": 170,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_primavera_seco": {
+          "x": 136,
+          "y": 170,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_primavera_muerto": {
+          "x": 170,
+          "y": 170,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_primavera_0": {
+          "x": 0,
+          "y": 204,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_primavera_1": {
+          "x": 34,
+          "y": 204,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_primavera_2": {
+          "x": 68,
+          "y": 204,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_primavera_3": {
+          "x": 102,
+          "y": 204,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_primavera_seco": {
+          "x": 136,
+          "y": 204,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_primavera_muerto": {
+          "x": 170,
+          "y": 204,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_primavera_0": {
+          "x": 0,
+          "y": 238,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_primavera_1": {
+          "x": 34,
+          "y": 238,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_primavera_2": {
+          "x": 68,
+          "y": 238,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_primavera_3": {
+          "x": 102,
+          "y": 238,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_primavera_seco": {
+          "x": 136,
+          "y": 238,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_primavera_muerto": {
+          "x": 170,
+          "y": 238,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_primavera_0": {
+          "x": 0,
+          "y": 272,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_primavera_1": {
+          "x": 34,
+          "y": 272,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_primavera_2": {
+          "x": 68,
+          "y": 272,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_primavera_3": {
+          "x": 102,
+          "y": 272,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_primavera_seco": {
+          "x": 136,
+          "y": 272,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_primavera_muerto": {
+          "x": 170,
+          "y": 272,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_primavera_0": {
+          "x": 0,
+          "y": 306,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_primavera_1": {
+          "x": 34,
+          "y": 306,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_primavera_2": {
+          "x": 68,
+          "y": 306,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_primavera_3": {
+          "x": 102,
+          "y": 306,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_primavera_seco": {
+          "x": 136,
+          "y": 306,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_primavera_muerto": {
+          "x": 170,
+          "y": 306,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_verano_0": {
+          "x": 0,
+          "y": 340,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_verano_1": {
+          "x": 34,
+          "y": 340,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_verano_2": {
+          "x": 68,
+          "y": 340,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_verano_3": {
+          "x": 102,
+          "y": 340,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_verano_seco": {
+          "x": 136,
+          "y": 340,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_verano_muerto": {
+          "x": 170,
+          "y": 340,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_verano_0": {
+          "x": 0,
+          "y": 374,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_verano_1": {
+          "x": 34,
+          "y": 374,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_verano_2": {
+          "x": 68,
+          "y": 374,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_verano_3": {
+          "x": 102,
+          "y": 374,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_verano_seco": {
+          "x": 136,
+          "y": 374,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_verano_muerto": {
+          "x": 170,
+          "y": 374,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_verano_0": {
+          "x": 0,
+          "y": 408,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_verano_1": {
+          "x": 34,
+          "y": 408,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_verano_2": {
+          "x": 68,
+          "y": 408,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_verano_3": {
+          "x": 102,
+          "y": 408,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_verano_seco": {
+          "x": 136,
+          "y": 408,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_verano_muerto": {
+          "x": 170,
+          "y": 408,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_verano_0": {
+          "x": 0,
+          "y": 442,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_verano_1": {
+          "x": 34,
+          "y": 442,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_verano_2": {
+          "x": 68,
+          "y": 442,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_verano_3": {
+          "x": 102,
+          "y": 442,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_verano_seco": {
+          "x": 136,
+          "y": 442,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_verano_muerto": {
+          "x": 170,
+          "y": 442,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_verano_0": {
+          "x": 0,
+          "y": 476,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_verano_1": {
+          "x": 34,
+          "y": 476,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_verano_2": {
+          "x": 68,
+          "y": 476,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_verano_3": {
+          "x": 102,
+          "y": 476,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_verano_seco": {
+          "x": 136,
+          "y": 476,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_verano_muerto": {
+          "x": 170,
+          "y": 476,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_verano_0": {
+          "x": 0,
+          "y": 510,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_verano_1": {
+          "x": 34,
+          "y": 510,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_verano_2": {
+          "x": 68,
+          "y": 510,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_verano_3": {
+          "x": 102,
+          "y": 510,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_verano_seco": {
+          "x": 136,
+          "y": 510,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_verano_muerto": {
+          "x": 170,
+          "y": 510,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_verano_0": {
+          "x": 0,
+          "y": 544,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_verano_1": {
+          "x": 34,
+          "y": 544,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_verano_2": {
+          "x": 68,
+          "y": 544,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_verano_3": {
+          "x": 102,
+          "y": 544,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_verano_seco": {
+          "x": 136,
+          "y": 544,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_verano_muerto": {
+          "x": 170,
+          "y": 544,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_verano_0": {
+          "x": 0,
+          "y": 578,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_verano_1": {
+          "x": 34,
+          "y": 578,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_verano_2": {
+          "x": 68,
+          "y": 578,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_verano_3": {
+          "x": 102,
+          "y": 578,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_verano_seco": {
+          "x": 136,
+          "y": 578,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_verano_muerto": {
+          "x": 170,
+          "y": 578,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_verano_0": {
+          "x": 0,
+          "y": 612,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_verano_1": {
+          "x": 34,
+          "y": 612,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_verano_2": {
+          "x": 68,
+          "y": 612,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_verano_3": {
+          "x": 102,
+          "y": 612,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_verano_seco": {
+          "x": 136,
+          "y": 612,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_verano_muerto": {
+          "x": 170,
+          "y": 612,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_verano_0": {
+          "x": 0,
+          "y": 646,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_verano_1": {
+          "x": 34,
+          "y": 646,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_verano_2": {
+          "x": 68,
+          "y": 646,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_verano_3": {
+          "x": 102,
+          "y": 646,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_verano_seco": {
+          "x": 136,
+          "y": 646,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_verano_muerto": {
+          "x": 170,
+          "y": 646,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_otono_0": {
+          "x": 0,
+          "y": 680,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_otono_1": {
+          "x": 34,
+          "y": 680,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_otono_2": {
+          "x": 68,
+          "y": 680,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_otono_3": {
+          "x": 102,
+          "y": 680,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_otono_seco": {
+          "x": 136,
+          "y": 680,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_otono_muerto": {
+          "x": 170,
+          "y": 680,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_otono_0": {
+          "x": 0,
+          "y": 714,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_otono_1": {
+          "x": 34,
+          "y": 714,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_otono_2": {
+          "x": 68,
+          "y": 714,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_otono_3": {
+          "x": 102,
+          "y": 714,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_otono_seco": {
+          "x": 136,
+          "y": 714,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_otono_muerto": {
+          "x": 170,
+          "y": 714,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_otono_0": {
+          "x": 0,
+          "y": 748,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_otono_1": {
+          "x": 34,
+          "y": 748,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_otono_2": {
+          "x": 68,
+          "y": 748,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_otono_3": {
+          "x": 102,
+          "y": 748,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_otono_seco": {
+          "x": 136,
+          "y": 748,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_otono_muerto": {
+          "x": 170,
+          "y": 748,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_otono_0": {
+          "x": 0,
+          "y": 782,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_otono_1": {
+          "x": 34,
+          "y": 782,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_otono_2": {
+          "x": 68,
+          "y": 782,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_otono_3": {
+          "x": 102,
+          "y": 782,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_otono_seco": {
+          "x": 136,
+          "y": 782,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_otono_muerto": {
+          "x": 170,
+          "y": 782,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_otono_0": {
+          "x": 0,
+          "y": 816,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_otono_1": {
+          "x": 34,
+          "y": 816,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_otono_2": {
+          "x": 68,
+          "y": 816,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_otono_3": {
+          "x": 102,
+          "y": 816,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_otono_seco": {
+          "x": 136,
+          "y": 816,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_otono_muerto": {
+          "x": 170,
+          "y": 816,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_otono_0": {
+          "x": 0,
+          "y": 850,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_otono_1": {
+          "x": 34,
+          "y": 850,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_otono_2": {
+          "x": 68,
+          "y": 850,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_otono_3": {
+          "x": 102,
+          "y": 850,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_otono_seco": {
+          "x": 136,
+          "y": 850,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_otono_muerto": {
+          "x": 170,
+          "y": 850,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_otono_0": {
+          "x": 0,
+          "y": 884,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_otono_1": {
+          "x": 34,
+          "y": 884,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_otono_2": {
+          "x": 68,
+          "y": 884,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_otono_3": {
+          "x": 102,
+          "y": 884,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_otono_seco": {
+          "x": 136,
+          "y": 884,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_otono_muerto": {
+          "x": 170,
+          "y": 884,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_otono_0": {
+          "x": 0,
+          "y": 918,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_otono_1": {
+          "x": 34,
+          "y": 918,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_otono_2": {
+          "x": 68,
+          "y": 918,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_otono_3": {
+          "x": 102,
+          "y": 918,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_otono_seco": {
+          "x": 136,
+          "y": 918,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_otono_muerto": {
+          "x": 170,
+          "y": 918,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_otono_0": {
+          "x": 0,
+          "y": 952,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_otono_1": {
+          "x": 34,
+          "y": 952,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_otono_2": {
+          "x": 68,
+          "y": 952,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_otono_3": {
+          "x": 102,
+          "y": 952,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_otono_seco": {
+          "x": 136,
+          "y": 952,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_otono_muerto": {
+          "x": 170,
+          "y": 952,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_otono_0": {
+          "x": 0,
+          "y": 986,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_otono_1": {
+          "x": 34,
+          "y": 986,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_otono_2": {
+          "x": 68,
+          "y": 986,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_otono_3": {
+          "x": 102,
+          "y": 986,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_otono_seco": {
+          "x": 136,
+          "y": 986,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_otono_muerto": {
+          "x": 170,
+          "y": 986,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_invierno_0": {
+          "x": 0,
+          "y": 1020,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_invierno_1": {
+          "x": 34,
+          "y": 1020,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_invierno_2": {
+          "x": 68,
+          "y": 1020,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_invierno_3": {
+          "x": 102,
+          "y": 1020,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_invierno_seco": {
+          "x": 136,
+          "y": 1020,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "wumpa_invierno_muerto": {
+          "x": 170,
+          "y": 1020,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_invierno_0": {
+          "x": 0,
+          "y": 1054,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_invierno_1": {
+          "x": 34,
+          "y": 1054,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_invierno_2": {
+          "x": 68,
+          "y": 1054,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_invierno_3": {
+          "x": 102,
+          "y": 1054,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_invierno_seco": {
+          "x": 136,
+          "y": 1054,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trigo_invierno_muerto": {
+          "x": 170,
+          "y": 1054,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_invierno_0": {
+          "x": 0,
+          "y": 1088,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_invierno_1": {
+          "x": 34,
+          "y": 1088,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_invierno_2": {
+          "x": 68,
+          "y": 1088,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_invierno_3": {
+          "x": 102,
+          "y": 1088,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_invierno_seco": {
+          "x": 136,
+          "y": 1088,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "maiz_invierno_muerto": {
+          "x": 170,
+          "y": 1088,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_invierno_0": {
+          "x": 0,
+          "y": 1122,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_invierno_1": {
+          "x": 34,
+          "y": 1122,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_invierno_2": {
+          "x": 68,
+          "y": 1122,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_invierno_3": {
+          "x": 102,
+          "y": 1122,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_invierno_seco": {
+          "x": 136,
+          "y": 1122,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "papa_invierno_muerto": {
+          "x": 170,
+          "y": 1122,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_invierno_0": {
+          "x": 0,
+          "y": 1156,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_invierno_1": {
+          "x": 34,
+          "y": 1156,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_invierno_2": {
+          "x": 68,
+          "y": 1156,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_invierno_3": {
+          "x": 102,
+          "y": 1156,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_invierno_seco": {
+          "x": 136,
+          "y": 1156,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "jengibre_invierno_muerto": {
+          "x": 170,
+          "y": 1156,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_invierno_0": {
+          "x": 0,
+          "y": 1190,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_invierno_1": {
+          "x": 34,
+          "y": 1190,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_invierno_2": {
+          "x": 68,
+          "y": 1190,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_invierno_3": {
+          "x": 102,
+          "y": 1190,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_invierno_seco": {
+          "x": 136,
+          "y": 1190,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "naranja_invierno_muerto": {
+          "x": 170,
+          "y": 1190,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_invierno_0": {
+          "x": 0,
+          "y": 1224,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_invierno_1": {
+          "x": 34,
+          "y": 1224,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_invierno_2": {
+          "x": 68,
+          "y": 1224,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_invierno_3": {
+          "x": 102,
+          "y": 1224,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_invierno_seco": {
+          "x": 136,
+          "y": 1224,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "calabaza_invierno_muerto": {
+          "x": 170,
+          "y": 1224,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_invierno_0": {
+          "x": 0,
+          "y": 1258,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_invierno_1": {
+          "x": 34,
+          "y": 1258,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_invierno_2": {
+          "x": 68,
+          "y": 1258,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_invierno_3": {
+          "x": 102,
+          "y": 1258,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_invierno_seco": {
+          "x": 136,
+          "y": 1258,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "loto_invierno_muerto": {
+          "x": 170,
+          "y": 1258,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_invierno_0": {
+          "x": 0,
+          "y": 1292,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_invierno_1": {
+          "x": 34,
+          "y": 1292,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_invierno_2": {
+          "x": 68,
+          "y": 1292,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_invierno_3": {
+          "x": 102,
+          "y": 1292,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_invierno_seco": {
+          "x": 136,
+          "y": 1292,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "trebol_invierno_muerto": {
+          "x": 170,
+          "y": 1292,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_invierno_0": {
+          "x": 0,
+          "y": 1326,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_invierno_1": {
+          "x": 34,
+          "y": 1326,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_invierno_2": {
+          "x": 68,
+          "y": 1326,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_invierno_3": {
+          "x": 102,
+          "y": 1326,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_invierno_seco": {
+          "x": 136,
+          "y": 1326,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        },
+        "hierbas_invierno_muerto": {
+          "x": 170,
+          "y": 1326,
+          "w": 34,
+          "h": 34,
+          "anchorX": 17,
+          "anchorY": 33
+        }
+      }
+    },
+    "decoraciones": {
+      "archivo": "atlas/decoraciones.png",
+      "ancho": 512,
+      "alto": 512,
+      "celda": [
+        64,
+        64
+      ],
+      "sprites": {
+        "pozo_primavera": {
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            3,
+            60,
+            60
+          ]
+        },
+        "espantapajaros_primavera": {
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            3,
+            53,
+            60
+          ]
+        },
+        "cartel_msa_primavera": {
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            4,
+            60,
+            59
+          ]
+        },
+        "farol_primavera": {
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            3,
+            54,
+            60
+          ]
+        },
+        "buzon_primavera": {
+          "x": 256,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            6,
+            3,
+            51,
+            60
+          ]
+        },
+        "sendero_piedra_primavera": {
+          "x": 320,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            9,
+            60,
+            54
+          ]
+        },
+        "valla_recta_primavera": {
+          "x": 384,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            25,
+            60,
+            38
+          ]
+        },
+        "valla_esquina_primavera": {
+          "x": 448,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            17,
+            60,
+            46
+          ]
+        },
+        "porton_cerrado_primavera": {
+          "x": 0,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            21,
+            60,
+            42
+          ]
+        },
+        "porton_abierto_primavera": {
+          "x": 64,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            15,
+            60,
+            48
+          ]
+        },
+        "farol_apagado_primavera": {
+          "x": 128,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            8,
+            3,
+            48,
+            60
+          ]
+        },
+        "farol_encendido_primavera": {
+          "x": 192,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            7,
+            3,
+            49,
+            60
+          ]
+        },
+        "regadera_primavera": {
+          "x": 256,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            18,
+            60,
+            45
+          ]
+        },
+        "hacha_primavera": {
+          "x": 320,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            3,
+            54,
+            60
+          ]
+        },
+        "miel_primavera": {
+          "x": 384,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            10,
+            60,
+            53
+          ]
+        },
+        "huevo_primavera": {
+          "x": 448,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            6,
+            60,
+            57
+          ]
+        },
+        "pozo_verano": {
+          "x": 0,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            3,
+            60,
+            60
+          ]
+        },
+        "espantapajaros_verano": {
+          "x": 64,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            3,
+            53,
+            60
+          ]
+        },
+        "cartel_msa_verano": {
+          "x": 128,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            4,
+            60,
+            59
+          ]
+        },
+        "farol_verano": {
+          "x": 192,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            3,
+            54,
+            60
+          ]
+        },
+        "buzon_verano": {
+          "x": 256,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            6,
+            3,
+            51,
+            60
+          ]
+        },
+        "sendero_piedra_verano": {
+          "x": 320,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            9,
+            60,
+            54
+          ]
+        },
+        "valla_recta_verano": {
+          "x": 384,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            25,
+            60,
+            38
+          ]
+        },
+        "valla_esquina_verano": {
+          "x": 448,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            17,
+            60,
+            46
+          ]
+        },
+        "porton_cerrado_verano": {
+          "x": 0,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            21,
+            60,
+            42
+          ]
+        },
+        "porton_abierto_verano": {
+          "x": 64,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            15,
+            60,
+            48
+          ]
+        },
+        "farol_apagado_verano": {
+          "x": 128,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            8,
+            3,
+            48,
+            60
+          ]
+        },
+        "farol_encendido_verano": {
+          "x": 192,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            7,
+            3,
+            49,
+            60
+          ]
+        },
+        "regadera_verano": {
+          "x": 256,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            18,
+            60,
+            45
+          ]
+        },
+        "hacha_verano": {
+          "x": 320,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            3,
+            54,
+            60
+          ]
+        },
+        "miel_verano": {
+          "x": 384,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            10,
+            60,
+            53
+          ]
+        },
+        "huevo_verano": {
+          "x": 448,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            6,
+            60,
+            57
+          ]
+        },
+        "pozo_otono": {
+          "x": 0,
+          "y": 256,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            3,
+            60,
+            60
+          ]
+        },
+        "espantapajaros_otono": {
+          "x": 64,
+          "y": 256,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            3,
+            53,
+            60
+          ]
+        },
+        "cartel_msa_otono": {
+          "x": 128,
+          "y": 256,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            4,
+            60,
+            59
+          ]
+        },
+        "farol_otono": {
+          "x": 192,
+          "y": 256,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            3,
+            54,
+            60
+          ]
+        },
+        "buzon_otono": {
+          "x": 256,
+          "y": 256,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            6,
+            3,
+            51,
+            60
+          ]
+        },
+        "sendero_piedra_otono": {
+          "x": 320,
+          "y": 256,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            9,
+            60,
+            54
+          ]
+        },
+        "valla_recta_otono": {
+          "x": 384,
+          "y": 256,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            25,
+            60,
+            38
+          ]
+        },
+        "valla_esquina_otono": {
+          "x": 448,
+          "y": 256,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            17,
+            60,
+            46
+          ]
+        },
+        "porton_cerrado_otono": {
+          "x": 0,
+          "y": 320,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            21,
+            60,
+            42
+          ]
+        },
+        "porton_abierto_otono": {
+          "x": 64,
+          "y": 320,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            15,
+            60,
+            48
+          ]
+        },
+        "farol_apagado_otono": {
+          "x": 128,
+          "y": 320,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            8,
+            3,
+            48,
+            60
+          ]
+        },
+        "farol_encendido_otono": {
+          "x": 192,
+          "y": 320,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            7,
+            3,
+            49,
+            60
+          ]
+        },
+        "regadera_otono": {
+          "x": 256,
+          "y": 320,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            18,
+            60,
+            45
+          ]
+        },
+        "hacha_otono": {
+          "x": 320,
+          "y": 320,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            3,
+            54,
+            60
+          ]
+        },
+        "miel_otono": {
+          "x": 384,
+          "y": 320,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            10,
+            60,
+            53
+          ]
+        },
+        "huevo_otono": {
+          "x": 448,
+          "y": 320,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            6,
+            60,
+            57
+          ]
+        },
+        "pozo_invierno": {
+          "x": 0,
+          "y": 384,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            3,
+            60,
+            60
+          ]
+        },
+        "espantapajaros_invierno": {
+          "x": 64,
+          "y": 384,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            3,
+            53,
+            60
+          ]
+        },
+        "cartel_msa_invierno": {
+          "x": 128,
+          "y": 384,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            4,
+            60,
+            59
+          ]
+        },
+        "farol_invierno": {
+          "x": 192,
+          "y": 384,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            3,
+            54,
+            60
+          ]
+        },
+        "buzon_invierno": {
+          "x": 256,
+          "y": 384,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            6,
+            3,
+            51,
+            60
+          ]
+        },
+        "sendero_piedra_invierno": {
+          "x": 320,
+          "y": 384,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            9,
+            60,
+            54
+          ]
+        },
+        "valla_recta_invierno": {
+          "x": 384,
+          "y": 384,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            25,
+            60,
+            38
+          ]
+        },
+        "valla_esquina_invierno": {
+          "x": 448,
+          "y": 384,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            17,
+            60,
+            46
+          ]
+        },
+        "porton_cerrado_invierno": {
+          "x": 0,
+          "y": 448,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            21,
+            60,
+            42
+          ]
+        },
+        "porton_abierto_invierno": {
+          "x": 64,
+          "y": 448,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            15,
+            60,
+            48
+          ]
+        },
+        "farol_apagado_invierno": {
+          "x": 128,
+          "y": 448,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            8,
+            3,
+            48,
+            60
+          ]
+        },
+        "farol_encendido_invierno": {
+          "x": 192,
+          "y": 448,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            7,
+            3,
+            49,
+            60
+          ]
+        },
+        "regadera_invierno": {
+          "x": 256,
+          "y": 448,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            18,
+            60,
+            45
+          ]
+        },
+        "hacha_invierno": {
+          "x": 320,
+          "y": 448,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            3,
+            54,
+            60
+          ]
+        },
+        "miel_invierno": {
+          "x": 384,
+          "y": 448,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            10,
+            60,
+            53
+          ]
+        },
+        "huevo_invierno": {
+          "x": 448,
+          "y": 448,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            6,
+            60,
+            57
+          ]
+        }
+      }
+    },
+    "colmena": {
+      "archivo": "atlas/colmena.png",
+      "ancho": 320,
+      "alto": 88,
+      "celda": [
+        80,
+        88
+      ],
+      "sprites": {
+        "colmena_primavera": {
+          "x": 0,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            7,
+            76,
+            80
+          ]
+        },
+        "colmena_verano": {
+          "x": 80,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            7,
+            76,
+            80
+          ]
+        },
+        "colmena_otono": {
+          "x": 160,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            7,
+            76,
+            80
+          ]
+        },
+        "colmena_invierno": {
+          "x": 240,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            7,
+            76,
+            80
+          ]
+        }
+      }
+    },
+    "arbol_colmena_inactivo": {
+      "archivo": "atlas/arbol_colmena_inactivo.png",
+      "ancho": 320,
+      "alto": 88,
+      "celda": [
+        80,
+        88
+      ],
+      "sprites": {
+        "colmena_primavera": {
+          "x": 0,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            14,
+            76,
+            73
+          ]
+        },
+        "colmena_verano": {
+          "x": 80,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            14,
+            76,
+            73
+          ]
+        },
+        "colmena_otono": {
+          "x": 160,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            14,
+            76,
+            73
+          ]
+        },
+        "colmena_invierno": {
+          "x": 240,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            14,
+            76,
+            73
+          ]
+        }
+      }
+    },
+    "slimes": {
+      "archivo": "atlas/slimes.png",
+      "ancho": 400,
+      "alto": 1600,
+      "celda": [
+        100,
+        100
+      ],
+      "sprites": {
+        "azul_0": {
+          "x": 0,
+          "y": 0,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            18,
+            82,
+            79
+          ]
+        },
+        "azul_1": {
+          "x": 100,
+          "y": 0,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            27,
+            89,
+            70
+          ]
+        },
+        "azul_2": {
+          "x": 200,
+          "y": 0,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            9,
+            75,
+            84
+          ]
+        },
+        "azul_3": {
+          "x": 300,
+          "y": 0,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            20,
+            84,
+            77
+          ]
+        },
+        "rosa_0": {
+          "x": 0,
+          "y": 100,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            25,
+            82,
+            72
+          ]
+        },
+        "rosa_1": {
+          "x": 100,
+          "y": 100,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            34,
+            89,
+            63
+          ]
+        },
+        "rosa_2": {
+          "x": 200,
+          "y": 100,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            17,
+            75,
+            76
+          ]
+        },
+        "rosa_3": {
+          "x": 300,
+          "y": 100,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            27,
+            84,
+            70
+          ]
+        },
+        "verde_0": {
+          "x": 0,
+          "y": 200,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            21,
+            82,
+            76
+          ]
+        },
+        "verde_1": {
+          "x": 100,
+          "y": 200,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            30,
+            89,
+            67
+          ]
+        },
+        "verde_2": {
+          "x": 200,
+          "y": 200,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            12,
+            75,
+            81
+          ]
+        },
+        "verde_3": {
+          "x": 300,
+          "y": 200,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            23,
+            84,
+            74
+          ]
+        },
+        "magico_0": {
+          "x": 0,
+          "y": 300,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            22,
+            82,
+            75
+          ]
+        },
+        "magico_1": {
+          "x": 100,
+          "y": 300,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            31,
+            89,
+            66
+          ]
+        },
+        "magico_2": {
+          "x": 200,
+          "y": 300,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            13,
+            75,
+            80
+          ]
+        },
+        "magico_3": {
+          "x": 300,
+          "y": 300,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            24,
+            84,
+            73
+          ]
+        },
+        "electrico_0": {
+          "x": 0,
+          "y": 400,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            19,
+            82,
+            78
+          ]
+        },
+        "electrico_1": {
+          "x": 100,
+          "y": 400,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            28,
+            89,
+            69
+          ]
+        },
+        "electrico_2": {
+          "x": 200,
+          "y": 400,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            10,
+            75,
+            83
+          ]
+        },
+        "electrico_3": {
+          "x": 300,
+          "y": 400,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            21,
+            84,
+            76
+          ]
+        },
+        "fuego_0": {
+          "x": 0,
+          "y": 500,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            20,
+            82,
+            77
+          ]
+        },
+        "fuego_1": {
+          "x": 100,
+          "y": 500,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            29,
+            89,
+            68
+          ]
+        },
+        "fuego_2": {
+          "x": 200,
+          "y": 500,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            11,
+            75,
+            82
+          ]
+        },
+        "fuego_3": {
+          "x": 300,
+          "y": 500,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            22,
+            84,
+            75
+          ]
+        },
+        "hielo_0": {
+          "x": 0,
+          "y": 600,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            22,
+            82,
+            75
+          ]
+        },
+        "hielo_1": {
+          "x": 100,
+          "y": 600,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            31,
+            89,
+            66
+          ]
+        },
+        "hielo_2": {
+          "x": 200,
+          "y": 600,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            13,
+            75,
+            80
+          ]
+        },
+        "hielo_3": {
+          "x": 300,
+          "y": 600,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            24,
+            84,
+            73
+          ]
+        },
+        "miel_0": {
+          "x": 0,
+          "y": 700,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            16,
+            82,
+            81
+          ]
+        },
+        "miel_1": {
+          "x": 100,
+          "y": 700,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            26,
+            89,
+            71
+          ]
+        },
+        "miel_2": {
+          "x": 200,
+          "y": 700,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            7,
+            75,
+            86
+          ]
+        },
+        "miel_3": {
+          "x": 300,
+          "y": 700,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            18,
+            84,
+            79
+          ]
+        },
+        "sombra_0": {
+          "x": 0,
+          "y": 800,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            21,
+            82,
+            76
+          ]
+        },
+        "sombra_1": {
+          "x": 100,
+          "y": 800,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            30,
+            89,
+            67
+          ]
+        },
+        "sombra_2": {
+          "x": 200,
+          "y": 800,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            12,
+            75,
+            81
+          ]
+        },
+        "sombra_3": {
+          "x": 300,
+          "y": 800,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            23,
+            84,
+            74
+          ]
+        },
+        "cristal_0": {
+          "x": 0,
+          "y": 900,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            19,
+            82,
+            78
+          ]
+        },
+        "cristal_1": {
+          "x": 100,
+          "y": 900,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            28,
+            89,
+            69
+          ]
+        },
+        "cristal_2": {
+          "x": 200,
+          "y": 900,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            10,
+            75,
+            83
+          ]
+        },
+        "cristal_3": {
+          "x": 300,
+          "y": 900,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            21,
+            84,
+            76
+          ]
+        },
+        "atigrado_0": {
+          "x": 0,
+          "y": 1000,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            28,
+            82,
+            69
+          ]
+        },
+        "atigrado_1": {
+          "x": 100,
+          "y": 1000,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            36,
+            89,
+            61
+          ]
+        },
+        "atigrado_2": {
+          "x": 200,
+          "y": 1000,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            20,
+            75,
+            73
+          ]
+        },
+        "atigrado_3": {
+          "x": 300,
+          "y": 1000,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            30,
+            84,
+            67
+          ]
+        },
+        "conejo_0": {
+          "x": 0,
+          "y": 1100,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            20,
+            82,
+            77
+          ]
+        },
+        "conejo_1": {
+          "x": 100,
+          "y": 1100,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            29,
+            89,
+            68
+          ]
+        },
+        "conejo_2": {
+          "x": 200,
+          "y": 1100,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            11,
+            75,
+            82
+          ]
+        },
+        "conejo_3": {
+          "x": 300,
+          "y": 1100,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            22,
+            84,
+            75
+          ]
+        },
+        "mariposa_0": {
+          "x": 0,
+          "y": 1200,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            27,
+            82,
+            70
+          ]
+        },
+        "mariposa_1": {
+          "x": 100,
+          "y": 1200,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            35,
+            89,
+            62
+          ]
+        },
+        "mariposa_2": {
+          "x": 200,
+          "y": 1200,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            19,
+            75,
+            74
+          ]
+        },
+        "mariposa_3": {
+          "x": 300,
+          "y": 1200,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            29,
+            84,
+            68
+          ]
+        },
+        "roca_0": {
+          "x": 0,
+          "y": 1300,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            20,
+            82,
+            77
+          ]
+        },
+        "roca_1": {
+          "x": 100,
+          "y": 1300,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            29,
+            89,
+            68
+          ]
+        },
+        "roca_2": {
+          "x": 200,
+          "y": 1300,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            11,
+            75,
+            82
+          ]
+        },
+        "roca_3": {
+          "x": 300,
+          "y": 1300,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            22,
+            84,
+            75
+          ]
+        },
+        "lunar_0": {
+          "x": 0,
+          "y": 1400,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            22,
+            82,
+            75
+          ]
+        },
+        "lunar_1": {
+          "x": 100,
+          "y": 1400,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            31,
+            89,
+            66
+          ]
+        },
+        "lunar_2": {
+          "x": 200,
+          "y": 1400,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            13,
+            75,
+            80
+          ]
+        },
+        "lunar_3": {
+          "x": 300,
+          "y": 1400,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            24,
+            84,
+            73
+          ]
+        },
+        "dorado_0": {
+          "x": 0,
+          "y": 1500,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            9,
+            21,
+            82,
+            76
+          ]
+        },
+        "dorado_1": {
+          "x": 100,
+          "y": 1500,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            5,
+            30,
+            89,
+            67
+          ]
+        },
+        "dorado_2": {
+          "x": 200,
+          "y": 1500,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            12,
+            12,
+            75,
+            81
+          ]
+        },
+        "dorado_3": {
+          "x": 300,
+          "y": 1500,
+          "w": 100,
+          "h": 100,
+          "anchorX": 50,
+          "anchorY": 98,
+          "contenido": [
+            8,
+            23,
+            84,
+            74
+          ]
+        }
+      }
+    },
+    "criaturas_originales": {
+      "archivo": "atlas/criaturas_originales.png",
+      "ancho": 256,
+      "alto": 256,
+      "celda": [
+        64,
+        64
+      ],
+      "sprites": {
+        "azul": {
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            21,
+            60,
+            42
+          ]
+        },
+        "rosa": {
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            11,
+            60,
+            52
+          ]
+        },
+        "verde": {
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            10,
+            60,
+            53
+          ]
+        },
+        "magico": {
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            13,
+            60,
+            50
+          ]
+        },
+        "electrico": {
+          "x": 0,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            7,
+            60,
+            56
+          ]
+        },
+        "fuego": {
+          "x": 64,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            9,
+            60,
+            54
+          ]
+        },
+        "hielo": {
+          "x": 128,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            7,
+            60,
+            56
+          ]
+        },
+        "miel": {
+          "x": 192,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            10,
+            60,
+            53
+          ]
+        },
+        "sombra": {
+          "x": 0,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            5,
+            60,
+            58
+          ]
+        },
+        "cristal": {
+          "x": 64,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            7,
+            60,
+            56
+          ]
+        },
+        "gallina": {
+          "x": 128,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            7,
+            60,
+            56
+          ]
+        },
+        "pollito": {
+          "x": 192,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            14,
+            60,
+            49
+          ]
+        },
+        "vaca": {
+          "x": 0,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            8,
+            60,
+            55
+          ]
+        },
+        "abejas": {
+          "x": 64,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            3,
+            60,
+            60
+          ]
+        },
+        "huevo": {
+          "x": 128,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            2,
+            6,
+            60,
+            57
+          ]
+        }
+      }
+    },
+    "animales": {
+      "archivo": "atlas/animales.png",
+      "ancho": 384,
+      "alto": 64,
+      "celda": [
+        64,
+        64
+      ],
+      "sprites": {
+        "gallina": {
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            14,
+            25,
+            36,
+            38
+          ]
+        },
+        "pollito": {
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            22,
+            42,
+            20,
+            19
+          ]
+        },
+        "vaca": {
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            5,
+            19,
+            54,
+            44
+          ]
+        },
+        "ternero": {
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            14,
+            34,
+            36,
+            29
+          ]
+        },
+        "abejas": {
+          "x": 256,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            13,
+            34,
+            38,
+            29
+          ]
+        },
+        "gallo": {
+          "x": 320,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "anchorX": 32,
+          "anchorY": 63,
+          "contenido": [
+            10,
+            18,
+            43,
+            45
+          ]
+        }
+      }
+    },
+    "alexia": {
+      "archivo": "atlas/alexia.png",
+      "ancho": 320,
+      "alto": 352,
+      "celda": [
+        80,
+        88
+      ],
+      "sprites": {
+        "reposo_frente": {
+          "x": 0,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            4,
+            1,
+            72,
+            86
+          ]
+        },
+        "reposo_lado": {
+          "x": 80,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            4,
+            1,
+            72,
+            86
+          ]
+        },
+        "caminar_1": {
+          "x": 160,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            4,
+            1,
+            72,
+            86
+          ]
+        },
+        "caminar_2": {
+          "x": 240,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            3,
+            1,
+            74,
+            86
+          ]
+        },
+        "regar_1": {
+          "x": 0,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            5,
+            76,
+            82
+          ]
+        },
+        "regar_2": {
+          "x": 80,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            5,
+            76,
+            82
+          ]
+        },
+        "talar_golpe": {
+          "x": 160,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            8,
+            76,
+            79
+          ]
+        },
+        "talar_levantar": {
+          "x": 240,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            8,
+            76,
+            79
+          ]
+        },
+        "plantar_1": {
+          "x": 0,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            16,
+            76,
+            71
+          ]
+        },
+        "plantar_2": {
+          "x": 80,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            16,
+            76,
+            71
+          ]
+        },
+        "cosechar_1": {
+          "x": 160,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            15,
+            76,
+            72
+          ]
+        },
+        "cosechar_2": {
+          "x": 240,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            15,
+            76,
+            72
+          ]
+        },
+        "celebrar": {
+          "x": 0,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            6,
+            1,
+            67,
+            86
+          ]
+        },
+        "cansada": {
+          "x": 80,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            2,
+            2,
+            76,
+            85
+          ]
+        },
+        "semillas": {
+          "x": 160,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            4,
+            1,
+            71,
+            86
+          ]
+        },
+        "miel": {
+          "x": 240,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87,
+          "contenido": [
+            3,
+            1,
+            73,
+            86
+          ]
+        }
+      }
+    },
+    "caminos": {
+      "archivo": "atlas/caminos.png",
+      "ancho": 64,
+      "alto": 128,
+      "celda": [
+        32,
+        32
+      ],
+      "sprites": {
+        "tierra_primavera": {
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "piedra_primavera": {
+          "x": 32,
+          "y": 0,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "tierra_verano": {
+          "x": 0,
+          "y": 32,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "piedra_verano": {
+          "x": 32,
+          "y": 32,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "tierra_otono": {
+          "x": 0,
+          "y": 64,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "piedra_otono": {
+          "x": 32,
+          "y": 64,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "tierra_invierno": {
+          "x": 0,
+          "y": 96,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        },
+        "piedra_invierno": {
+          "x": 32,
+          "y": 96,
+          "w": 32,
+          "h": 32,
+          "anchorX": 16,
+          "anchorY": 32
+        }
+      }
+    },
+    "arboles_secos": {
+      "archivo": "atlas/arboles_secos.png",
+      "sprites": {
+        "roble_primavera_seco": {
+          "x": 0,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "roble_primavera_muerto": {
+          "x": 80,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "taiga_primavera_seco": {
+          "x": 160,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "taiga_primavera_muerto": {
+          "x": 240,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "acacia_primavera_seco": {
+          "x": 320,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "acacia_primavera_muerto": {
+          "x": 400,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "roble_verano_seco": {
+          "x": 0,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "roble_verano_muerto": {
+          "x": 80,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "taiga_verano_seco": {
+          "x": 160,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "taiga_verano_muerto": {
+          "x": 240,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "acacia_verano_seco": {
+          "x": 320,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "acacia_verano_muerto": {
+          "x": 400,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "roble_otono_seco": {
+          "x": 0,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "roble_otono_muerto": {
+          "x": 80,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "taiga_otono_seco": {
+          "x": 160,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "taiga_otono_muerto": {
+          "x": 240,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "acacia_otono_seco": {
+          "x": 320,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "acacia_otono_muerto": {
+          "x": 400,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "roble_invierno_seco": {
+          "x": 0,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "roble_invierno_muerto": {
+          "x": 80,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "taiga_invierno_seco": {
+          "x": 160,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "taiga_invierno_muerto": {
+          "x": 240,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "acacia_invierno_seco": {
+          "x": 320,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        },
+        "acacia_invierno_muerto": {
+          "x": 400,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 87
+        }
+      }
+    },
+    "alexia_viva": {
+      "archivo": "atlas/alexia_viva.png",
+      "ancho": 640,
+      "alto": 528,
+      "celda": [
+        80,
+        88
+      ],
+      "sprites": {
+        "reposo_frente": {
+          "x": 0,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            3,
+            47,
+            80
+          ]
+        },
+        "reposo_derecha": {
+          "x": 80,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            19,
+            3,
+            41,
+            80
+          ]
+        },
+        "caminar_derecha_1": {
+          "x": 160,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            15,
+            6,
+            49,
+            77
+          ]
+        },
+        "caminar_derecha_2": {
+          "x": 240,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            17,
+            4,
+            46,
+            79
+          ]
+        },
+        "regar_1": {
+          "x": 320,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            17,
+            7,
+            45,
+            76
+          ]
+        },
+        "regar_2": {
+          "x": 400,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            18,
+            7,
+            43,
+            76
+          ]
+        },
+        "talar_golpe": {
+          "x": 480,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            18,
+            10,
+            43,
+            73
+          ]
+        },
+        "talar_levantar": {
+          "x": 560,
+          "y": 0,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            9,
+            11,
+            62,
+            72
+          ]
+        },
+        "plantar_1": {
+          "x": 0,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            17,
+            23,
+            46,
+            60
+          ]
+        },
+        "plantar_2": {
+          "x": 80,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            24,
+            48,
+            59
+          ]
+        },
+        "cosechar_1": {
+          "x": 160,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            22,
+            47,
+            61
+          ]
+        },
+        "cosechar_2": {
+          "x": 240,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            19,
+            17,
+            42,
+            66
+          ]
+        },
+        "celebrar": {
+          "x": 320,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            15,
+            3,
+            50,
+            80
+          ]
+        },
+        "cansada": {
+          "x": 400,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            14,
+            4,
+            52,
+            79
+          ]
+        },
+        "semillas": {
+          "x": 480,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            17,
+            3,
+            45,
+            80
+          ]
+        },
+        "miel": {
+          "x": 560,
+          "y": 88,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            3,
+            47,
+            80
+          ]
+        },
+        "reposo_izquierda": {
+          "x": 0,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            19,
+            3,
+            41,
+            80
+          ]
+        },
+        "caminar_izquierda_1": {
+          "x": 80,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            15,
+            6,
+            49,
+            77
+          ]
+        },
+        "caminar_izquierda_2": {
+          "x": 160,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            17,
+            4,
+            46,
+            79
+          ]
+        },
+        "regar_1_izquierda": {
+          "x": 240,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            17,
+            7,
+            45,
+            76
+          ]
+        },
+        "regar_2_izquierda": {
+          "x": 320,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            18,
+            7,
+            43,
+            76
+          ]
+        },
+        "talar_golpe_izquierda": {
+          "x": 400,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            18,
+            10,
+            43,
+            73
+          ]
+        },
+        "talar_levantar_izquierda": {
+          "x": 480,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            9,
+            11,
+            62,
+            72
+          ]
+        },
+        "plantar_1_izquierda": {
+          "x": 560,
+          "y": 176,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            17,
+            23,
+            46,
+            60
+          ]
+        },
+        "plantar_2_izquierda": {
+          "x": 0,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            24,
+            48,
+            59
+          ]
+        },
+        "cosechar_1_izquierda": {
+          "x": 80,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            22,
+            47,
+            61
+          ]
+        },
+        "cosechar_2_izquierda": {
+          "x": 160,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            19,
+            17,
+            42,
+            66
+          ]
+        },
+        "inspeccionar": {
+          "x": 240,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            24,
+            48,
+            59
+          ]
+        },
+        "acariciar": {
+          "x": 320,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            17,
+            23,
+            46,
+            60
+          ]
+        },
+        "jugar": {
+          "x": 400,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            15,
+            3,
+            50,
+            80
+          ]
+        },
+        "descansar": {
+          "x": 480,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            14,
+            4,
+            52,
+            79
+          ]
+        },
+        "sentada": {
+          "x": 560,
+          "y": 264,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            23,
+            47,
+            60
+          ]
+        },
+        "apoyada": {
+          "x": 0,
+          "y": 352,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            19,
+            3,
+            42,
+            80
+          ]
+        },
+        "apoyada_izquierda": {
+          "x": 80,
+          "y": 352,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            19,
+            3,
+            42,
+            80
+          ]
+        },
+        "inspeccionar_izquierda": {
+          "x": 160,
+          "y": 352,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            24,
+            48,
+            59
+          ]
+        },
+        "acariciar_izquierda": {
+          "x": 240,
+          "y": 352,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            17,
+            23,
+            46,
+            60
+          ]
+        },
+        "jugar_izquierda": {
+          "x": 320,
+          "y": 352,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            15,
+            3,
+            50,
+            80
+          ]
+        },
+        "descansar_izquierda": {
+          "x": 400,
+          "y": 352,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            14,
+            4,
+            52,
+            79
+          ]
+        },
+        "reposo_espalda": {
+          "x": 480,
+          "y": 352,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            3,
+            47,
+            80
+          ]
+        },
+        "caminar_frente_1": {
+          "x": 560,
+          "y": 352,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            3,
+            47,
+            80
+          ]
+        },
+        "caminar_frente_2": {
+          "x": 0,
+          "y": 440,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            4,
+            47,
+            79
+          ]
+        },
+        "caminar_espalda_1": {
+          "x": 80,
+          "y": 440,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            3,
+            47,
+            80
+          ]
+        },
+        "caminar_espalda_2": {
+          "x": 160,
+          "y": 440,
+          "w": 80,
+          "h": 88,
+          "anchorX": 40,
+          "anchorY": 83,
+          "contenido": [
+            16,
+            4,
+            47,
+            79
+          ]
+        }
+      }
+    },
+    "decoraciones_extra": {
+      "archivo": "atlas/decoraciones_extra.png",
+      "ancho": 144,
+      "alto": 192,
+      "celda": [
+        48,
+        48
+      ],
+      "sprites": {
+        "estatua_primavera": {
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 48,
+          "anchorX": 24,
+          "anchorY": 43
+        },
+        "banco_primavera": {
+          "x": 48,
+          "y": 0,
+          "w": 48,
+          "h": 48,
+          "anchorX": 24,
+          "anchorY": 43
+        },
+        "jardin_primavera": {
+          "x": 96,
+          "y": 0,
+          "w": 48,
+          "h": 48,
+          "anchorX": 24,
+          "anchorY": 43
+        },
+        "estatua_verano": {
+          "x": 0,
+          "y": 48,
+          "w": 48,
+          "h": 48,
+          "anchorX": 24,
+          "anchorY": 43
+        },
+        "banco_verano": {
+          "x": 48,
+          "y": 48,
+          "w": 48,
+          "h": 48,
+          "anchorX": 24,
+          "anchorY": 43
+        },
+        "jardin_verano": {
+          "x": 96,
+          "y": 48,
+          "w": 48,
+          "h": 48,
+          "anchorX": 24,
+          "anchorY": 43
+        },
+        "estatua_otono": {
+          "x": 0,
+          "y": 96,
+          "w": 48,
+          "h": 48,
+          "anchorX": 24,
+          "anchorY": 43
+        },
+        "banco_otono": {
+          "x": 48,
+          "y": 96,
+          "w": 48,
+          "h": 48,
+          "anchorX": 24,
+          "anchorY": 43
+        },
+        "jardin_otono": {
+          "x": 96,
+          "y": 96,
+          "w": 48,
+          "h": 48,
+          "anchorX": 24,
+          "anchorY": 43
+        },
+        "estatua_invierno": {
+          "x": 0,
+          "y": 144,
+          "w": 48,
+          "h": 48,
+          "anchorX": 24,
+          "anchorY": 43
+        },
+        "banco_invierno": {
+          "x": 48,
+          "y": 144,
+          "w": 48,
+          "h": 48,
+          "anchorX": 24,
+          "anchorY": 43
+        },
+        "jardin_invierno": {
+          "x": 96,
+          "y": 144,
+          "w": 48,
+          "h": 48,
+          "anchorX": 24,
+          "anchorY": 43
+        }
+      }
+    }
+  }
+}

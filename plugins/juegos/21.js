@@ -1,0 +1,1 @@
+import{ejecutar21 as e}from"../../lib/minijuegos/21.js";export default{name:"21",aliases:["veintiuno"],category:"juegos",description:"Juega 21 contra Alexia o contra otro jugador.",usage:"21",permissions:["group"],userData:false,cooldown:0,presence:false,execute:e};

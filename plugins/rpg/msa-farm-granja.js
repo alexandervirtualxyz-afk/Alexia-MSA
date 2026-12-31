@@ -1,0 +1,1 @@
+import{crearComandoGranja as a}from"../../lib/rpg/granja-comandos.js";export default{...a("granja"),category:"rpg",description:"Consultar o visitar una granja",usage:"granja [@usuario|gestionar|avisos]",cooldown:0};

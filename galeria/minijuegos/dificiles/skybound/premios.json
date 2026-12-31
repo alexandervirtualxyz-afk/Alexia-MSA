@@ -1,0 +1,18 @@
+{
+  "sombra": {
+    "nombre": "Slime Sombra",
+    "rareza": "epico"
+  },
+  "cristal": {
+    "nombre": "Slime Cristal",
+    "rareza": "epico"
+  },
+  "lunar": {
+    "nombre": "Slime Lunar",
+    "rareza": "legendario"
+  },
+  "dorado": {
+    "nombre": "Slime Dorado",
+    "rareza": "legendario"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "archivo": "sprites-web.png",
+  "width": 512,
+  "height": 104,
+  "sprites": {
+    "electrico_0": {
+      "x": 2,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    },
+    "electrico_1": {
+      "x": 106,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    },
+    "electrico_2": {
+      "x": 210,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    },
+    "electrico_3": {
+      "x": 314,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    }
+  },
+  "animaciones": {
+    "slime/electrico": {
+      "frames": [
+        "electrico_0",
+        "electrico_1",
+        "electrico_2",
+        "electrico_3"
+      ],
+      "fps": 5,
+      "loop": true
+    }
+  }
+}

@@ -1,0 +1,1 @@
+import{ejecutarRepite as e}from"../../lib/voz/comandos.js";export default{name:"repite",aliases:[],category:"ia",description:"Convertir texto en voz",usage:"repite <texto>",permissions:[],userData:"basic",presence:"recording",cooldown:0,execute:e};

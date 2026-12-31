@@ -1,0 +1,1 @@
+import{ejecutarComandoCocina as a}from"../../lib/rpg/cocina-comandos.js";export default{name:"rpg-cocina",aliases:["cocina"],category:"rpg",description:"Consultar el recetario",usage:"cocina [alimento|cantidad]",permissions:["group"],ownerPrivate:true,userData:false,cooldown:0,async execute(e){return a(e,null)}};

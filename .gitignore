@@ -1,0 +1,30 @@
+# Dependencias
+node_modules/
+/.msa-deps/
+
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# Datos privados
+/database/
+/sessions/
+/tmp/
+/backups/
+/.msa-backups/
+/.msa-dev/
+/.alexia.lock*
+
+# Recursos personales
+/galeria/usuarios/
+/galeria/ale2/
+/galeria/padoru/usuarios/
+/galeria/personalidades/miniaturas/
+
+# Archivos temporales
+*.bak
+*.log
+*.db
+*.sqlite
+*.sqlite3

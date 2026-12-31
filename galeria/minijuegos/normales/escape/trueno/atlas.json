@@ -1,0 +1,187 @@
+{
+  "archivo": "sprites-web.png",
+  "width": 512,
+  "height": 236,
+  "sprites": {
+    "guardian_0": {
+      "x": 2,
+      "y": 2,
+      "w": 144,
+      "h": 88,
+      "ax": 72,
+      "ay": 44,
+      "anchorX": 72,
+      "anchorY": 44
+    },
+    "guardian_1": {
+      "x": 150,
+      "y": 2,
+      "w": 144,
+      "h": 88,
+      "ax": 72,
+      "ay": 44,
+      "anchorX": 72,
+      "anchorY": 44
+    },
+    "guardian_2": {
+      "x": 298,
+      "y": 2,
+      "w": 144,
+      "h": 88,
+      "ax": 72,
+      "ay": 44,
+      "anchorX": 72,
+      "anchorY": 44
+    },
+    "guardian_3": {
+      "x": 2,
+      "y": 94,
+      "w": 144,
+      "h": 88,
+      "ax": 72,
+      "ay": 44,
+      "anchorX": 72,
+      "anchorY": 44
+    },
+    "bobina_0": {
+      "x": 150,
+      "y": 94,
+      "w": 48,
+      "h": 72,
+      "ax": 24,
+      "ay": 36,
+      "anchorX": 24,
+      "anchorY": 36
+    },
+    "barrera_0": {
+      "x": 202,
+      "y": 94,
+      "w": 40,
+      "h": 80,
+      "ax": 20,
+      "ay": 40,
+      "anchorX": 20,
+      "anchorY": 40
+    },
+    "bobina_1": {
+      "x": 246,
+      "y": 94,
+      "w": 48,
+      "h": 72,
+      "ax": 24,
+      "ay": 36,
+      "anchorX": 24,
+      "anchorY": 36
+    },
+    "barrera_1": {
+      "x": 298,
+      "y": 94,
+      "w": 40,
+      "h": 80,
+      "ax": 20,
+      "ay": 40,
+      "anchorX": 20,
+      "anchorY": 40
+    },
+    "bobina_techo": {
+      "x": 342,
+      "y": 94,
+      "w": 48,
+      "h": 72,
+      "ax": 24,
+      "ay": 36,
+      "anchorX": 24,
+      "anchorY": 36
+    },
+    "rayo_0": {
+      "x": 394,
+      "y": 94,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "rayo_1": {
+      "x": 446,
+      "y": 94,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "rayo_2": {
+      "x": 2,
+      "y": 186,
+      "w": 48,
+      "h": 48,
+      "ax": 24,
+      "ay": 24,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "alerta_0": {
+      "x": 54,
+      "y": 186,
+      "w": 24,
+      "h": 24,
+      "ax": 12,
+      "ay": 12,
+      "anchorX": 12,
+      "anchorY": 12
+    },
+    "alerta_1": {
+      "x": 82,
+      "y": 186,
+      "w": 24,
+      "h": 24,
+      "ax": 12,
+      "ay": 12,
+      "anchorX": 12,
+      "anchorY": 12
+    },
+    "alerta_2": {
+      "x": 110,
+      "y": 186,
+      "w": 24,
+      "h": 24,
+      "ax": 12,
+      "ay": 12,
+      "anchorX": 12,
+      "anchorY": 12
+    }
+  },
+  "animaciones": {
+    "guardian": {
+      "frames": [
+        "guardian_0",
+        "guardian_1",
+        "guardian_2",
+        "guardian_3"
+      ],
+      "fps": 6,
+      "loop": true
+    },
+    "peligro": {
+      "frames": [
+        "rayo_0",
+        "rayo_1",
+        "rayo_2"
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "alerta": {
+      "frames": [
+        "alerta_0",
+        "alerta_1",
+        "alerta_2"
+      ],
+      "fps": 8,
+      "loop": true
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "archivo": "sprites-web.png",
+  "width": 512,
+  "height": 104,
+  "sprites": {
+    "magico_0": {
+      "x": 2,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    },
+    "magico_1": {
+      "x": 106,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    },
+    "magico_2": {
+      "x": 210,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    },
+    "magico_3": {
+      "x": 314,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    }
+  },
+  "animaciones": {
+    "slime/magico": {
+      "frames": [
+        "magico_0",
+        "magico_1",
+        "magico_2",
+        "magico_3"
+      ],
+      "fps": 5,
+      "loop": true
+    }
+  }
+}

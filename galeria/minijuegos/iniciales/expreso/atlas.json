@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "imagen": "sprites.png",
+  "ancho": 768,
+  "alto": 469,
+  "sprites": {
+    "alexia/vagon/0": {
+      "x": 2,
+      "y": 2,
+      "w": 117,
+      "h": 114,
+      "ax": 58,
+      "ay": 113
+    },
+    "alexia/vagon/1": {
+      "x": 123,
+      "y": 2,
+      "w": 130,
+      "h": 109,
+      "ax": 65,
+      "ay": 108
+    },
+    "alexia/vagon/2": {
+      "x": 257,
+      "y": 2,
+      "w": 118,
+      "h": 119,
+      "ax": 59,
+      "ay": 118
+    },
+    "alexia/vagon/3": {
+      "x": 379,
+      "y": 2,
+      "w": 165,
+      "h": 117,
+      "ax": 82,
+      "ay": 116
+    },
+    "alexia/vagon/4": {
+      "x": 548,
+      "y": 2,
+      "w": 116,
+      "h": 116,
+      "ax": 58,
+      "ay": 115
+    },
+    "alexia/vagon/5": {
+      "x": 2,
+      "y": 125,
+      "w": 131,
+      "h": 120,
+      "ax": 65,
+      "ay": 119
+    },
+    "enemigo_sombra": {
+      "x": 137,
+      "y": 125,
+      "w": 103,
+      "h": 80,
+      "ax": 51,
+      "ay": 79
+    },
+    "enemigo_elite": {
+      "x": 244,
+      "y": 125,
+      "w": 142,
+      "h": 90,
+      "ax": 71,
+      "ay": 89
+    },
+    "enemigo_alado": {
+      "x": 390,
+      "y": 125,
+      "w": 106,
+      "h": 91,
+      "ax": 53,
+      "ay": 90
+    },
+    "caja": {
+      "x": 500,
+      "y": 125,
+      "w": 97,
+      "h": 76,
+      "ax": 48,
+      "ay": 75
+    },
+    "locomotora": {
+      "x": 601,
+      "y": 125,
+      "w": 155,
+      "h": 82,
+      "ax": 77,
+      "ay": 81
+    },
+    "vagon": {
+      "x": 2,
+      "y": 249,
+      "w": 87,
+      "h": 56,
+      "ax": 43,
+      "ay": 55
+    },
+    "vagon_carga": {
+      "x": 93,
+      "y": 249,
+      "w": 97,
+      "h": 73,
+      "ax": 48,
+      "ay": 72
+    },
+    "riel": {
+      "x": 194,
+      "y": 249,
+      "w": 106,
+      "h": 50,
+      "ax": 53,
+      "ay": 49
+    },
+    "suelo": {
+      "x": 304,
+      "y": 249,
+      "w": 104,
+      "h": 50,
+      "ax": 52,
+      "ay": 49
+    },
+    "puente": {
+      "x": 412,
+      "y": 249,
+      "w": 75,
+      "h": 49,
+      "ax": 37,
+      "ay": 48
+    },
+    "roca": {
+      "x": 491,
+      "y": 249,
+      "w": 76,
+      "h": 49,
+      "ax": 38,
+      "ay": 48
+    },
+    "arbusto": {
+      "x": 571,
+      "y": 249,
+      "w": 71,
+      "h": 46,
+      "ax": 35,
+      "ay": 45
+    },
+    "arbol_rosa": {
+      "x": 646,
+      "y": 249,
+      "w": 76,
+      "h": 105,
+      "ax": 38,
+      "ay": 104
+    },
+    "arbol_verde": {
+      "x": 2,
+      "y": 358,
+      "w": 84,
+      "h": 109,
+      "ax": 42,
+      "ay": 108
+    },
+    "estrella": {
+      "x": 90,
+      "y": 358,
+      "w": 51,
+      "h": 46,
+      "ax": 25,
+      "ay": 45
+    },
+    "moneda": {
+      "x": 145,
+      "y": 358,
+      "w": 53,
+      "h": 51,
+      "ax": 26,
+      "ay": 50
+    },
+    "efecto_golpe": {
+      "x": 202,
+      "y": 358,
+      "w": 58,
+      "h": 43,
+      "ax": 29,
+      "ay": 42
+    },
+    "efecto_polvo": {
+      "x": 264,
+      "y": 358,
+      "w": 63,
+      "h": 43,
+      "ax": 31,
+      "ay": 42
+    },
+    "efecto_ataque": {
+      "x": 331,
+      "y": 358,
+      "w": 76,
+      "h": 41,
+      "ax": 38,
+      "ay": 40
+    }
+  },
+  "animaciones": {
+    "alexia/idle": {
+      "frames": [
+        "alexia/vagon/0"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "alexia/agachar": {
+      "frames": [
+        "alexia/vagon/1"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "alexia/saltar": {
+      "frames": [
+        "alexia/vagon/2"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "alexia/atacar": {
+      "frames": [
+        "alexia/vagon/3"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "alexia/dano": {
+      "frames": [
+        "alexia/vagon/4"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "alexia/victoria": {
+      "frames": [
+        "alexia/vagon/5"
+      ],
+      "fps": 1,
+      "loop": false
+    }
+  }
+}

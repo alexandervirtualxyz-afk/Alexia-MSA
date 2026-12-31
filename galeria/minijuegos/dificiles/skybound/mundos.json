@@ -1,0 +1,134 @@
+{
+  "kokiri": {
+    "nombre": "Islas celestes de Kokiri",
+    "sky": [
+      "#4779b0",
+      "#89bed5",
+      "#d6e6c0"
+    ],
+    "stone": [
+      "#3b4350",
+      "#716455",
+      "#aa8b64"
+    ],
+    "grass": [
+      "#405f36",
+      "#769d48",
+      "#b9cf68"
+    ],
+    "accent": "#f9d77b",
+    "weather": "pollen",
+    "windChance": 0.28,
+    "music": 0
+  },
+  "viento": {
+    "nombre": "Santuario del Viento",
+    "sky": [
+      "#5987b7",
+      "#b1c9d8",
+      "#f4e4c7"
+    ],
+    "stone": [
+      "#554f64",
+      "#968b91",
+      "#d9c5a8"
+    ],
+    "grass": [
+      "#56716d",
+      "#94b4a0",
+      "#d0d9ba"
+    ],
+    "accent": "#fff1b3",
+    "weather": "wind",
+    "windChance": 0.56,
+    "music": 1
+  },
+  "carmesi": {
+    "nombre": "Abismo Carmesí",
+    "sky": [
+      "#351f39",
+      "#77434a",
+      "#ed9c66"
+    ],
+    "stone": [
+      "#3c2a38",
+      "#8a5147",
+      "#b97853"
+    ],
+    "grass": [
+      "#844039",
+      "#ce7846",
+      "#f1c274"
+    ],
+    "accent": "#ffd383",
+    "weather": "embers",
+    "windChance": 0.6,
+    "music": 2
+  },
+  "cristal": {
+    "nombre": "Reino de Cristal",
+    "sky": [
+      "#172e4d",
+      "#3e6485",
+      "#91bfcc"
+    ],
+    "stone": [
+      "#2d354f",
+      "#555b88",
+      "#8a9fc2"
+    ],
+    "grass": [
+      "#3f6f82",
+      "#76b3ba",
+      "#c8e3d8"
+    ],
+    "accent": "#aeeaf1",
+    "weather": "crystals",
+    "windChance": 0.5,
+    "music": 3
+  },
+  "estrellas": {
+    "nombre": "Mar de Estrellas",
+    "sky": [
+      "#171c3d",
+      "#454873",
+      "#8076a1"
+    ],
+    "stone": [
+      "#292943",
+      "#585379",
+      "#9b85ab"
+    ],
+    "grass": [
+      "#514f85",
+      "#8b7eb2",
+      "#c7afd6"
+    ],
+    "accent": "#ffe6a0",
+    "weather": "stars",
+    "windChance": 0.48,
+    "music": 4
+  },
+  "eclipse": {
+    "nombre": "Fortaleza del Eclipse",
+    "sky": [
+      "#202a3c",
+      "#4b566f",
+      "#8c8193"
+    ],
+    "stone": [
+      "#302d42",
+      "#625a6d",
+      "#a195a4"
+    ],
+    "grass": [
+      "#4b5064",
+      "#8a869a",
+      "#d5bbad"
+    ],
+    "accent": "#f6c282",
+    "weather": "storm",
+    "windChance": 0.7,
+    "music": 5
+  }
+}

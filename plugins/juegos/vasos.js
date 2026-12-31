@@ -1,0 +1,1 @@
+import{ejecutarVasos as e}from"../../lib/minijuegos/vasos.js";export default{name:"vasos",aliases:["apostar"],category:"juegos",description:"Encuentra la bolita con Alexacoins virtuales.",usage:"vasos",permissions:["group"],userData:"basic",cooldown:0,presence:false,execute:e};

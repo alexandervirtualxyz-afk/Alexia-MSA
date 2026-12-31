@@ -1,0 +1,1 @@
+var r=Object.defineProperty;var o=(e,a)=>r(e,"name",{value:a,configurable:true});import{ejecutarGato as t}from"../../lib/minijuegos/gato.js";export default{name:"dango",category:"juegos",description:"Conecta cuatro contra Alexia u otro jugador.",usage:"dango",permissions:["group"],userData:false,cooldown:0,presence:false,execute:o(e=>t(e,"dango"),"execute")};

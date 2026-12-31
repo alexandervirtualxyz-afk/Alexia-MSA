@@ -1,0 +1,1 @@
+import{ejecutarComandoCrafteo as e}from"../../lib/rpg/crafteo-comandos.js";export default{name:"rpg-crafteo",aliases:["crafteo","craftear","craftea","taller","descripcion","descripción"],category:"rpg",description:"Taller y consulta de objetos",usage:"crafteo",permissions:["group"],ownerPrivate:true,userData:false,cooldown:0,execute:e};

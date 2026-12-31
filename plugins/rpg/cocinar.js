@@ -1,0 +1,1 @@
+import{ejecutarComandoCocina as e}from"../../lib/rpg/cocina-comandos.js";export default{name:"rpg-cocinar",aliases:["cocinar"],category:"rpg",description:"Cocinar alimentos",usage:"cocinar item|cantidad",permissions:["group"],ownerPrivate:true,userData:false,cooldown:0,async execute(a){return e(a,"cocinar")}};

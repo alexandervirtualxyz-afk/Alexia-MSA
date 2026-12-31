@@ -1,0 +1,1 @@
+import{ejecutarBusquedaAPK as e}from"../../lib/search/comando-apk.js";export default{name:"apk",aliases:[],category:"search",description:"Buscar aplicaciones Android",usage:"apk [nombre]",permissions:[],userData:false,cooldown:0,execute:e};

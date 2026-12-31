@@ -1,0 +1,63 @@
+{
+  "archivo": "atlas.png",
+  "ancho": 256,
+  "alto": 168,
+  "sprites": {
+    "dorso": {
+      "x": 0,
+      "y": 0,
+      "w": 64,
+      "h": 84,
+      "anchorX": 32,
+      "anchorY": 42
+    },
+    "comun": {
+      "x": 64,
+      "y": 0,
+      "w": 64,
+      "h": 84,
+      "anchorX": 32,
+      "anchorY": 42
+    },
+    "poco_comun": {
+      "x": 128,
+      "y": 0,
+      "w": 64,
+      "h": 84,
+      "anchorX": 32,
+      "anchorY": 42
+    },
+    "raro": {
+      "x": 192,
+      "y": 0,
+      "w": 64,
+      "h": 84,
+      "anchorX": 32,
+      "anchorY": 42
+    },
+    "poder": {
+      "x": 0,
+      "y": 84,
+      "w": 64,
+      "h": 84,
+      "anchorX": 32,
+      "anchorY": 42
+    },
+    "trampa": {
+      "x": 64,
+      "y": 84,
+      "w": 64,
+      "h": 84,
+      "anchorX": 32,
+      "anchorY": 42
+    },
+    "recurso": {
+      "x": 128,
+      "y": 84,
+      "w": 64,
+      "h": 84,
+      "anchorX": 32,
+      "anchorY": 42
+    }
+  }
+}

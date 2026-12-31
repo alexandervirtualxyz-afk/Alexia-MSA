@@ -1,0 +1,142 @@
+{
+  "lienzo": [
+    340,
+    505
+  ],
+  "tablero": {
+    "x": 17,
+    "y": 74,
+    "columnas": 4,
+    "filas": 4,
+    "w": 70,
+    "h": 80,
+    "gapX": 9,
+    "gapY": 8,
+    "hitbox": "rectangulo completo"
+  },
+  "hud": {
+    "x": 10,
+    "y": 7,
+    "w": 320,
+    "h": 55
+  },
+  "alexia": {
+    "x": 44,
+    "y": 488,
+    "w": 70,
+    "h": 70,
+    "ancla": "pies, atlas acciones"
+  },
+  "textoCarta": {
+    "icono": [
+      9,
+      6,
+      52,
+      52
+    ],
+    "nombre": [
+      4,
+      60,
+      62,
+      12
+    ],
+    "fuentePx": 11
+  },
+  "pixelArt": {
+    "suavizado": false,
+    "escalado": "nearest-neighbor",
+    "fondo": "suavizado y desenfoque 1.6px; sprites y cartas nearest-neighbor"
+  },
+  "horario": {
+    "zona": "America/Lima",
+    "manana": [
+      5,
+      10
+    ],
+    "dia": [
+      10,
+      17
+    ],
+    "tarde": [
+      17,
+      19
+    ],
+    "noche": [
+      [
+        19,
+        24
+      ],
+      [
+        0,
+        5
+      ]
+    ]
+  },
+  "temas": [
+    "kokiri",
+    "rancho",
+    "cueva"
+  ],
+  "paletas": {
+    "comun": [
+      "#492b26",
+      "#92603a",
+      "#e4ae59",
+      "#fff1cb",
+      "#eac58c"
+    ],
+    "poco_comun": [
+      "#39432d",
+      "#6a8041",
+      "#b3b96b",
+      "#fff1cc",
+      "#d1c38c"
+    ],
+    "raro": [
+      "#333952",
+      "#6577a2",
+      "#b4bdd2",
+      "#f8efd9",
+      "#cdd3dc"
+    ],
+    "poder": [
+      "#654626",
+      "#ad7c2f",
+      "#e6c25d",
+      "#fff4ce",
+      "#f0dca5"
+    ],
+    "trampa": [
+      "#493044",
+      "#80516f",
+      "#c19ab0",
+      "#f2e1db",
+      "#d5b0c1"
+    ],
+    "recurso": [
+      "#53382b",
+      "#97613d",
+      "#d9ae6b",
+      "#fff1ce",
+      "#eac899"
+    ]
+  },
+  "reglas": {
+    "parejas": 8,
+    "vidas": 2,
+    "limiteMs": 60000,
+    "repartoMs": 650,
+    "memoriaInicialMs": 2700,
+    "pistasDuranteJuego": false,
+    "malvado": "intercambia dos cartas ocultas al completar su pareja; movimiento visible",
+    "giroInicialMs": 260,
+    "mezclaInicial": {
+      "intercambios": 6,
+      "duracionMs": 430,
+      "pausaMs": 65,
+      "cartasBocaAbajo": true,
+      "posicionesDistintas": true,
+      "cronometroDespues": true
+    }
+  }
+}

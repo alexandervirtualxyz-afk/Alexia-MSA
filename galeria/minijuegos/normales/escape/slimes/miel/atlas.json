@@ -1,0 +1,59 @@
+{
+  "archivo": "sprites-web.png",
+  "width": 512,
+  "height": 104,
+  "sprites": {
+    "miel_0": {
+      "x": 2,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    },
+    "miel_1": {
+      "x": 106,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    },
+    "miel_2": {
+      "x": 210,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    },
+    "miel_3": {
+      "x": 314,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    }
+  },
+  "animaciones": {
+    "slime/miel": {
+      "frames": [
+        "miel_0",
+        "miel_1",
+        "miel_2",
+        "miel_3"
+      ],
+      "fps": 5,
+      "loop": true
+    }
+  }
+}

@@ -1,0 +1,7 @@
+Press Start 2P Regular
+https://raw.githubusercontent.com/google/fonts/main/ofl/pressstart2p/PressStart2P-Regular.ttf
+Licencia: pressstart2p-OFL.txt
+
+Pixelify Sans Bold
+https://raw.githubusercontent.com/eifetx/Pixelify-Sans/main/fonts/ttf/PixelifySans-Bold.ttf
+Licencia: pixelifysans-OFL.txt

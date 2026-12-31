@@ -1,0 +1,1 @@
+import{crearComandoGranja as o}from"../../lib/rpg/granja-comandos.js";export default{...o("cosechar"),category:"rpg",description:"Recoger cultivos",usage:"cosechar [numero|especie|emoji|all]",cooldown:0};

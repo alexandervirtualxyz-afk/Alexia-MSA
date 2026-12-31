@@ -1,0 +1,85 @@
+{
+  "correr": {
+    "frames": [
+      "correr_0",
+      "correr_1",
+      "correr_2",
+      "correr_3",
+      "correr_4",
+      "correr_5",
+      "correr_6",
+      "correr_7"
+    ],
+    "fps": 12,
+    "loop": true
+  },
+  "izquierda": {
+    "frames": [
+      "izquierda_0",
+      "izquierda_1",
+      "izquierda_2",
+      "izquierda_3"
+    ],
+    "fps": 12,
+    "loop": false
+  },
+  "derecha": {
+    "frames": [
+      "derecha_0",
+      "derecha_1",
+      "derecha_2",
+      "derecha_3"
+    ],
+    "fps": 12,
+    "loop": false
+  },
+  "salto": {
+    "frames": [
+      "salto_0",
+      "salto_1",
+      "salto_2",
+      "salto_3"
+    ],
+    "fps": 9,
+    "loop": false
+  },
+  "aterrizar": {
+    "frames": [
+      "aterrizar_0",
+      "aterrizar_1",
+      "aterrizar_2"
+    ],
+    "fps": 12,
+    "loop": false
+  },
+  "dano": {
+    "frames": [
+      "dano_0",
+      "dano_1",
+      "dano_2",
+      "dano_3"
+    ],
+    "fps": 9,
+    "loop": false
+  },
+  "celebrar": {
+    "frames": [
+      "celebrar_0",
+      "celebrar_1",
+      "celebrar_2",
+      "celebrar_3"
+    ],
+    "fps": 8,
+    "loop": false
+  },
+  "rescate": {
+    "frames": [
+      "rescate_0",
+      "rescate_1",
+      "rescate_2",
+      "rescate_3"
+    ],
+    "fps": 8,
+    "loop": false
+  }
+}

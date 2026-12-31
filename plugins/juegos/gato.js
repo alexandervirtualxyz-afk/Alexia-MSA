@@ -1,0 +1,1 @@
+import{ejecutarGato as e}from"../../lib/minijuegos/gato.js";export default{name:"gato",aliases:["michi"],category:"juegos",description:"Reta a otro jugador o a Alexia.",usage:"gato",permissions:["group"],userData:false,cooldown:0,presence:false,execute:e};

@@ -1,0 +1,128 @@
+{
+  "ancho": 320,
+  "alto": 286,
+  "escala": 2,
+  "cielo": [
+    0,
+    0,
+    320,
+    94
+  ],
+  "horizonte": [
+    0,
+    39,
+    320,
+    65
+  ],
+  "casa": {
+    "x": 160,
+    "y": 144,
+    "tamanos": {
+      "1": [
+        128,
+        102
+      ],
+      "2": [
+        144,
+        115
+      ],
+      "3": [
+        160,
+        128
+      ]
+    },
+    "anclasY": {
+      "1": 144,
+      "2": 150,
+      "3": 158
+    }
+  },
+  "colmena": {
+    "x": 47,
+    "y": 137
+  },
+  "decoraciones": [
+    {
+      "x": 273,
+      "y": 139
+    },
+    {
+      "x": 40,
+      "y": 4,
+      "pie": true
+    },
+    {
+      "x": 280,
+      "y": 4,
+      "pie": true
+    }
+  ],
+  "alexia": {
+    "x": 160,
+    "y": 211
+  },
+  "parcelas": [
+    {
+      "id": 1,
+      "x": 64,
+      "y": 248
+    },
+    {
+      "id": 2,
+      "x": 256,
+      "y": 248
+    },
+    {
+      "id": 3,
+      "x": 64,
+      "y": 374
+    },
+    {
+      "id": 4,
+      "x": 256,
+      "y": 374
+    },
+    {
+      "id": 5,
+      "x": 64,
+      "y": 500
+    },
+    {
+      "id": 6,
+      "x": 256,
+      "y": 500
+    },
+    {
+      "id": 7,
+      "x": 64,
+      "y": 626
+    },
+    {
+      "id": 8,
+      "x": 256,
+      "y": 626
+    }
+  ],
+  "ampliacion": {
+    "altoFila": 126,
+    "baseAlto": 286,
+    "maxParcelasPropuesto": 8
+  },
+  "capas": [
+    "cielo",
+    "horizonte",
+    "cesped",
+    "caminos",
+    "casa",
+    "parcelas",
+    "cercos_traseros",
+    "contenido",
+    "cercos_delanteros",
+    "decoraciones",
+    "alexia",
+    "tinte",
+    "ventanas",
+    "luces",
+    "interfaz"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "zona": "America/Lima",
+  "estaciones": [
+    "primavera",
+    "verano",
+    "otono",
+    "invierno"
+  ],
+  "diasPorEstacion": 2,
+  "inicioCiclo": "2026-12-04",
+  "horarios": [
+    {
+      "id": "madrugada",
+      "desde": 0,
+      "hasta": 6,
+      "tinte": "#263b69",
+      "opacidad": 0.38,
+      "luces": true
+    },
+    {
+      "id": "manana",
+      "desde": 6,
+      "hasta": 11,
+      "tinte": "#fff0c2",
+      "opacidad": 0.07,
+      "luces": false
+    },
+    {
+      "id": "mediodia",
+      "desde": 11,
+      "hasta": 16,
+      "tinte": "#fff6c9",
+      "opacidad": 0.04,
+      "luces": false
+    },
+    {
+      "id": "atardecer",
+      "desde": 16,
+      "hasta": 19,
+      "tinte": "#ed8a49",
+      "opacidad": 0.23,
+      "luces": true
+    },
+    {
+      "id": "noche",
+      "desde": 19,
+      "hasta": 24,
+      "tinte": "#14284e",
+      "opacidad": 0.58,
+      "luces": true
+    }
+  ],
+  "soloVisual": true
+}

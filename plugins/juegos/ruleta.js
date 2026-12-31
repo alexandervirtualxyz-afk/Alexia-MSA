@@ -1,0 +1,1 @@
+import{ejecutarRuleta as e}from"../../lib/minijuegos/ruleta.js";export default{name:"ruleta",aliases:["roulette"],category:"juegos",description:"Elige tu apuesta de 5,000 Alexacoins.",usage:"ruleta",permissions:["group"],userData:"basic",cooldown:0,presence:false,execute:e};

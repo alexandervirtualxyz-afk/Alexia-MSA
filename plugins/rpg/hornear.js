@@ -1,0 +1,1 @@
+import{ejecutarComandoCocina as r}from"../../lib/rpg/cocina-comandos.js";export default{name:"rpg-hornear",aliases:["hornear"],category:"rpg",description:"Hornear alimentos",usage:"hornear item|cantidad",permissions:["group"],ownerPrivate:true,userData:false,cooldown:0,async execute(e){return r(e,"hornear")}};

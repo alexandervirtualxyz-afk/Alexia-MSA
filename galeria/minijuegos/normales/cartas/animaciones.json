@@ -1,0 +1,663 @@
+{
+  "alexia": {
+    "empujar": {
+      "duracionMs": 460,
+      "voltearEnMs": 285,
+      "fx": "revelar",
+      "voz": "esfuerzo",
+      "frames": [
+        {
+          "ms": 0,
+          "sprite": "empujar_0"
+        },
+        {
+          "ms": 58,
+          "sprite": "empujar_1"
+        },
+        {
+          "ms": 115,
+          "sprite": "empujar_2"
+        },
+        {
+          "ms": 172,
+          "sprite": "empujar_3"
+        },
+        {
+          "ms": 230,
+          "sprite": "empujar_4"
+        },
+        {
+          "ms": 288,
+          "sprite": "empujar_5"
+        },
+        {
+          "ms": 345,
+          "sprite": "empujar_6"
+        },
+        {
+          "ms": 402,
+          "sprite": "empujar_7"
+        }
+      ]
+    },
+    "trepar": {
+      "duracionMs": 690,
+      "voltearEnMs": 428,
+      "fx": "humo",
+      "voz": "esfuerzo",
+      "frames": [
+        {
+          "ms": 0,
+          "sprite": "trepar_0"
+        },
+        {
+          "ms": 86,
+          "sprite": "trepar_1"
+        },
+        {
+          "ms": 172,
+          "sprite": "trepar_2"
+        },
+        {
+          "ms": 259,
+          "sprite": "trepar_3"
+        },
+        {
+          "ms": 345,
+          "sprite": "trepar_4"
+        },
+        {
+          "ms": 431,
+          "sprite": "trepar_5"
+        },
+        {
+          "ms": 518,
+          "sprite": "trepar_6"
+        },
+        {
+          "ms": 604,
+          "sprite": "trepar_7"
+        }
+      ]
+    },
+    "patada": {
+      "duracionMs": 450,
+      "voltearEnMs": 279,
+      "fx": "impacto",
+      "voz": "esfuerzo",
+      "frames": [
+        {
+          "ms": 0,
+          "sprite": "patada_0"
+        },
+        {
+          "ms": 56,
+          "sprite": "patada_1"
+        },
+        {
+          "ms": 112,
+          "sprite": "patada_2"
+        },
+        {
+          "ms": 169,
+          "sprite": "patada_3"
+        },
+        {
+          "ms": 225,
+          "sprite": "patada_4"
+        },
+        {
+          "ms": 281,
+          "sprite": "patada_5"
+        },
+        {
+          "ms": 338,
+          "sprite": "patada_6"
+        },
+        {
+          "ms": 394,
+          "sprite": "patada_7"
+        }
+      ]
+    },
+    "martillo": {
+      "duracionMs": 570,
+      "voltearEnMs": 353,
+      "fx": "impacto",
+      "voz": "esfuerzo",
+      "frames": [
+        {
+          "ms": 0,
+          "sprite": "martillo_0"
+        },
+        {
+          "ms": 71,
+          "sprite": "martillo_1"
+        },
+        {
+          "ms": 142,
+          "sprite": "martillo_2"
+        },
+        {
+          "ms": 214,
+          "sprite": "martillo_3"
+        },
+        {
+          "ms": 285,
+          "sprite": "martillo_4"
+        },
+        {
+          "ms": 356,
+          "sprite": "martillo_5"
+        },
+        {
+          "ms": 428,
+          "sprite": "martillo_6"
+        },
+        {
+          "ms": 499,
+          "sprite": "martillo_7"
+        }
+      ]
+    },
+    "disparo": {
+      "duracionMs": 470,
+      "voltearEnMs": 291,
+      "fx": "luz",
+      "voz": "esfuerzo",
+      "frames": [
+        {
+          "ms": 0,
+          "sprite": "disparo_0"
+        },
+        {
+          "ms": 59,
+          "sprite": "disparo_1"
+        },
+        {
+          "ms": 118,
+          "sprite": "disparo_2"
+        },
+        {
+          "ms": 176,
+          "sprite": "disparo_3"
+        },
+        {
+          "ms": 235,
+          "sprite": "disparo_4"
+        },
+        {
+          "ms": 294,
+          "sprite": "disparo_5"
+        },
+        {
+          "ms": 352,
+          "sprite": "disparo_6"
+        },
+        {
+          "ms": 411,
+          "sprite": "disparo_7"
+        }
+      ]
+    },
+    "salto": {
+      "duracionMs": 570,
+      "voltearEnMs": 353,
+      "fx": "salto",
+      "voz": "esfuerzo",
+      "frames": [
+        {
+          "ms": 0,
+          "sprite": "salto_0"
+        },
+        {
+          "ms": 71,
+          "sprite": "salto_1"
+        },
+        {
+          "ms": 142,
+          "sprite": "salto_2"
+        },
+        {
+          "ms": 214,
+          "sprite": "salto_3"
+        },
+        {
+          "ms": 285,
+          "sprite": "salto_4"
+        },
+        {
+          "ms": 356,
+          "sprite": "salto_5"
+        },
+        {
+          "ms": 428,
+          "sprite": "salto_6"
+        },
+        {
+          "ms": 499,
+          "sprite": "salto_7"
+        }
+      ]
+    },
+    "cuerda": {
+      "duracionMs": 650,
+      "voltearEnMs": 403,
+      "fx": "viento",
+      "voz": "esfuerzo",
+      "frames": [
+        {
+          "ms": 0,
+          "sprite": "cuerda_0"
+        },
+        {
+          "ms": 81,
+          "sprite": "cuerda_1"
+        },
+        {
+          "ms": 162,
+          "sprite": "cuerda_2"
+        },
+        {
+          "ms": 244,
+          "sprite": "cuerda_3"
+        },
+        {
+          "ms": 325,
+          "sprite": "cuerda_4"
+        },
+        {
+          "ms": 406,
+          "sprite": "cuerda_5"
+        },
+        {
+          "ms": 488,
+          "sprite": "cuerda_6"
+        },
+        {
+          "ms": 569,
+          "sprite": "cuerda_7"
+        }
+      ]
+    },
+    "espada": {
+      "duracionMs": 480,
+      "voltearEnMs": 298,
+      "fx": "viento",
+      "voz": "esfuerzo",
+      "frames": [
+        {
+          "ms": 0,
+          "sprite": "espada_0"
+        },
+        {
+          "ms": 60,
+          "sprite": "espada_1"
+        },
+        {
+          "ms": 120,
+          "sprite": "espada_2"
+        },
+        {
+          "ms": 180,
+          "sprite": "espada_3"
+        },
+        {
+          "ms": 240,
+          "sprite": "espada_4"
+        },
+        {
+          "ms": 300,
+          "sprite": "espada_5"
+        },
+        {
+          "ms": 360,
+          "sprite": "espada_6"
+        },
+        {
+          "ms": 420,
+          "sprite": "espada_7"
+        }
+      ]
+    },
+    "magia": {
+      "duracionMs": 650,
+      "voltearEnMs": 403,
+      "fx": "espejo",
+      "voz": "esfuerzo",
+      "frames": [
+        {
+          "ms": 0,
+          "sprite": "magia_0"
+        },
+        {
+          "ms": 81,
+          "sprite": "magia_1"
+        },
+        {
+          "ms": 162,
+          "sprite": "magia_2"
+        },
+        {
+          "ms": 244,
+          "sprite": "magia_3"
+        },
+        {
+          "ms": 325,
+          "sprite": "magia_4"
+        },
+        {
+          "ms": 406,
+          "sprite": "magia_5"
+        },
+        {
+          "ms": 488,
+          "sprite": "magia_6"
+        },
+        {
+          "ms": 569,
+          "sprite": "magia_7"
+        }
+      ]
+    },
+    "choque": {
+      "duracionMs": 560,
+      "voltearEnMs": 347,
+      "fx": "humo",
+      "voz": "esfuerzo",
+      "frames": [
+        {
+          "ms": 0,
+          "sprite": "choque_0"
+        },
+        {
+          "ms": 70,
+          "sprite": "choque_1"
+        },
+        {
+          "ms": 140,
+          "sprite": "choque_2"
+        },
+        {
+          "ms": 210,
+          "sprite": "choque_3"
+        },
+        {
+          "ms": 280,
+          "sprite": "choque_4"
+        },
+        {
+          "ms": 350,
+          "sprite": "choque_5"
+        },
+        {
+          "ms": 420,
+          "sprite": "choque_6"
+        },
+        {
+          "ms": 490,
+          "sprite": "choque_7"
+        }
+      ]
+    }
+  },
+  "slimes": {
+    "frameMs": 130,
+    "loop": true
+  },
+  "efectos": {
+    "revelar": {
+      "frames": [
+        "revelar_0",
+        "revelar_1",
+        "revelar_2",
+        "revelar_3",
+        "revelar_4",
+        "revelar_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "rayo": {
+      "frames": [
+        "rayo_0",
+        "rayo_1",
+        "rayo_2",
+        "rayo_3",
+        "rayo_4",
+        "rayo_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "luz": {
+      "frames": [
+        "luz_0",
+        "luz_1",
+        "luz_2",
+        "luz_3",
+        "luz_4",
+        "luz_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "brasas": {
+      "frames": [
+        "brasas_0",
+        "brasas_1",
+        "brasas_2",
+        "brasas_3",
+        "brasas_4",
+        "brasas_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "hielo": {
+      "frames": [
+        "hielo_0",
+        "hielo_1",
+        "hielo_2",
+        "hielo_3",
+        "hielo_4",
+        "hielo_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "miel": {
+      "frames": [
+        "miel_0",
+        "miel_1",
+        "miel_2",
+        "miel_3",
+        "miel_4",
+        "miel_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "huellas": {
+      "frames": [
+        "huellas_0",
+        "huellas_1",
+        "huellas_2",
+        "huellas_3",
+        "huellas_4",
+        "huellas_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "salto": {
+      "frames": [
+        "salto_0",
+        "salto_1",
+        "salto_2",
+        "salto_3",
+        "salto_4",
+        "salto_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "viento": {
+      "frames": [
+        "viento_0",
+        "viento_1",
+        "viento_2",
+        "viento_3",
+        "viento_4",
+        "viento_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "impacto": {
+      "frames": [
+        "impacto_0",
+        "impacto_1",
+        "impacto_2",
+        "impacto_3",
+        "impacto_4",
+        "impacto_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "burbujas": {
+      "frames": [
+        "burbujas_0",
+        "burbujas_1",
+        "burbujas_2",
+        "burbujas_3",
+        "burbujas_4",
+        "burbujas_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "corazones": {
+      "frames": [
+        "corazones_0",
+        "corazones_1",
+        "corazones_2",
+        "corazones_3",
+        "corazones_4",
+        "corazones_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "hojas": {
+      "frames": [
+        "hojas_0",
+        "hojas_1",
+        "hojas_2",
+        "hojas_3",
+        "hojas_4",
+        "hojas_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "espejo": {
+      "frames": [
+        "espejo_0",
+        "espejo_1",
+        "espejo_2",
+        "espejo_3",
+        "espejo_4",
+        "espejo_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "mezcla": {
+      "frames": [
+        "mezcla_0",
+        "mezcla_1",
+        "mezcla_2",
+        "mezcla_3",
+        "mezcla_4",
+        "mezcla_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "monedas": {
+      "frames": [
+        "monedas_0",
+        "monedas_1",
+        "monedas_2",
+        "monedas_3",
+        "monedas_4",
+        "monedas_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "recurso": {
+      "frames": [
+        "recurso_0",
+        "recurso_1",
+        "recurso_2",
+        "recurso_3",
+        "recurso_4",
+        "recurso_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "pareja": {
+      "frames": [
+        "pareja_0",
+        "pareja_1",
+        "pareja_2",
+        "pareja_3",
+        "pareja_4",
+        "pareja_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "humo": {
+      "frames": [
+        "humo_0",
+        "humo_1",
+        "humo_2",
+        "humo_3",
+        "humo_4",
+        "humo_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    },
+    "victoria": {
+      "frames": [
+        "victoria_0",
+        "victoria_1",
+        "victoria_2",
+        "victoria_3",
+        "victoria_4",
+        "victoria_5"
+      ],
+      "frameMs": 55,
+      "loop": false
+    }
+  },
+  "carta": {
+    "duracionMs": 180,
+    "escalaX": [
+      1,
+      0.72,
+      0.35,
+      0.03,
+      0.35,
+      0.72,
+      1
+    ],
+    "cambiarCaraEnFrame": 3
+  }
+}

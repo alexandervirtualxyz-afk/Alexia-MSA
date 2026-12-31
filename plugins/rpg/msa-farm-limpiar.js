@@ -1,0 +1,1 @@
+import{crearComandoGranja as a}from"../../lib/rpg/granja-comandos.js";export default{...a("limpiar"),category:"rpg",description:"Retirar plantas secas o perdidas",usage:"limpiar [numero|especie|all]",cooldown:0};

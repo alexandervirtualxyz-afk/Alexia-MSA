@@ -1,0 +1,38 @@
+{
+  "tipo": "fotogramas completos",
+  "secuencias": [
+    "reposo",
+    "izquierda",
+    "derecha",
+    "brazos",
+    "giro",
+    "salto",
+    "fever",
+    "entrada",
+    "victoria",
+    "derrota"
+  ],
+  "fuente": "Lámina aprobada V3",
+  "frames": 70,
+  "frases": {
+    "suave": [
+      "reposo",
+      "brazos",
+      "izquierda",
+      "derecha"
+    ],
+    "media": [
+      "izquierda",
+      "derecha",
+      "brazos",
+      "giro"
+    ],
+    "intensa": [
+      "giro",
+      "salto",
+      "fever",
+      "derecha",
+      "izquierda"
+    ]
+  }
+}

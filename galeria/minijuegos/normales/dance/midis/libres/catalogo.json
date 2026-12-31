@@ -1,0 +1,182 @@
+[
+  {
+    "file": "01-The-Long-Road.mid",
+    "title": "The Long Road",
+    "author": "Jake Morgan",
+    "license": "MIT",
+    "source": "https://github.com/jakemorgangit/Chiptune/blob/main/songs-adventure.js",
+    "licenseUrl": "https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE",
+    "adaptacion": "Adaptación de partitura; instrumentación Web Audio y repetición para superar 60 s."
+  },
+  {
+    "file": "02-Village-Square.mid",
+    "title": "Village Square",
+    "author": "Jake Morgan",
+    "license": "MIT",
+    "source": "https://github.com/jakemorgangit/Chiptune/blob/main/songs-adventure.js",
+    "licenseUrl": "https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE",
+    "adaptacion": "Adaptación de partitura; instrumentación Web Audio y repetición para superar 60 s."
+  },
+  {
+    "file": "03-Castle-Hall.mid",
+    "title": "Castle Hall",
+    "author": "Jake Morgan",
+    "license": "MIT",
+    "source": "https://github.com/jakemorgangit/Chiptune/blob/main/songs-adventure.js",
+    "licenseUrl": "https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE",
+    "adaptacion": "Adaptación de partitura; instrumentación Web Audio y repetición para superar 60 s."
+  },
+  {
+    "file": "04-Ancient-Forest.mid",
+    "title": "Ancient Forest",
+    "author": "Jake Morgan",
+    "license": "MIT",
+    "source": "https://github.com/jakemorgangit/Chiptune/blob/main/songs-adventure.js",
+    "licenseUrl": "https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE",
+    "adaptacion": "Adaptación de partitura; instrumentación Web Audio y repetición para superar 60 s."
+  },
+  {
+    "file": "05-Miami-Mice---Synthwave.mid",
+    "title": "Miami Mice - Synthwave",
+    "author": "Christoph Schansky",
+    "license": "MIT",
+    "source": "https://github.com/DerBenniBanni/js13k2025_miami_mice/blob/main/music_nd_Sound.md",
+    "licenseUrl": "https://github.com/DerBenniBanni/js13k2025_miami_mice/blob/main/LICENSE",
+    "adaptacion": "Adaptación MIDI de la partitura SoundBox synthwave publicada por el autor; se conservan notas y orden de patrones, no los timbres ni automatización exactos."
+  },
+  {
+    "file": "06-Overworld.mid",
+    "title": "Overworld",
+    "author": "Jake Morgan",
+    "license": "MIT",
+    "source": "https://github.com/jakemorgangit/Chiptune/blob/main/chiptune.js",
+    "licenseUrl": "https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE",
+    "adaptacion": "Partitura arcade original; conversión MIDI, repetición de bucle para superar 60 s, instrumentos adaptados."
+  },
+  {
+    "file": "07-Dungeon.mid",
+    "title": "Dungeon",
+    "author": "Jake Morgan",
+    "license": "MIT",
+    "source": "https://github.com/jakemorgangit/Chiptune/blob/main/chiptune.js",
+    "licenseUrl": "https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE",
+    "adaptacion": "Partitura arcade original; conversión MIDI, repetición de bucle para superar 60 s, instrumentos adaptados."
+  },
+  {
+    "file": "08-Boss-Fight.mid",
+    "title": "Boss Fight",
+    "author": "Jake Morgan",
+    "license": "MIT",
+    "source": "https://github.com/jakemorgangit/Chiptune/blob/main/chiptune.js",
+    "licenseUrl": "https://github.com/jakemorgangit/Chiptune/blob/main/LICENSE",
+    "adaptacion": "Partitura arcade original; conversión MIDI, repetición de bucle para superar 60 s, instrumentos adaptados."
+  },
+  {
+    "file": "09-Neon-Drive.mid",
+    "title": "Neon Drive",
+    "author": "CTBot000 (PULSEGRID Synth)",
+    "license": "MIT",
+    "source": "https://github.com/ctbot000/rhythm-game/blob/main/js/songs.js",
+    "licenseUrl": "https://github.com/ctbot000/rhythm-game/blob/main/LICENSE",
+    "adaptacion": "Conversión a MIDI de las secciones y patrones de PULSEGRID; instrumentos y niveles adaptados al sintetizador Alexia."
+  },
+  {
+    "file": "10-Cherry-Byte.mid",
+    "title": "Cherry Byte",
+    "author": "CTBot000 (PULSEGRID Synth)",
+    "license": "MIT",
+    "source": "https://github.com/ctbot000/rhythm-game/blob/main/js/songs.js",
+    "licenseUrl": "https://github.com/ctbot000/rhythm-game/blob/main/LICENSE",
+    "adaptacion": "Conversión a MIDI de las secciones y patrones de PULSEGRID; instrumentos y niveles adaptados al sintetizador Alexia."
+  },
+  {
+    "file": "11-Midnight-Protocol.mid",
+    "title": "Midnight Protocol",
+    "author": "CTBot000 (PULSEGRID Synth)",
+    "license": "MIT",
+    "source": "https://github.com/ctbot000/rhythm-game/blob/main/js/songs.js",
+    "licenseUrl": "https://github.com/ctbot000/rhythm-game/blob/main/LICENSE",
+    "adaptacion": "Conversión a MIDI de las secciones y patrones de PULSEGRID; instrumentos y niveles adaptados al sintetizador Alexia."
+  },
+  {
+    "file": "12-Glass-Rain.mid",
+    "title": "Glass Rain",
+    "author": "CTBot000 (PULSEGRID Synth)",
+    "license": "MIT",
+    "source": "https://github.com/ctbot000/rhythm-game/blob/main/js/songs.js",
+    "licenseUrl": "https://github.com/ctbot000/rhythm-game/blob/main/LICENSE",
+    "adaptacion": "Conversión a MIDI de las secciones y patrones de PULSEGRID; instrumentos y niveles adaptados al sintetizador Alexia."
+  },
+  {
+    "file": "13-Minuet-in-G.mid",
+    "title": "Minuet in G",
+    "author": "Christian Petzold / Necati Altinbas (fuente)",
+    "license": "MIT",
+    "source": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/bach-minuet-g.ts",
+    "licenseUrl": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE",
+    "adaptacion": "Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia."
+  },
+  {
+    "file": "14-Sonata-K-545.mid",
+    "title": "Sonata K. 545",
+    "author": "W. A. Mozart / Necati Altinbas (fuente)",
+    "license": "MIT",
+    "source": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/mozart-k545.ts",
+    "licenseUrl": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE",
+    "adaptacion": "Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia."
+  },
+  {
+    "file": "15-Cello-Prelude-BWV-1007.mid",
+    "title": "Cello Prelude BWV 1007",
+    "author": "J. S. Bach / Necati Altinbas (fuente)",
+    "license": "MIT",
+    "source": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/bach-cello-prelude.ts",
+    "licenseUrl": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE",
+    "adaptacion": "Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia."
+  },
+  {
+    "file": "16-Eine-kleine-Nachtmusik.mid",
+    "title": "Eine kleine Nachtmusik",
+    "author": "W. A. Mozart / Necati Altinbas (fuente)",
+    "license": "MIT",
+    "source": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/mozart-nachtmusik.ts",
+    "licenseUrl": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE",
+    "adaptacion": "Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia."
+  },
+  {
+    "file": "17-F-r-Elise.mid",
+    "title": "Für Elise",
+    "author": "L. van Beethoven / Necati Altinbas (fuente)",
+    "license": "MIT",
+    "source": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/beethoven-fur-elise.ts",
+    "licenseUrl": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE",
+    "adaptacion": "Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia."
+  },
+  {
+    "file": "18-Toccata-BWV-565.mid",
+    "title": "Toccata BWV 565",
+    "author": "J. S. Bach / Necati Altinbas (fuente)",
+    "license": "MIT",
+    "source": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/bach-toccata-d-minor.ts",
+    "licenseUrl": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE",
+    "adaptacion": "Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia."
+  },
+  {
+    "file": "19-Symphony-No-40.mid",
+    "title": "Symphony No. 40",
+    "author": "W. A. Mozart / Necati Altinbas (fuente)",
+    "license": "MIT",
+    "source": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/mozart-symphony-40.ts",
+    "licenseUrl": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE",
+    "adaptacion": "Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia."
+  },
+  {
+    "file": "20-Symphony-No-5.mid",
+    "title": "Symphony No. 5",
+    "author": "L. van Beethoven / Necati Altinbas (fuente)",
+    "license": "MIT",
+    "source": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/src/charts/tracks/beethoven-symphony-5.ts",
+    "licenseUrl": "https://github.com/naltinbas/VirtuosoCircuit/blob/main/LICENSE",
+    "adaptacion": "Adaptación de fragmentos temáticos del arreglo de VirtuosoCircuit, no el arreglo íntegro. Composición clásica de dominio público; fuente MIT. Acompañamiento electrónico, tempo y repeticiones adaptados para Alexia."
+  }
+]

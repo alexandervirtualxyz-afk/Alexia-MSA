@@ -1,0 +1,70 @@
+{
+  "width": 640,
+  "height": 360,
+  "portrait": {
+    "x": 32,
+    "y": 82,
+    "width": 218,
+    "height": 213
+  },
+  "name": {
+    "x": 276,
+    "y": 103,
+    "width": 218,
+    "height": 35
+  },
+  "levelBefore": {
+    "x": 283,
+    "y": 154,
+    "width": 70,
+    "height": 27
+  },
+  "levelAfter": {
+    "x": 395,
+    "y": 154,
+    "width": 66,
+    "height": 27
+  },
+  "rows": [
+    {
+      "x": 297,
+      "y": 202,
+      "width": 155,
+      "height": 22,
+      "field": "vidaBase"
+    },
+    {
+      "x": 297,
+      "y": 243,
+      "width": 155,
+      "height": 22,
+      "field": "items"
+    },
+    {
+      "x": 297,
+      "y": 286,
+      "width": 155,
+      "height": 23,
+      "field": "saludJugador"
+    }
+  ],
+  "healthLabel": {
+    "x": 297,
+    "y": 285,
+    "width": 155,
+    "height": 11
+  },
+  "healthBar": {
+    "x": 297,
+    "y": 299,
+    "width": 155,
+    "height": 9
+  },
+  "barFill": {
+    "x": 6,
+    "y": 4,
+    "width": 336,
+    "height": 8
+  },
+  "notes": "Draw portrait behind template. Render level from wafle.bono. Only display base HP change if implemented and verified. Player bono in caption. Player health bar uses actual verified maximum; otherwise show numeric health only. No EXP reward assumed."
+}

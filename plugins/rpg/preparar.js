@@ -1,0 +1,1 @@
+import{ejecutarComandoCocina as a}from"../../lib/rpg/cocina-comandos.js";export default{name:"rpg-preparar",aliases:["preparar"],category:"rpg",description:"Preparar alimentos",usage:"preparar item|cantidad",permissions:["group"],ownerPrivate:true,userData:false,cooldown:0,async execute(r){return a(r,"preparar")}};

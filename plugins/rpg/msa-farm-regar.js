@@ -1,0 +1,1 @@
+import{crearComandoGranja as e}from"../../lib/rpg/granja-comandos.js";export default{...e("regar"),category:"rpg",description:"Regar las parcelas que necesiten agua",usage:"regar [numero|especie|all]",cooldown:0};

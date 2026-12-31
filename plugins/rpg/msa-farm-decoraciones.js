@@ -1,0 +1,1 @@
+import{crearComandoGranja as o}from"../../lib/rpg/granja-comandos.js";export default{...o("decoraciones"),category:"rpg",description:"Tienda de animales y adornos",usage:"decoraciones [comprar|colocar|retirar] [objeto]",cooldown:0};

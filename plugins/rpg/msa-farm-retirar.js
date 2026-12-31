@@ -1,0 +1,1 @@
+import{crearComandoGranja as r}from"../../lib/rpg/granja-comandos.js";export default{...r("retirar"),category:"rpg",description:"Eliminar criaturas o guardar decoraciones",usage:"retirar nombre|parcela|cantidad confirmar",cooldown:0};

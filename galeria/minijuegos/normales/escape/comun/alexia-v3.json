@@ -1,0 +1,66 @@
+{
+  "sprites": {
+    "vuelo_0": {
+      "x": 0,
+      "y": 0,
+      "w": 64,
+      "h": 64,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "vuelo_1": {
+      "x": 64,
+      "y": 0,
+      "w": 64,
+      "h": 64,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "vuelo_2": {
+      "x": 128,
+      "y": 0,
+      "w": 64,
+      "h": 64,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "vuelo_3": {
+      "x": 192,
+      "y": 0,
+      "w": 64,
+      "h": 64,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "vuelo_4": {
+      "x": 256,
+      "y": 0,
+      "w": 64,
+      "h": 64,
+      "anchorX": 32,
+      "anchorY": 32
+    },
+    "vuelo_5": {
+      "x": 320,
+      "y": 0,
+      "w": 64,
+      "h": 64,
+      "anchorX": 32,
+      "anchorY": 32
+    }
+  },
+  "animaciones": {
+    "vuelo": {
+      "frames": [
+        "vuelo_0",
+        "vuelo_1",
+        "vuelo_2",
+        "vuelo_3",
+        "vuelo_4",
+        "vuelo_5"
+      ],
+      "fps": 12,
+      "loop": true
+    }
+  }
+}

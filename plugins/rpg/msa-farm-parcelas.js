@@ -1,0 +1,1 @@
+import{crearComandoGranja as r}from"../../lib/rpg/granja-comandos.js";export default{...r("parcelas"),category:"rpg",description:"Comprar o retirar parcelas",usage:"parcelas [comprar|eliminar] [tipo|numero]",cooldown:0};

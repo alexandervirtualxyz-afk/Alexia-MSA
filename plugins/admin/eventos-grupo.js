@@ -1,0 +1,1 @@
+import{eventoParticipantes as e}from"../../lib/core/eventos-grupo.js";export default{name:"eventosgrupo",command:false,hidden:true,category:"admin",permissions:[],userData:false,cooldown:0,presence:false,events:{participants:e}};

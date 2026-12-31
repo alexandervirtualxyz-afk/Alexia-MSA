@@ -1,0 +1,520 @@
+[
+  {
+    "tema": "real",
+    "numero": 0,
+    "anguloRotor": 325.5,
+    "anguloBola": 325.5,
+    "casilla": 0
+  },
+  {
+    "tema": "real",
+    "numero": 1,
+    "anguloRotor": 325.5,
+    "anguloBola": 189.28378378378375,
+    "casilla": 23
+  },
+  {
+    "tema": "real",
+    "numero": 2,
+    "anguloRotor": 325.5,
+    "anguloBola": 23.87837837837833,
+    "casilla": 6
+  },
+  {
+    "tema": "real",
+    "numero": 3,
+    "anguloRotor": 325.5,
+    "anguloBola": 306.0405405405404,
+    "casilla": 35
+  },
+  {
+    "tema": "real",
+    "numero": 4,
+    "anguloRotor": 325.5,
+    "anguloBola": 4.418918918918962,
+    "casilla": 4
+  },
+  {
+    "tema": "real",
+    "numero": 5,
+    "anguloRotor": 325.5,
+    "anguloBola": 150.36486486486478,
+    "casilla": 19
+  },
+  {
+    "tema": "real",
+    "numero": 6,
+    "anguloRotor": 325.5,
+    "anguloBola": 62.79729729729729,
+    "casilla": 10
+  },
+  {
+    "tema": "real",
+    "numero": 7,
+    "anguloRotor": 325.5,
+    "anguloBola": 267.12162162162167,
+    "casilla": 31
+  },
+  {
+    "tema": "real",
+    "numero": 8,
+    "anguloRotor": 325.5,
+    "anguloBola": 121.17567567567562,
+    "casilla": 16
+  },
+  {
+    "tema": "real",
+    "numero": 9,
+    "anguloRotor": 325.5,
+    "anguloBola": 228.2027027027027,
+    "casilla": 27
+  },
+  {
+    "tema": "real",
+    "numero": 10,
+    "anguloRotor": 325.5,
+    "anguloBola": 140.63513513513522,
+    "casilla": 18
+  },
+  {
+    "tema": "real",
+    "numero": 11,
+    "anguloRotor": 325.5,
+    "anguloBola": 101.71621621621625,
+    "casilla": 14
+  },
+  {
+    "tema": "real",
+    "numero": 12,
+    "anguloRotor": 325.5,
+    "anguloBola": 286.58108108108104,
+    "casilla": 33
+  },
+  {
+    "tema": "real",
+    "numero": 13,
+    "anguloRotor": 325.5,
+    "anguloBola": 82.25675675675666,
+    "casilla": 12
+  },
+  {
+    "tema": "real",
+    "numero": 14,
+    "anguloRotor": 325.5,
+    "anguloBola": 208.74324324324334,
+    "casilla": 25
+  },
+  {
+    "tema": "real",
+    "numero": 15,
+    "anguloRotor": 325.5,
+    "anguloBola": 344.95945945945937,
+    "casilla": 2
+  },
+  {
+    "tema": "real",
+    "numero": 16,
+    "anguloRotor": 325.5,
+    "anguloBola": 169.82432432432438,
+    "casilla": 21
+  },
+  {
+    "tema": "real",
+    "numero": 17,
+    "anguloRotor": 325.5,
+    "anguloBola": 43.337837837837924,
+    "casilla": 8
+  },
+  {
+    "tema": "real",
+    "numero": 18,
+    "anguloRotor": 325.5,
+    "anguloBola": 247.66216216216208,
+    "casilla": 29
+  },
+  {
+    "tema": "real",
+    "numero": 19,
+    "anguloRotor": 325.5,
+    "anguloBola": 354.68918918918916,
+    "casilla": 3
+  },
+  {
+    "tema": "real",
+    "numero": 20,
+    "anguloRotor": 325.5,
+    "anguloBola": 199.01351351351354,
+    "casilla": 24
+  },
+  {
+    "tema": "real",
+    "numero": 21,
+    "anguloRotor": 325.5,
+    "anguloBola": 14.14864864864876,
+    "casilla": 5
+  },
+  {
+    "tema": "real",
+    "numero": 22,
+    "anguloRotor": 325.5,
+    "anguloBola": 237.9324324324325,
+    "casilla": 28
+  },
+  {
+    "tema": "real",
+    "numero": 23,
+    "anguloRotor": 325.5,
+    "anguloBola": 130.90540540540542,
+    "casilla": 17
+  },
+  {
+    "tema": "real",
+    "numero": 24,
+    "anguloRotor": 325.5,
+    "anguloBola": 160.09459459459458,
+    "casilla": 20
+  },
+  {
+    "tema": "real",
+    "numero": 25,
+    "anguloRotor": 325.5,
+    "anguloBola": 33.60810810810813,
+    "casilla": 7
+  },
+  {
+    "tema": "real",
+    "numero": 26,
+    "anguloRotor": 325.5,
+    "anguloBola": 315.7702702702702,
+    "casilla": 36
+  },
+  {
+    "tema": "real",
+    "numero": 27,
+    "anguloRotor": 325.5,
+    "anguloBola": 72.52702702702709,
+    "casilla": 11
+  },
+  {
+    "tema": "real",
+    "numero": 28,
+    "anguloRotor": 325.5,
+    "anguloBola": 276.85135135135124,
+    "casilla": 32
+  },
+  {
+    "tema": "real",
+    "numero": 29,
+    "anguloRotor": 325.5,
+    "anguloBola": 257.3918918918919,
+    "casilla": 30
+  },
+  {
+    "tema": "real",
+    "numero": 30,
+    "anguloRotor": 325.5,
+    "anguloBola": 111.44594594594582,
+    "casilla": 15
+  },
+  {
+    "tema": "real",
+    "numero": 31,
+    "anguloRotor": 325.5,
+    "anguloBola": 218.4729729729729,
+    "casilla": 26
+  },
+  {
+    "tema": "real",
+    "numero": 32,
+    "anguloRotor": 325.5,
+    "anguloBola": 335.2297297297298,
+    "casilla": 1
+  },
+  {
+    "tema": "real",
+    "numero": 33,
+    "anguloRotor": 325.5,
+    "anguloBola": 179.55405405405418,
+    "casilla": 22
+  },
+  {
+    "tema": "real",
+    "numero": 34,
+    "anguloRotor": 325.5,
+    "anguloBola": 53.067567567567494,
+    "casilla": 9
+  },
+  {
+    "tema": "real",
+    "numero": 35,
+    "anguloRotor": 325.5,
+    "anguloBola": 296.31081081081084,
+    "casilla": 34
+  },
+  {
+    "tema": "real",
+    "numero": 36,
+    "anguloRotor": 325.5,
+    "anguloBola": 91.98648648648646,
+    "casilla": 13
+  },
+  {
+    "tema": "sakura",
+    "numero": 0,
+    "anguloRotor": 34.5,
+    "anguloBola": 34.5,
+    "casilla": 0
+  },
+  {
+    "tema": "sakura",
+    "numero": 1,
+    "anguloRotor": 34.5,
+    "anguloBola": 258.28378378378375,
+    "casilla": 23
+  },
+  {
+    "tema": "sakura",
+    "numero": 2,
+    "anguloRotor": 34.5,
+    "anguloBola": 92.87837837837833,
+    "casilla": 6
+  },
+  {
+    "tema": "sakura",
+    "numero": 3,
+    "anguloRotor": 34.5,
+    "anguloBola": 15.040540540540405,
+    "casilla": 35
+  },
+  {
+    "tema": "sakura",
+    "numero": 4,
+    "anguloRotor": 34.5,
+    "anguloBola": 73.41891891891896,
+    "casilla": 4
+  },
+  {
+    "tema": "sakura",
+    "numero": 5,
+    "anguloRotor": 34.5,
+    "anguloBola": 219.36486486486478,
+    "casilla": 19
+  },
+  {
+    "tema": "sakura",
+    "numero": 6,
+    "anguloRotor": 34.5,
+    "anguloBola": 131.7972972972973,
+    "casilla": 10
+  },
+  {
+    "tema": "sakura",
+    "numero": 7,
+    "anguloRotor": 34.5,
+    "anguloBola": 336.12162162162167,
+    "casilla": 31
+  },
+  {
+    "tema": "sakura",
+    "numero": 8,
+    "anguloRotor": 34.5,
+    "anguloBola": 190.17567567567562,
+    "casilla": 16
+  },
+  {
+    "tema": "sakura",
+    "numero": 9,
+    "anguloRotor": 34.5,
+    "anguloBola": 297.2027027027027,
+    "casilla": 27
+  },
+  {
+    "tema": "sakura",
+    "numero": 10,
+    "anguloRotor": 34.5,
+    "anguloBola": 209.63513513513522,
+    "casilla": 18
+  },
+  {
+    "tema": "sakura",
+    "numero": 11,
+    "anguloRotor": 34.5,
+    "anguloBola": 170.71621621621625,
+    "casilla": 14
+  },
+  {
+    "tema": "sakura",
+    "numero": 12,
+    "anguloRotor": 34.5,
+    "anguloBola": 355.58108108108104,
+    "casilla": 33
+  },
+  {
+    "tema": "sakura",
+    "numero": 13,
+    "anguloRotor": 34.5,
+    "anguloBola": 151.25675675675666,
+    "casilla": 12
+  },
+  {
+    "tema": "sakura",
+    "numero": 14,
+    "anguloRotor": 34.5,
+    "anguloBola": 277.74324324324334,
+    "casilla": 25
+  },
+  {
+    "tema": "sakura",
+    "numero": 15,
+    "anguloRotor": 34.5,
+    "anguloBola": 53.95945945945937,
+    "casilla": 2
+  },
+  {
+    "tema": "sakura",
+    "numero": 16,
+    "anguloRotor": 34.5,
+    "anguloBola": 238.82432432432438,
+    "casilla": 21
+  },
+  {
+    "tema": "sakura",
+    "numero": 17,
+    "anguloRotor": 34.5,
+    "anguloBola": 112.33783783783792,
+    "casilla": 8
+  },
+  {
+    "tema": "sakura",
+    "numero": 18,
+    "anguloRotor": 34.5,
+    "anguloBola": 316.6621621621621,
+    "casilla": 29
+  },
+  {
+    "tema": "sakura",
+    "numero": 19,
+    "anguloRotor": 34.5,
+    "anguloBola": 63.689189189189165,
+    "casilla": 3
+  },
+  {
+    "tema": "sakura",
+    "numero": 20,
+    "anguloRotor": 34.5,
+    "anguloBola": 268.01351351351354,
+    "casilla": 24
+  },
+  {
+    "tema": "sakura",
+    "numero": 21,
+    "anguloRotor": 34.5,
+    "anguloBola": 83.14864864864876,
+    "casilla": 5
+  },
+  {
+    "tema": "sakura",
+    "numero": 22,
+    "anguloRotor": 34.5,
+    "anguloBola": 306.9324324324325,
+    "casilla": 28
+  },
+  {
+    "tema": "sakura",
+    "numero": 23,
+    "anguloRotor": 34.5,
+    "anguloBola": 199.90540540540542,
+    "casilla": 17
+  },
+  {
+    "tema": "sakura",
+    "numero": 24,
+    "anguloRotor": 34.5,
+    "anguloBola": 229.09459459459458,
+    "casilla": 20
+  },
+  {
+    "tema": "sakura",
+    "numero": 25,
+    "anguloRotor": 34.5,
+    "anguloBola": 102.60810810810813,
+    "casilla": 7
+  },
+  {
+    "tema": "sakura",
+    "numero": 26,
+    "anguloRotor": 34.5,
+    "anguloBola": 24.770270270270203,
+    "casilla": 36
+  },
+  {
+    "tema": "sakura",
+    "numero": 27,
+    "anguloRotor": 34.5,
+    "anguloBola": 141.5270270270271,
+    "casilla": 11
+  },
+  {
+    "tema": "sakura",
+    "numero": 28,
+    "anguloRotor": 34.5,
+    "anguloBola": 345.85135135135124,
+    "casilla": 32
+  },
+  {
+    "tema": "sakura",
+    "numero": 29,
+    "anguloRotor": 34.5,
+    "anguloBola": 326.3918918918919,
+    "casilla": 30
+  },
+  {
+    "tema": "sakura",
+    "numero": 30,
+    "anguloRotor": 34.5,
+    "anguloBola": 180.44594594594582,
+    "casilla": 15
+  },
+  {
+    "tema": "sakura",
+    "numero": 31,
+    "anguloRotor": 34.5,
+    "anguloBola": 287.4729729729729,
+    "casilla": 26
+  },
+  {
+    "tema": "sakura",
+    "numero": 32,
+    "anguloRotor": 34.5,
+    "anguloBola": 44.2297297297298,
+    "casilla": 1
+  },
+  {
+    "tema": "sakura",
+    "numero": 33,
+    "anguloRotor": 34.5,
+    "anguloBola": 248.55405405405418,
+    "casilla": 22
+  },
+  {
+    "tema": "sakura",
+    "numero": 34,
+    "anguloRotor": 34.5,
+    "anguloBola": 122.0675675675675,
+    "casilla": 9
+  },
+  {
+    "tema": "sakura",
+    "numero": 35,
+    "anguloRotor": 34.5,
+    "anguloBola": 5.310810810810835,
+    "casilla": 34
+  },
+  {
+    "tema": "sakura",
+    "numero": 36,
+    "anguloRotor": 34.5,
+    "anguloBola": 160.98648648648646,
+    "casilla": 13
+  }
+]

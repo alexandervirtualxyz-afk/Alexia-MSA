@@ -1,0 +1,1 @@
+import{ejecutarSlot as e}from"../../lib/minijuegos/slot.js";export default{name:"slot",category:"juegos",description:"Gira los rodillos con AlexaCoins virtuales.",usage:"slot 200",permissions:["group"],userData:"basic",cooldown:0,presence:false,execute:e};

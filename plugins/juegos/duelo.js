@@ -1,0 +1,1 @@
+import{ejecutarDuelo as e}from"../../lib/minijuegos/duelo.js";export default{name:"duelo",category:"juegos",description:"Reta a otro jugador en un duelo de reflejos.",usage:"duelo",permissions:["group"],userData:false,cooldown:0,presence:false,execute:e};

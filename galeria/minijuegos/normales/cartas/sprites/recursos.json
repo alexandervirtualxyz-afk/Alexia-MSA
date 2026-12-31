@@ -1,0 +1,71 @@
+{
+  "archivo": "recursos.png",
+  "ancho": 384,
+  "alto": 48,
+  "sprites": {
+    "wpollito": {
+      "x": 0,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "wgallina": {
+      "x": 48,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "wgallo": {
+      "x": 96,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "wvaca": {
+      "x": 144,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "wesfera": {
+      "x": 192,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "wesenciaslime": {
+      "x": 240,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "whierba": {
+      "x": 288,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    },
+    "alexacoins": {
+      "x": 336,
+      "y": 0,
+      "w": 48,
+      "h": 48,
+      "anchorX": 24,
+      "anchorY": 24
+    }
+  }
+}

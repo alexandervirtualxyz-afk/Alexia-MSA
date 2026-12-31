@@ -1,0 +1,1 @@
+import{ejecutarPesca as e}from"../../lib/rpg/pesca-kokiri.js";export default{name:"pescar",category:"rpg",description:"Pesca en el Muelle Kokiri",usage:"pescar",permissions:["group"],userData:false,requiereReino:false,perfilGranja:true,cooldown:0,execute:e};

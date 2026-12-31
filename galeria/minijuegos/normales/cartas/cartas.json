@@ -1,0 +1,478 @@
+{
+  "cartas": [
+    {
+      "id": "azul",
+      "nombre": "Slime Azul",
+      "tipo": "pareja",
+      "rareza": "comun",
+      "sprite": "azul_0",
+      "frames": [
+        "azul_0",
+        "azul_1",
+        "azul_2",
+        "azul_3"
+      ],
+      "claveReal": "wslime_azul",
+      "premioNormalElegible": false,
+      "efecto": "burbujas"
+    },
+    {
+      "id": "rosa",
+      "nombre": "Slime Rosa",
+      "tipo": "pareja",
+      "rareza": "comun",
+      "sprite": "rosa_0",
+      "frames": [
+        "rosa_0",
+        "rosa_1",
+        "rosa_2",
+        "rosa_3"
+      ],
+      "claveReal": "wslime_rosa",
+      "premioNormalElegible": false,
+      "efecto": "corazones"
+    },
+    {
+      "id": "verde",
+      "nombre": "Slime Brote",
+      "tipo": "pareja",
+      "rareza": "comun",
+      "sprite": "verde_0",
+      "frames": [
+        "verde_0",
+        "verde_1",
+        "verde_2",
+        "verde_3"
+      ],
+      "claveReal": "wslime_verde",
+      "premioNormalElegible": false,
+      "efecto": "hojas"
+    },
+    {
+      "id": "magico",
+      "nombre": "Slime Mágico",
+      "tipo": "pareja",
+      "rareza": "raro",
+      "sprite": "magico_0",
+      "frames": [
+        "magico_0",
+        "magico_1",
+        "magico_2",
+        "magico_3"
+      ],
+      "claveReal": "wslime_magico",
+      "premioNormalElegible": true,
+      "efecto": "espejo"
+    },
+    {
+      "id": "electrico",
+      "nombre": "Slime Eléctrico",
+      "tipo": "pareja",
+      "rareza": "raro",
+      "sprite": "electrico_0",
+      "frames": [
+        "electrico_0",
+        "electrico_1",
+        "electrico_2",
+        "electrico_3"
+      ],
+      "claveReal": "wslime_electrico",
+      "premioNormalElegible": true,
+      "efecto": "rayo"
+    },
+    {
+      "id": "fuego",
+      "nombre": "Slime Fuego",
+      "tipo": "pareja",
+      "rareza": "raro",
+      "sprite": "fuego_0",
+      "frames": [
+        "fuego_0",
+        "fuego_1",
+        "fuego_2",
+        "fuego_3"
+      ],
+      "claveReal": "wslime_fuego",
+      "premioNormalElegible": true,
+      "efecto": "brasas"
+    },
+    {
+      "id": "hielo",
+      "nombre": "Slime Hielo",
+      "tipo": "pareja",
+      "rareza": "raro",
+      "sprite": "hielo_0",
+      "frames": [
+        "hielo_0",
+        "hielo_1",
+        "hielo_2",
+        "hielo_3"
+      ],
+      "claveReal": "wslime_hielo",
+      "premioNormalElegible": true,
+      "efecto": "hielo"
+    },
+    {
+      "id": "miel",
+      "nombre": "Slime Miel",
+      "tipo": "pareja",
+      "rareza": "poco_comun",
+      "sprite": "miel_0",
+      "frames": [
+        "miel_0",
+        "miel_1",
+        "miel_2",
+        "miel_3"
+      ],
+      "claveReal": "wslime_miel",
+      "premioNormalElegible": true,
+      "efecto": "miel"
+    },
+    {
+      "id": "atigrado",
+      "nombre": "Slime Atigrado",
+      "tipo": "pareja",
+      "rareza": "poco_comun",
+      "sprite": "atigrado_0",
+      "frames": [
+        "atigrado_0",
+        "atigrado_1",
+        "atigrado_2",
+        "atigrado_3"
+      ],
+      "claveReal": "wslime_atigrado",
+      "premioNormalElegible": true,
+      "efecto": "huellas"
+    },
+    {
+      "id": "conejo",
+      "nombre": "Slime Conejo",
+      "tipo": "pareja",
+      "rareza": "poco_comun",
+      "sprite": "conejo_0",
+      "frames": [
+        "conejo_0",
+        "conejo_1",
+        "conejo_2",
+        "conejo_3"
+      ],
+      "claveReal": "wslime_conejo",
+      "premioNormalElegible": true,
+      "efecto": "salto"
+    },
+    {
+      "id": "mariposa",
+      "nombre": "Slime Mariposa",
+      "tipo": "pareja",
+      "rareza": "raro",
+      "sprite": "mariposa_0",
+      "frames": [
+        "mariposa_0",
+        "mariposa_1",
+        "mariposa_2",
+        "mariposa_3"
+      ],
+      "claveReal": "wslime_mariposa",
+      "premioNormalElegible": true,
+      "efecto": "viento"
+    },
+    {
+      "id": "roca",
+      "nombre": "Slime Roca",
+      "tipo": "pareja",
+      "rareza": "poco_comun",
+      "sprite": "roca_0",
+      "frames": [
+        "roca_0",
+        "roca_1",
+        "roca_2",
+        "roca_3"
+      ],
+      "claveReal": "wslime_roca",
+      "premioNormalElegible": true,
+      "efecto": "impacto"
+    },
+    {
+      "id": "evil",
+      "nombre": "Slime Malvado",
+      "tipo": "trampa",
+      "sprite": "evil_0",
+      "frames": [
+        "evil_0",
+        "evil_1",
+        "evil_2",
+        "evil_3"
+      ],
+      "premioNormalElegible": false,
+      "efecto": "mezcla"
+    },
+    {
+      "id": "luz",
+      "nombre": "Slime de Luz",
+      "tipo": "poder",
+      "sprite": "luz_0",
+      "frames": [
+        "luz_0"
+      ],
+      "premioNormalElegible": false,
+      "efecto": "luz"
+    },
+    {
+      "id": "wpollito",
+      "nombre": "Pollito",
+      "tipo": "recurso",
+      "sprite": "wpollito",
+      "rutaOriginal": "galeria/items/wpollito.png",
+      "incluido": true,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wgallina",
+      "nombre": "Gallina",
+      "tipo": "recurso",
+      "sprite": "wgallina",
+      "rutaOriginal": "galeria/items/wgallina.png",
+      "incluido": true,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wgallo",
+      "nombre": "Gallo",
+      "tipo": "recurso",
+      "sprite": "wgallo",
+      "rutaOriginal": "galeria/items/wgallo.png",
+      "incluido": true,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wvaca",
+      "nombre": "Vaca",
+      "tipo": "recurso",
+      "sprite": "wvaca",
+      "rutaOriginal": "galeria/items/wvaca.png",
+      "incluido": true,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wesfera",
+      "nombre": "Esfera",
+      "tipo": "recurso",
+      "sprite": "wesfera",
+      "rutaOriginal": "galeria/items/wesfera.png",
+      "incluido": true,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wesenciaslime",
+      "nombre": "Esencia de Slime",
+      "tipo": "recurso",
+      "sprite": "wesenciaslime",
+      "rutaOriginal": "galeria/items/wesenciaslime.png",
+      "incluido": true,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "anakkucing",
+      "nombre": "Huevo",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/anakkucing.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "antispam",
+      "nombre": "Leche",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/antispam.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wmadera",
+      "nombre": "Madera",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/wmadera.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wpiedra",
+      "nombre": "Piedra",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/wpiedra.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wsemillaa",
+      "nombre": "Semilla de roble",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/wsemillaa.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wsemillab",
+      "nombre": "Semilla de taiga",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/wsemillab.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wsemillac",
+      "nombre": "Semilla de acacia",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/wsemillac.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "aqua",
+      "nombre": "Agua",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/aqua.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "potion",
+      "nombre": "Poción",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/potion.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wqueso",
+      "nombre": "Queso",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/wqueso.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "whuevofrito",
+      "nombre": "Huevo frito",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/whuevofrito.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "whielo",
+      "nombre": "Hielo",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/whielo.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wvarita",
+      "nombre": "Varita",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/wvarita.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "whacha",
+      "nombre": "Hacha",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/whacha.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wpico",
+      "nombre": "Pico",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/wpico.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "wpan",
+      "nombre": "Pan",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/wpan.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "comida",
+      "nombre": "Fruta Wumpa",
+      "tipo": "recurso",
+      "sprite": null,
+      "rutaOriginal": "galeria/items/comida.png",
+      "incluido": false,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "whierba",
+      "nombre": "Hierba medicinal",
+      "tipo": "recurso",
+      "sprite": "whierba",
+      "rutaOriginal": "galeria/items/whierba.png",
+      "incluido": true,
+      "premioNormalElegible": false,
+      "efecto": "recurso"
+    },
+    {
+      "id": "alexacoins",
+      "nombre": "Alexacoins",
+      "tipo": "recurso",
+      "sprite": "alexacoins",
+      "rutaOriginal": null,
+      "incluido": true,
+      "premioNormalElegible": false,
+      "efecto": "monedas"
+    }
+  ],
+  "reglasPropuestas": {
+    "parejas": 6,
+    "intentosFallidos": 4,
+    "recompensa": "reservar premio normal mediante premiosNivel; ningún icono de recurso entrega inventario",
+    "poderes": "activar una vez por pareja o evento; no alterar parejas ya acertadas",
+    "evil": "mezclar solamente cartas ocultas o cerrar dos pistas temporales, nunca parejas confirmadas"
+  }
+}

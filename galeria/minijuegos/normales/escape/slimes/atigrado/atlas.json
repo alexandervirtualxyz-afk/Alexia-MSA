@@ -1,0 +1,59 @@
+{
+  "archivo": "sprites-web.png",
+  "width": 512,
+  "height": 104,
+  "sprites": {
+    "atigrado_0": {
+      "x": 2,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    },
+    "atigrado_1": {
+      "x": 106,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    },
+    "atigrado_2": {
+      "x": 210,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    },
+    "atigrado_3": {
+      "x": 314,
+      "y": 2,
+      "w": 100,
+      "h": 100,
+      "ax": 50,
+      "ay": 50,
+      "anchorX": 50,
+      "anchorY": 50
+    }
+  },
+  "animaciones": {
+    "slime/atigrado": {
+      "frames": [
+        "atigrado_0",
+        "atigrado_1",
+        "atigrado_2",
+        "atigrado_3"
+      ],
+      "fps": 5,
+      "loop": true
+    }
+  }
+}

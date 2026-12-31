@@ -1,0 +1,1 @@
+import{crearComandoGranja as r}from"../../lib/rpg/granja-comandos.js";export default{...r("sembrar"),category:"rpg",description:"Sembrar cultivos o arboles",usage:"sembrar [especie|emoji] [numero|all]",cooldown:0};
